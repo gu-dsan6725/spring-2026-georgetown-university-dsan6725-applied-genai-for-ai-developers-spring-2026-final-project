@@ -1,0 +1,48 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2026-03-15",
+  "signal": "bullish",
+  "confidence": 0.85,
+  "summary": "Fundamental indicators are broadly supportive, with stronger bullish than bearish evidence.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Earnings growth is positive year-over-year.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive.",
+    "Forward P/E is below trailing P/E, implying improving earnings expectations."
+  ],
+  "bearish_factors": [
+    "Debt-to-equity appears elevated relative to a moderate leverage threshold.",
+    "Trailing P/E is high, suggesting valuation risk."
+  ],
+  "risk_flags": [
+    "Dividend yield scaling should be verified",
+    "Leverage risk",
+    "Quick liquidity risk",
+    "Valuation risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": 42.922874,
+    "pe_ratio_forward": 23.480267,
+    "revenue_growth_yoy": 0.426,
+    "earnings_growth_yoy": 0.514,
+    "gross_margin": 0.83044,
+    "operating_margin": 0.44896,
+    "net_margin": 0.31667,
+    "debt_to_equity": 165.31,
+    "current_ratio": 1.579,
+    "quick_ratio": 0.777,
+    "roe": 1.01159,
+    "roa": 0.19415002,
+    "free_cash_flow": 1951000064,
+    "operating_cash_flow": 16812999680,
+    "dividend_yield": 0.63
+  }
+}

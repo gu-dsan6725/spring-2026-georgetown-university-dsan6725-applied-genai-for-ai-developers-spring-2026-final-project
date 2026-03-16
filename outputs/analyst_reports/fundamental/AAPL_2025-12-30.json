@@ -1,0 +1,47 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2026-03-15",
+  "signal": "bullish",
+  "confidence": 0.82,
+  "summary": "Fundamental indicators are broadly supportive, with stronger bullish than bearish evidence.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Earnings growth is positive year-over-year.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive.",
+    "Forward P/E is below trailing P/E, implying improving earnings expectations."
+  ],
+  "bearish_factors": [
+    "Debt-to-equity appears elevated relative to a moderate leverage threshold.",
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Dividend yield scaling should be verified",
+    "Leverage risk",
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": 31.660759,
+    "pe_ratio_forward": 26.906572,
+    "revenue_growth_yoy": 0.157,
+    "earnings_growth_yoy": 0.183,
+    "gross_margin": 0.47325,
+    "operating_margin": 0.35374,
+    "net_margin": 0.27037,
+    "debt_to_equity": 102.63,
+    "current_ratio": 0.974,
+    "quick_ratio": 0.845,
+    "roe": 1.5202099,
+    "roa": 0.24377,
+    "free_cash_flow": 106312753152,
+    "operating_cash_flow": 135471996928,
+    "dividend_yield": 0.42
+  }
+}
