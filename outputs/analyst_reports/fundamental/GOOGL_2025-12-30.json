@@ -1,0 +1,45 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2026-03-15",
+  "signal": "bullish",
+  "confidence": 0.85,
+  "summary": "Fundamental indicators are broadly supportive, with stronger bullish than bearish evidence.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Earnings growth is positive year-over-year.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive.",
+    "Forward P/E is below trailing P/E, implying improving earnings expectations."
+  ],
+  "bearish_factors": [
+    "Debt-to-equity appears elevated relative to a moderate leverage threshold."
+  ],
+  "risk_flags": [
+    "Dividend yield scaling should be verified",
+    "Leverage risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": 27.937155,
+    "pe_ratio_forward": 22.539068,
+    "revenue_growth_yoy": 0.18,
+    "earnings_growth_yoy": 0.311,
+    "gross_margin": 0.59652,
+    "operating_margin": 0.31568,
+    "net_margin": 0.32810003,
+    "debt_to_equity": 16.133,
+    "current_ratio": 2.005,
+    "quick_ratio": 1.847,
+    "roe": 0.35705003,
+    "roa": 0.15427,
+    "free_cash_flow": 38088376320,
+    "operating_cash_flow": 164713005056,
+    "dividend_yield": 0.28
+  }
+}
