@@ -1,0 +1,225 @@
+{
+  "agent_name": "JudgeAgent",
+  "week_end_date": "2025-09-28",
+  "input_data_date": "2025-09-28",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_summary": "For the week ending 2025-09-28, the judge prefers a concentrated long book in GOOGL, LLY, XOM, AAPL, AMZN, BRK.B while avoiding or underweighting the remaining names.",
+  "allocation_method": "Use each bullish stock's raw judge conviction as its target weight. If combined bullish weights exceed 100%, scale them down proportionally; otherwise leave the remainder as cash. Bearish and neutral names receive 0%.",
+  "holdings": [
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2025-09-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 17.18,
+      "summary": "The Bull case presented by BullAgent is more convincing than the Bear case presented by BearAgent, with a stronger thesis and more supporting evidence.",
+      "rationale": [
+        "BullAgent's thesis is more comprehensive, covering solid fundamentals, positive technical indicators, and supportive news trends.",
+        "BullAgent's supporting evidence is more robust, including strong return on equity, solid return on assets, and adequate short-term liquidity.",
+        "BearAgent's counter-evidence is not sufficient to outweigh BullAgent's supporting evidence, and the Bear case relies heavily on weakening momentum and mixed macroeconomic conditions."
+      ],
+      "dissenting_points": [
+        "BearAgent's rebuttal points highlight the importance of considering the weakening momentum and mixed macroeconomic conditions, which could potentially impact GOOGL's stock price."
+      ],
+      "risk_flags": [
+        "Front-end inversion risk",
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Overbought risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-07-24",
+        "technical": "2025-09-28",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2025-09-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 17.17,
+      "summary": "Eli Lilly and Company (LLY) is poised for long-term growth due to its strong profitability, liquidity, and revenue growth, despite elevated leverage and negative free cash flow.",
+      "rationale": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "Net margin is healthy.",
+        "Return on equity is strong."
+      ],
+      "dissenting_points": [
+        "Debt-to-equity appears elevated relative to a moderate leverage threshold.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum.",
+        "The stock has negative 20-day return momentum."
+      ],
+      "risk_flags": [
+        "Leverage risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-07",
+        "technical": "2025-09-28",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.85,
+        "llm_conviction": 0.85
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2025-09-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 17.17,
+      "summary": "ExxonMobil (XOM) is a solid investment opportunity due to its strong financial position, positive free cash flow, and adequate short-term liquidity, as well as its positive momentum indicators and strong position above its moving averages.",
+      "rationale": [
+        "The Bull case presented a strong thesis with solid evidence, including a solid return on assets, adequate short-term liquidity, and positive free cash flow.",
+        "The Bull case effectively rebutted the Bear case's counter-evidence, highlighting the company's positive momentum indicators and strong position above its moving averages.",
+        "The Bull case's confidence level of 0.85 is higher than the Bear case's confidence level of 0.7, indicating a stronger conviction in the Bull thesis."
+      ],
+      "dissenting_points": [
+        "[BearAgent] The quick liquidity risk is a significant concern, as it can lead to a liquidity crisis if not addressed.",
+        "[BearAgent] The overbought conditions and weakening momentum are temporary and can be managed by a disciplined investment strategy, but they do not change the fact that the company's financial position is at risk."
+      ],
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Overbought risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-04",
+        "technical": "2025-09-28",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.85,
+        "llm_conviction": 0.85
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2025-09-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.16,
+      "summary": "Strong profitability, cash flow, and a solid long-term outlook for AAPL justify a bullish stance.",
+      "rationale": [
+        "Multiple analyst reports support a bullish view, including strong profitability and cash flow.",
+        "Technical indicators, such as positive momentum and a strong MACD, support a bullish view.",
+        "The bearish case relies heavily on short-term liquidity concerns, which are not as significant as the strong profitability and cash flow."
+      ],
+      "dissenting_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Industrial production growth is negative in the latest macro snapshot.",
+        "Payroll employment is contracting.",
+        "Consumer sentiment is weak."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-01",
+        "technical": "2025-09-28",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2025-09-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.16,
+      "summary": "AMZN is poised for continued growth driven by strong fundamental metrics, positive momentum, and supportive macro conditions.",
+      "rationale": [
+        "Strong fundamental metrics, including positive revenue growth, high gross margin, and solid return on equity.",
+        "Positive momentum, with the 20-day moving average above the 50-day moving average and RSI below 30, suggesting oversold conditions and rebound potential.",
+        "Supportive macro conditions, with a positive yield-curve proxy and growing retail sales."
+      ],
+      "dissenting_points": [
+        "Quick liquidity risk, which is mitigated by AMZN's strong cash position and ability to generate free cash flow.",
+        "Weakening momentum, which is a short-term concern but does not outweigh the bullish factors."
+      ],
+      "risk_flags": [
+        "Quick liquidity risk",
+        "Weakening momentum"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-01",
+        "technical": "2025-09-28",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2025-09-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.16,
+      "summary": "The Bull case presented by BullAgent is more convincing than the Bear case presented by BearAgent, with a stronger thesis and more effective rebuttal points.",
+      "rationale": [
+        "BullAgent's thesis is more comprehensive, covering both the company's fundamental strengths and its ability to withstand negative macroeconomic factors.",
+        "BullAgent's rebuttal points effectively address the Bear case's concerns, highlighting the company's solid operating profitability and healthy net margin as key strengths.",
+        "The Bull case is supported by multiple analyst reports, including FundamentalAnalyst's and TechnicalAnalyst's bullish views, which further strengthen the case for a bullish signal."
+      ],
+      "dissenting_points": [
+        "BearAgent's thesis highlights the company's negative revenue growth and weak technical indicators as key concerns, which cannot be ignored.",
+        "The Bear case is supported by MacroAnalyst's neutral view, which notes that macro conditions are mixed and do not provide a strong directional edge."
+      ],
+      "risk_flags": [
+        "Front-end inversion risk",
+        "Litigious language appears in recent news",
+        "Overbought risk",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-04",
+        "technical": "2025-09-28",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    }
+  ],
+  "bullish_tickers": [
+    "GOOGL",
+    "LLY",
+    "XOM",
+    "AAPL",
+    "AMZN",
+    "BRK.B"
+  ],
+  "bearish_tickers": [],
+  "neutral_tickers": [],
+  "total_allocated_pct": 100.0,
+  "cash_pct": 0.0
+}

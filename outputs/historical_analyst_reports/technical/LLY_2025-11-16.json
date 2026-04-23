@@ -1,0 +1,37 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-11-16",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "The stock has a strong bullish case due to its positive momentum and moving averages, but is at risk of being overbought.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 1023.5716552734376,
+    "sma_20": 889.6342590332031,
+    "sma_50": 824.4785803222657,
+    "ema_12": 950.4969957206554,
+    "ema_26": 894.8921257491818,
+    "rsi_14": 89.71365761184677,
+    "macd": 55.60486997147359,
+    "macd_signal": 41.21627945801018,
+    "return_5d": 0.11079517887466062,
+    "return_20d": 0.27895785307838183,
+    "volatility_20d": 0.016966242154577992,
+    "volume_ratio_20d": 0.921279864132509,
+    "source_market_date": "2025-11-14"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-09-14",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish signals, resulting in a neutral view due to the presence of low relative trading volume and mixed technical indicators.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [
+    "Low relative trading volume"
+  ],
+  "key_metrics_used": {
+    "close": 493.739990234375,
+    "sma_20": 493.0394973754883,
+    "sma_50": 481.77659912109374,
+    "ema_12": 494.58431746008375,
+    "ema_26": 490.2791820048965,
+    "rsi_14": 54.384003974167925,
+    "macd": 4.305135455187269,
+    "macd_signal": 5.098429476258393,
+    "return_5d": -0.012065547975774749,
+    "return_20d": 0.030299213256302915,
+    "volatility_20d": 0.008324774782761573,
+    "volume_ratio_20d": 0.6698665577342048,
+    "source_market_date": "2025-09-12"
+  }
+}

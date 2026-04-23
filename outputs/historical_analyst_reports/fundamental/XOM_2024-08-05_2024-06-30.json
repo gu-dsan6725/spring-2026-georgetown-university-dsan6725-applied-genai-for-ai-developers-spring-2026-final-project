@@ -1,0 +1,31 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2024-08-05",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "XOM has solid return on assets and adequate short-term liquidity, supporting a bullish view.",
+  "bullish_factors": [
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "debt_to_equity": null,
+    "current_ratio": 1.3600045221372752,
+    "quick_ratio": 1.3600045221372752,
+    "roe": 0.117434474022466,
+    "roa": 0.0684165858126748,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

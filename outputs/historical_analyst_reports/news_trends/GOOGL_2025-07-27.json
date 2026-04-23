@@ -1,0 +1,36 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-07-27",
+  "signal": "neutral",
+  "confidence": 0.51,
+  "summary": "Recent news trends are mixed, without a strong directional edge.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive."
+  ],
+  "bearish_factors": [
+    "Google Trends search interest is down 45% week-over-week."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "article_count": 13,
+    "raw_article_count": 13,
+    "relevant_article_count": 4,
+    "relevance_ratio": 0.3076923076923077,
+    "positive_articles": 5,
+    "negative_articles": 3,
+    "avg_sentiment_score": 0.23076923076923078,
+    "uncertainty_articles": 6,
+    "litigious_articles": 0,
+    "avg_uncertainty_hits": 0.6153846153846154,
+    "has_trends_data": true,
+    "current_week_avg": 36.0,
+    "previous_week_avg": 66.0,
+    "wow_change": -0.45454545454545453,
+    "latest_search_interest": 36.0,
+    "current_week_peak": 36.0,
+    "news_score_diff": 1,
+    "trend_score": -1,
+    "combined_score": 0.2
+  }
+}

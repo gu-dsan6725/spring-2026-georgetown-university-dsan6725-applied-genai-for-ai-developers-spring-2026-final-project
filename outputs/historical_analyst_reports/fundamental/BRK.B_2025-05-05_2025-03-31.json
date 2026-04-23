@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-05-05",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish factors, with positive free cash flow and operating cash flow offsetting negative revenue growth.",
+  "bullish_factors": [
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [
+    "Revenue growth is negative year-over-year."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": -0.031554388083079,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0867294506123961,
+    "net_margin": 0.0775477197297707,
+    "debt_to_equity": 0.1924103589005471,
+    "current_ratio": null,
+    "quick_ratio": null,
+    "roe": 0.02813264453276,
+    "roa": 0.0158106432455269,
+    "free_cash_flow": 6622000000.0,
+    "operating_cash_flow": 10903000000.0,
+    "dividend_yield": null
+  }
+}

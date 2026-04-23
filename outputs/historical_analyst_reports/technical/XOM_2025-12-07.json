@@ -1,0 +1,34 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-12-07",
+  "signal": "bearish",
+  "confidence": 0.6,
+  "summary": "The stock has bearish factors such as price below the 20-day moving average and weakening momentum, outweighing bullish factors like positive momentum and moving averages alignment.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "MACD is below its signal line, indicating weakening momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 115.76836395263672,
+    "sma_20": 116.18090019226074,
+    "sma_50": 113.63158950805663,
+    "ema_12": 115.71659025651049,
+    "ema_26": 115.14400926919426,
+    "rsi_14": 40.61436596164081,
+    "macd": 0.5725809873162291,
+    "macd_signal": 0.7196897883121505,
+    "return_5d": 0.005348544887308737,
+    "return_20d": 0.026719000903166812,
+    "volatility_20d": 0.011900528685962721,
+    "volume_ratio_20d": 0.8516806998575531,
+    "source_market_date": "2025-12-05"
+  }
+}

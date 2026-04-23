@@ -1,0 +1,224 @@
+{
+  "agent_name": "BearAgent",
+  "week_end_date": "2025-10-12",
+  "input_data_date": "2025-10-12",
+  "stance": "bearish",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "company_views": [
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2025-10-12",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "AAPL's short-term liquidity concerns and mixed macro conditions outweigh its strong profitability and cash flow, justifying a bearish stance.",
+      "reasons": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum.",
+        "Consumer sentiment is weak."
+      ],
+      "counterpoints": [
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "Net margin is healthy.",
+        "Return on equity is strong."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-01",
+        "technical": "2025-10-12",
+        "macro": "2025-09-30",
+        "news_trends": "2025-10-12"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.7
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2025-10-12",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "AMZN's strong fundamental metrics are overshadowed by its quick liquidity risk and weakening momentum.",
+      "reasons": [
+        "AMZN has strong fundamental metrics, including positive revenue growth, high gross margin, and solid return on equity, but is at risk of quick liquidity issues.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "Price is below the 20-day moving average."
+      ],
+      "counterpoints": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Return on equity is strong.",
+        "The yield-curve proxy is positive, which is less recessionary than an inverted curve."
+      ],
+      "risk_flags": [
+        "Quick liquidity risk",
+        "Weakening momentum"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-01",
+        "technical": "2025-10-12",
+        "macro": "2025-09-30",
+        "news_trends": "2025-10-12"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.9,
+        "evidence_balance": 0.7
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2025-10-12",
+      "supports_stance": true,
+      "confidence": 0.65,
+      "thesis": "We believe that BRK.B has a credible downside case due to its negative revenue growth, weak technical indicators, and bearish macro conditions, outweighing the company's solid operating profitability, healthy net margin, and strong return on equity.",
+      "reasons": [
+        "Revenue growth is negative year-over-year.",
+        "Price is below the 20-day moving average.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "counterpoints": [
+        "Operating margin indicates solid operating profitability.",
+        "Net margin is healthy.",
+        "Return on equity is strong.",
+        "Free cash flow is positive."
+      ],
+      "risk_flags": [
+        "Front-end inversion risk",
+        "Litigious language appears in recent news",
+        "Overbought risk",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-04",
+        "technical": "2025-10-12",
+        "macro": "2025-09-30",
+        "news_trends": "2025-10-12"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.7,
+        "evidence_balance": 0.6
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2025-10-12",
+      "supports_stance": true,
+      "confidence": 0.6,
+      "thesis": "GOOGL is a sell due to its weak technical indicators and mixed macroeconomic conditions.",
+      "reasons": [
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum.",
+        "The stock has negative 20-day return momentum.",
+        "Consumer sentiment is weak."
+      ],
+      "counterpoints": [
+        "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive fundamental view for GOOGL.",
+        "The 20-day moving average is above the 50-day moving average.",
+        "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+        "RSI is below 30, suggesting oversold conditions and rebound potential."
+      ],
+      "risk_flags": [
+        "Front-end inversion risk",
+        "Litigious language appears in recent news",
+        "No recent company news available",
+        "Overbought risk",
+        "Oversold volatility risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-07-24",
+        "technical": "2025-10-12",
+        "macro": "2025-09-30",
+        "news_trends": "2025-10-12"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.7,
+        "evidence_balance": 0.5
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2025-10-12",
+      "supports_stance": true,
+      "confidence": 0.7,
+      "thesis": "Eli Lilly and Company (LLY) has a credible downside case due to its elevated leverage, negative free cash flow, and weak consumer sentiment, outweighing its strong revenue growth and profitability.",
+      "reasons": [
+        "[FundamentalAnalyst] Debt-to-equity appears elevated relative to a moderate leverage threshold.",
+        "[FundamentalAnalyst] Risk flag: Leverage risk",
+        "[FundamentalAnalyst] Risk flag: Quick liquidity risk",
+        "[MacroAnalyst] Consumer sentiment is weak.",
+        "[NewsTrendsAnalyst] Google Trends search interest is down 15% week-over-week."
+      ],
+      "counterpoints": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "Price is above the 20-day moving average."
+      ],
+      "risk_flags": [
+        "Leverage risk",
+        "Overbought risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-07",
+        "technical": "2025-10-12",
+        "macro": "2025-09-30",
+        "news_trends": "2025-10-12"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.6,
+        "evidence_balance": 0.5
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2025-10-12",
+      "supports_stance": true,
+      "confidence": 0.7,
+      "thesis": "ExxonMobil (XOM) is a high-risk investment opportunity due to its quick liquidity risk, weakening momentum, and negative return momentum.",
+      "reasons": [
+        "Quick liquidity risk",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum.",
+        "The stock has negative 20-day return momentum.",
+        "Consumer sentiment is weak."
+      ],
+      "counterpoints": [
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity.",
+        "Free cash flow is positive.",
+        "The 20-day moving average is above the 50-day moving average."
+      ],
+      "risk_flags": [
+        "Negative return momentum",
+        "Quick liquidity risk",
+        "Weakening momentum"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-04",
+        "technical": "2025-10-12",
+        "macro": "2025-09-30",
+        "news_trends": "2025-10-12"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.6
+      }
+    }
+  ]
+}

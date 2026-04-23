@@ -1,0 +1,35 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2021-04-28",
+  "signal": "bullish",
+  "confidence": 0.9,
+  "summary": "GOOGL has a strong fundamental profile with positive revenue growth, solid operating profitability, and healthy margins, but lacks forward-looking metrics for a more comprehensive view.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.343910201899949,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.2971580431717106,
+    "net_margin": 0.3241494015981487,
+    "debt_to_equity": null,
+    "current_ratio": 3.104196346455557,
+    "quick_ratio": 3.0881827854218886,
+    "roe": 0.3118084629999174,
+    "roa": 0.2192635167153273,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-08-17",
+  "signal": "neutral",
+  "confidence": 0.55,
+  "summary": "Recent news trends are mixed, without a strong directional edge.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive."
+  ],
+  "bearish_factors": [
+    "Google Trends search interest is down 29% week-over-week."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "article_count": 48,
+    "raw_article_count": 48,
+    "relevant_article_count": 1,
+    "relevance_ratio": 0.020833333333333332,
+    "positive_articles": 13,
+    "negative_articles": 8,
+    "avg_sentiment_score": 0.14583333333333334,
+    "uncertainty_articles": 5,
+    "litigious_articles": 0,
+    "avg_uncertainty_hits": 0.20833333333333334,
+    "has_trends_data": true,
+    "current_week_avg": 66.0,
+    "previous_week_avg": 93.0,
+    "wow_change": -0.2903225806451613,
+    "latest_search_interest": 66.0,
+    "current_week_peak": 66.0,
+    "news_score_diff": 1,
+    "trend_score": -1,
+    "combined_score": 0.2
+  }
+}

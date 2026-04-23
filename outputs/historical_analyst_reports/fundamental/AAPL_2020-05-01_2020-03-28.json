@@ -1,0 +1,34 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2020-05-01",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "AAPL exhibits strong profitability and liquidity, with solid operating and net margins, as well as a healthy return on equity.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.3836194330595236,
+    "operating_margin": 0.2204139728705434,
+    "net_margin": 0.1929072419529093,
+    "debt_to_equity": null,
+    "current_ratio": 1.4959622869273836,
+    "quick_ratio": 1.461267092638458,
+    "roe": 0.5737456168313676,
+    "roa": 0.1404369538077403,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

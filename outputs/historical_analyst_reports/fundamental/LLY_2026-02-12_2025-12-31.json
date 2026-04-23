@@ -1,0 +1,38 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2026-02-12",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "Eli Lilly & Co. exhibits strong fundamental performance with positive revenue growth, solid profitability, and healthy liquidity, outweighing the lack of bearish factors and risk flags.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.4250552243774019,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.6761102310707566,
+    "operating_margin": 0.4894614577715113,
+    "net_margin": 0.3962814638020291,
+    "debt_to_equity": 1.6017712455247786,
+    "current_ratio": 1.5791132054047916,
+    "quick_ratio": 1.1889690019302828,
+    "roe": 1.4066252119841718,
+    "roa": 0.3318467939827163,
+    "free_cash_flow": 254200000.0,
+    "operating_cash_flow": 3224600000.0,
+    "dividend_yield": null
+  }
+}

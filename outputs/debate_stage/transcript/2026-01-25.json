@@ -1,0 +1,3782 @@
+{
+  "week_end_date": "2026-01-25",
+  "input_data_date": "2026-01-25",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "macro_report_date": "2025-12-31",
+  "bull_report": {
+    "agent_name": "BullAgent",
+    "week_end_date": "2026-01-25",
+    "input_data_date": "2026-01-25",
+    "stance": "bullish",
+    "tickers": [
+      "AAPL",
+      "AMZN",
+      "BRK.B",
+      "GOOGL",
+      "LLY",
+      "XOM"
+    ],
+    "company_views": [
+      {
+        "ticker": "AAPL",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.85,
+        "thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+        "reasons": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop."
+        ],
+        "counterpoints": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-31",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        }
+      },
+      {
+        "ticker": "AMZN",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.85,
+        "thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+        "reasons": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Net margin is healthy.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop."
+        ],
+        "counterpoints": [
+          "Quick liquidity risk",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-31",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        }
+      },
+      {
+        "ticker": "BRK.B",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.85,
+        "thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+        "reasons": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "counterpoints": [
+          "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-11-03",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.85,
+        "thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+        "reasons": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "counterpoints": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-30",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        }
+      },
+      {
+        "ticker": "LLY",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.85,
+        "thesis": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+        "reasons": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop."
+        ],
+        "counterpoints": [
+          "Price is below the 20-day moving average.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-30",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        }
+      },
+      {
+        "ticker": "XOM",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.85,
+        "thesis": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+        "reasons": [
+          "Return on assets is solid.",
+          "Free cash flow is positive.",
+          "Operating cash flow is positive.",
+          "Price is above the 20-day moving average.",
+          "The 20-day moving average is above the 50-day moving average."
+        ],
+        "counterpoints": [
+          "RSI is above 70, suggesting overbought conditions.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-11-03",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        }
+      }
+    ]
+  },
+  "bear_report": {
+    "agent_name": "BearAgent",
+    "week_end_date": "2026-01-25",
+    "input_data_date": "2026-01-25",
+    "stance": "bearish",
+    "tickers": [
+      "AAPL",
+      "AMZN",
+      "BRK.B",
+      "GOOGL",
+      "LLY",
+      "XOM"
+    ],
+    "company_views": [
+      {
+        "ticker": "AAPL",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.7,
+        "thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+        "reasons": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand."
+        ],
+        "counterpoints": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-31",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        }
+      },
+      {
+        "ticker": "AMZN",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.7,
+        "thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+        "reasons": [
+          "Quick liquidity risk",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "counterpoints": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Net margin is healthy.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-31",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        }
+      },
+      {
+        "ticker": "BRK.B",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.7,
+        "thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+        "reasons": [
+          "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price.",
+          "MACD is below its signal line, indicating weakening momentum."
+        ],
+        "counterpoints": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-11-03",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.6,
+          "evidence_balance": 0.5
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.65,
+        "thesis": "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+        "reasons": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "counterpoints": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-30",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.7,
+          "evidence_balance": 0.6
+        }
+      },
+      {
+        "ticker": "LLY",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.65,
+        "thesis": "Eli Lilly's bearish technical signals and macro risks outweigh its strong fundamental metrics.",
+        "reasons": [
+          "Price is below the 20-day moving average.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting."
+        ],
+        "counterpoints": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-30",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.6,
+          "evidence_balance": 0.7
+        }
+      },
+      {
+        "ticker": "XOM",
+        "input_data_date": "2026-01-25",
+        "supports_stance": true,
+        "confidence": 0.7,
+        "thesis": "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+        "reasons": [
+          "ExxonMobil's exposure to quick liquidity risk.",
+          "Low relative trading volume.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "counterpoints": [
+          "Return on assets is solid.",
+          "Free cash flow is positive.",
+          "Operating cash flow is positive.",
+          "Price is above the 20-day moving average."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-11-03",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        }
+      }
+    ]
+  },
+  "judge_report": {
+    "agent_name": "JudgeAgent",
+    "week_end_date": "2026-01-25",
+    "input_data_date": "2026-01-25",
+    "tickers": [
+      "AAPL",
+      "AMZN",
+      "BRK.B",
+      "GOOGL",
+      "LLY",
+      "XOM"
+    ],
+    "portfolio_summary": "For the week ending 2026-01-25, the judge prefers a concentrated long book in AMZN, BRK.B, GOOGL, LLY, XOM, AAPL while avoiding or underweighting the remaining names.",
+    "allocation_method": "Use each bullish stock's raw judge conviction as its target weight. If combined bullish weights exceed 100%, scale them down proportionally; otherwise leave the remainder as cash. Bearish and neutral names receive 0%.",
+    "holdings": [
+      {
+        "ticker": "AMZN",
+        "input_data_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "suggested_position_pct": 16.67,
+        "summary": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+        "rationale": [
+          "The Bull case presented strong evidence of positive fundamental metrics, including revenue growth above a modest growth threshold, strong gross and net margins, and a positive yield-curve proxy.",
+          "The Technical Analyst report also supported a bullish view, with multiple indicators showing positive momentum, including a price above the 20-day moving average and a 12-day EMA above the 26-day EMA.",
+          "The MacroAnalyst report highlighted broadly supportive macro conditions, including a positive yield-curve proxy and a positive 10Y-3M term spread."
+        ],
+        "dissenting_points": [
+          "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+          "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-31",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        }
+      },
+      {
+        "ticker": "BRK.B",
+        "input_data_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "suggested_position_pct": 16.67,
+        "summary": "The Bull case presented by BullAgent is more convincing than the Bear case presented by BearAgent, due to the strong operating profitability, healthy net margin, and solid return on equity and assets of the company, supported by positive macro conditions and recent news trends.",
+        "rationale": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets outweigh the bearish technical factors.",
+          "The positive macro conditions and recent news trends presented by BullAgent are sufficient to counter the bearish technical factors presented by BearAgent and TechnicalAnalyst."
+        ],
+        "dissenting_points": [
+          "The bearish technical factors presented by TechnicalAnalyst outweigh the company's strong operating profitability and positive macro conditions.",
+          "The negative return momentum and weakening momentum are more significant than the company's solid return on equity and assets."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-11-03",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "input_data_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "suggested_position_pct": 16.67,
+        "summary": "The Bull case presents a more convincing argument, citing strong fundamentals, positive macro conditions, and supportive news trends.",
+        "rationale": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "dissenting_points": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-30",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_margin": 0.8,
+          "llm_conviction": 0.9
+        }
+      },
+      {
+        "ticker": "LLY",
+        "input_data_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "suggested_position_pct": 16.67,
+        "summary": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+        "rationale": [
+          "The Bull case points out that Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+          "The FundamentalAnalyst's report notes that Eli Lilly has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, with no bearish factors present.",
+          "The MacroAnalyst's report notes that macro conditions are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "dissenting_points": [
+          "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+          "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-30",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        }
+      },
+      {
+        "ticker": "XOM",
+        "input_data_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "suggested_position_pct": 16.67,
+        "summary": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+        "rationale": [
+          "The Bull case presented a strong thesis with solid financial position, positive momentum indicators, and favorable macro conditions.",
+          "The supporting evidence included solid return on assets, positive free cash flow, and operating cash flow.",
+          "The counter-evidence presented by the Bear case was not strong enough to outweigh the bullish factors."
+        ],
+        "dissenting_points": [
+          "The Bear case highlighted the exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+          "The recent company news flow is majority negative, and is a significant risk that could lead to a decline in the stock price."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-11-03",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        }
+      },
+      {
+        "ticker": "AAPL",
+        "input_data_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "suggested_position_pct": 16.65,
+        "summary": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+        "rationale": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop."
+        ],
+        "dissenting_points": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "source_report_dates": {
+          "fundamental": "2025-10-31",
+          "technical": "2026-01-25",
+          "macro": "2025-12-31",
+          "news_trends": "2026-01-25"
+        },
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        }
+      }
+    ],
+    "bullish_tickers": [
+      "AMZN",
+      "BRK.B",
+      "GOOGL",
+      "LLY",
+      "XOM",
+      "AAPL"
+    ],
+    "bearish_tickers": [],
+    "neutral_tickers": [],
+    "total_allocated_pct": 100.0,
+    "cash_pct": 0.0
+  },
+  "per_ticker_transcript": [
+    {
+      "ticker": "AAPL",
+      "analyst_reports": [
+        {
+          "agent_name": "FundamentalAnalyst",
+          "ticker": "AAPL",
+          "analysis_date": "2025-10-31",
+          "signal": "bullish",
+          "confidence": 0.8,
+          "summary": "AAPL has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, but is at risk of liquidity issues.",
+          "bullish_factors": [
+            "Revenue growth is positive and above a modest growth threshold.",
+            "Gross margin is strong.",
+            "Operating margin indicates solid operating profitability.",
+            "Net margin is healthy.",
+            "Return on equity is strong.",
+            "Return on assets is solid.",
+            "Free cash flow is positive.",
+            "Operating cash flow is positive."
+          ],
+          "bearish_factors": [
+            "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+          ],
+          "risk_flags": [
+            "Liquidity risk",
+            "Quick liquidity risk"
+          ],
+          "key_metrics_used": {
+            "pe_ratio_ttm": null,
+            "pe_ratio_forward": null,
+            "revenue_growth_yoy": 0.2188074454852664,
+            "earnings_growth_yoy": null,
+            "gross_margin": 0.4730729284262813,
+            "operating_margin": 0.3186001354707609,
+            "net_margin": 0.2659923233235493,
+            "debt_to_equity": 1.3380304612588665,
+            "current_ratio": 0.8932929222186667,
+            "quick_ratio": 0.858770399261008,
+            "roe": 1.5977649085212862,
+            "roa": 0.3279358425124081,
+            "free_cash_flow": 26486000000.0,
+            "operating_cash_flow": 29728000000.0,
+            "dividend_yield": null
+          }
+        },
+        {
+          "agent_name": "TechnicalAnalyst",
+          "ticker": "AAPL",
+          "analysis_date": "2026-01-25",
+          "signal": "bullish",
+          "confidence": 0.6,
+          "summary": "AAPL is showing oversold conditions and rebound potential, but is also facing bearish momentum and volatility risks.",
+          "bullish_factors": [
+            "RSI is below 30, suggesting oversold conditions and rebound potential."
+          ],
+          "bearish_factors": [
+            "Price is below the 20-day moving average.",
+            "The 20-day moving average is below the 50-day moving average.",
+            "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 5-day return momentum.",
+            "The stock has negative 20-day return momentum."
+          ],
+          "risk_flags": [
+            "Oversold volatility risk"
+          ],
+          "key_metrics_used": {
+            "close": 247.80812072753903,
+            "sma_20": 261.3064880371094,
+            "sma_50": 269.5162078857422,
+            "ema_12": 254.798607367859,
+            "ema_26": 261.036409783631,
+            "rsi_14": 12.083135213467656,
+            "macd": -6.2378024157719665,
+            "macd_signal": -4.728873390754348,
+            "return_5d": -0.03938648652005805,
+            "return_20d": -0.08929355501898828,
+            "volatility_20d": 0.009359043321818118,
+            "volume_ratio_20d": 0.9855599824207248,
+            "source_market_date": "2026-01-23"
+          }
+        },
+        {
+          "agent_name": "MacroAnalyst",
+          "ticker": "MACRO",
+          "analysis_date": "2025-12-31",
+          "signal": "bullish",
+          "confidence": 0.59,
+          "summary": "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "bullish_factors": [
+            "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+            "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+            "GDP growth is positive in the latest macro snapshot.",
+            "Industrial production growth is positive in the latest macro snapshot.",
+            "VIX is contained, indicating a calmer risk backdrop.",
+            "Housing permits are improving, which supports cyclical growth."
+          ],
+          "bearish_factors": [
+            "Retail sales are contracting, suggesting weaker consumer demand.",
+            "Payroll employment is contracting.",
+            "Consumer sentiment is weak."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "macro_date": "2025-12-31",
+            "macro_data_lag_days": 0,
+            "three_month_treasury": 3.67,
+            "two_year_treasury": 3.47,
+            "fed_funds_rate": 3.72,
+            "inflation_rate": 0.0029778842870459505,
+            "unemployment": 4.4,
+            "labor_force_participation": 62.4,
+            "ten_year_treasury": 4.18,
+            "yield_spread_10y2y": 0.71,
+            "yield_spread_10y3m": 0.51,
+            "vix": 14.95,
+            "credit_spread": 1.72,
+            "financial_stress_index": null,
+            "yield_curve_proxy": 0.71,
+            "gdp_growth": 0.010434713430533824,
+            "industrial_production_growth": 0.003133370494423358,
+            "retail_sales_growth": -1.3610664227635637e-06,
+            "payroll_employment_growth": -0.00010729004285290534,
+            "consumer_sentiment": 52.9,
+            "housing_permits_growth": 0.048270893371757925
+          }
+        },
+        {
+          "agent_name": "NewsTrendsAnalyst",
+          "ticker": "AAPL",
+          "analysis_date": "2026-01-25",
+          "signal": "neutral",
+          "confidence": 0.5,
+          "summary": "Recent news trends are mixed, without a strong directional edge.",
+          "bullish_factors": [],
+          "bearish_factors": [],
+          "risk_flags": [
+            "No recent company news available"
+          ],
+          "key_metrics_used": {
+            "article_count": 0,
+            "raw_article_count": 0,
+            "relevant_article_count": 0,
+            "relevance_ratio": null,
+            "positive_articles": 0,
+            "negative_articles": 0,
+            "avg_sentiment_score": null,
+            "uncertainty_articles": 0,
+            "litigious_articles": 0,
+            "avg_uncertainty_hits": null,
+            "has_trends_data": false,
+            "current_week_avg": null,
+            "previous_week_avg": null,
+            "wow_change": null,
+            "latest_search_interest": null,
+            "current_week_peak": null,
+            "news_score_diff": 0,
+            "trend_score": 0,
+            "combined_score": 0.0
+          }
+        }
+      ],
+      "memory_context": {
+        "short_term_memory": {
+          "ticker": "AAPL",
+          "round_history": [
+            {
+              "round": 1,
+              "bull_thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+              "bear_top_points": [
+                "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+                "Price is below the 20-day moving average.",
+                "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+              ],
+              "repeated_bull_points": [],
+              "repeated_bear_points": []
+            }
+          ]
+        },
+        "cross_week_memory": {
+          "recent_weeks": [
+            {
+              "week_end_date": "2026-01-18",
+              "bull_thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+              "bear_thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_top_points": [
+                "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+                "Price is below the 20-day moving average.",
+                "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Liquidity risk",
+                "Oversold volatility risk"
+              ],
+              "dissenting_points": [
+                "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+                "Price is below the 20-day moving average.",
+                "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+                "MACD is below its signal line, indicating weakening momentum."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-11",
+              "bull_thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+              "bear_thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_top_points": [
+                "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+                "Price is below the 20-day moving average.",
+                "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Liquidity risk",
+                "Oversold volatility risk"
+              ],
+              "dissenting_points": [
+                "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+                "Price is below the 20-day moving average.",
+                "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+                "MACD is below its signal line, indicating weakening momentum."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-04",
+              "bull_thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive news trends outweigh its liquidity concerns and technical bearish factors, making it a solid long-term investment opportunity.",
+              "bear_thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_top_points": [
+                "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+                "Price is below the 20-day moving average.",
+                "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.75,
+              "risk_flags": [
+                "Liquidity risk",
+                "Litigious language appears in recent news",
+                "Quick liquidity risk"
+              ],
+              "dissenting_points": [
+                "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+                "Price is below the 20-day moving average.",
+                "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+                "MACD is below its signal line, indicating weakening momentum."
+              ]
+            }
+          ],
+          "signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ],
+          "recent_bull_theses": [
+            "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+            "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+            "AAPL's strong fundamental metrics, positive macro conditions, and supportive news trends outweigh its liquidity concerns and technical bearish factors, making it a solid long-term investment opportunity."
+          ],
+          "recent_bear_theses": [
+            "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+            "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+            "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity."
+          ],
+          "recurring_risk_flags": [
+            "Liquidity risk",
+            "Oversold volatility risk"
+          ],
+          "recurring_dissenting_points": [
+            "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "Price is below the 20-day moving average.",
+            "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+          ],
+          "ticker": "AAPL"
+        }
+      },
+      "bull_round_1": {
+        "agent_name": "BullAgent",
+        "ticker": "AAPL",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot.",
+          "Industrial production growth is positive in the latest macro snapshot.",
+          "RSI is below 30, suggesting oversold conditions and rebound potential."
+        ],
+        "counter_evidence": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting."
+        ],
+        "rebuttal_points": [
+          "While the current ratio is below 1.0, it is still above 0.9, indicating that liquidity is not a major concern.",
+          "The price being below the 20-day moving average is a short-term bearish signal, but the stock has shown resilience in the past and may rebound soon.",
+          "The 12-day EMA being below the 26-day EMA is a weak momentum signal, but the stock's RSI is oversold, indicating a potential rebound.",
+          "MACD being below its signal line is a weakening momentum signal, but the stock's technical indicators are not uniformly bearish."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Liquidity risk",
+            "Oversold volatility risk"
+          ]
+        }
+      },
+      "bear_round_1": {
+        "agent_name": "BearAgent",
+        "ticker": "AAPL",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting."
+        ],
+        "counter_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot."
+        ],
+        "rebuttal_points": [
+          "While the current ratio is below 1.0, it is still above 0.9, indicating that liquidity is not a major concern.",
+          "The price being below the 20-day moving average is a short-term bearish signal, but the stock has shown resilience in the past and may rebound soon.",
+          "The 12-day EMA being below the 26-day EMA is a weak momentum signal, but the stock's RSI is oversold, indicating a potential rebound.",
+          "MACD being below its signal line is a weakening momentum signal, but the stock's technical indicators are not uniformly bearish."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Liquidity risk",
+            "Oversold volatility risk"
+          ]
+        }
+      },
+      "bull_final": {
+        "agent_name": "BullAgent",
+        "ticker": "AAPL",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot.",
+          "Industrial production growth is positive in the latest macro snapshot.",
+          "RSI is below 30, suggesting oversold conditions and rebound potential."
+        ],
+        "counter_evidence": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting."
+        ],
+        "rebuttal_points": [
+          "While the current ratio is below 1.0, it is still above 0.9, indicating that liquidity is not a major concern.",
+          "The price being below the 20-day moving average is a short-term bearish signal, but the stock has shown resilience in the past and may rebound soon.",
+          "The 12-day EMA being below the 26-day EMA is a weak momentum signal, but the stock's RSI is oversold, indicating a potential rebound.",
+          "MACD being below its signal line is a weakening momentum signal, but the stock's technical indicators are not uniformly bearish."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Liquidity risk",
+            "Oversold volatility risk"
+          ]
+        }
+      },
+      "bear_final": {
+        "agent_name": "BearAgent",
+        "ticker": "AAPL",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting."
+        ],
+        "counter_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot."
+        ],
+        "rebuttal_points": [
+          "While the current ratio is below 1.0, it is still above 0.9, indicating that liquidity is not a major concern.",
+          "The price being below the 20-day moving average is a short-term bearish signal, but the stock has shown resilience in the past and may rebound soon.",
+          "The 12-day EMA being below the 26-day EMA is a weak momentum signal, but the stock's RSI is oversold, indicating a potential rebound.",
+          "MACD being below its signal line is a weakening momentum signal, but the stock's technical indicators are not uniformly bearish."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Liquidity risk",
+            "Oversold volatility risk"
+          ]
+        }
+      },
+      "judge_decision": {
+        "agent_name": "JudgeAgent",
+        "ticker": "AAPL",
+        "analysis_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "position_size": 0.8,
+        "summary": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+        "rationale": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop."
+        ],
+        "dissenting_points": [
+          "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+          "Price is below the 20-day moving average.",
+          "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+          "MACD is below its signal line, indicating weakening momentum."
+        ],
+        "risk_flags": [
+          "Liquidity risk",
+          "Oversold volatility risk"
+        ],
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 1.0,
+          "cross_week_weeks_seen": 3.0,
+          "recent_signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ]
+        }
+      },
+      "source_report_dates": {
+        "fundamental": "2025-10-31",
+        "technical": "2026-01-25",
+        "macro": "2025-12-31",
+        "news_trends": "2026-01-25"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "analyst_reports": [
+        {
+          "agent_name": "FundamentalAnalyst",
+          "ticker": "AMZN",
+          "analysis_date": "2025-10-31",
+          "signal": "bullish",
+          "confidence": 0.8,
+          "summary": "AMZN has strong fundamental metrics, including positive revenue growth, healthy margins, and solid return on equity and assets, but is at risk due to quick liquidity risk.",
+          "bullish_factors": [
+            "Revenue growth is positive and above a modest growth threshold.",
+            "Gross margin is strong.",
+            "Net margin is healthy.",
+            "Return on equity is strong.",
+            "Return on assets is solid.",
+            "Free cash flow is positive.",
+            "Operating cash flow is positive."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [
+            "Quick liquidity risk"
+          ],
+          "key_metrics_used": {
+            "pe_ratio_ttm": null,
+            "pe_ratio_forward": null,
+            "revenue_growth_yoy": 0.1340156221479509,
+            "earnings_growth_yoy": null,
+            "gross_margin": 0.5078509621522015,
+            "operating_margin": 0.0966981001171122,
+            "net_margin": 0.1175951467788576,
+            "debt_to_equity": 0.3663626697977172,
+            "current_ratio": 1.0085555031865407,
+            "quick_ratio": 0.7959794258079059,
+            "roe": 0.2292773062865398,
+            "roa": 0.1164247219135043,
+            "free_cash_flow": 430000000.0,
+            "operating_cash_flow": 35525000000.0,
+            "dividend_yield": null
+          }
+        },
+        {
+          "agent_name": "TechnicalAnalyst",
+          "ticker": "AMZN",
+          "analysis_date": "2026-01-25",
+          "signal": "bullish",
+          "confidence": 0.8,
+          "summary": "AMZN is showing strong bullish signs with multiple indicators supporting positive momentum, but MACD is weakening, slightly offsetting the bullish view.",
+          "bullish_factors": [
+            "Price is above the 20-day moving average.",
+            "The 20-day moving average is above the 50-day moving average.",
+            "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+            "The stock has positive 5-day return momentum.",
+            "The stock has positive 20-day return momentum."
+          ],
+          "bearish_factors": [
+            "MACD is below its signal line, indicating weakening momentum."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "close": 239.16000366210935,
+            "sma_20": 236.74349975585938,
+            "sma_50": 232.36279998779298,
+            "ema_12": 236.7094855702352,
+            "ema_26": 235.34471560887536,
+            "rsi_14": 62.56949927796499,
+            "macd": 1.3647699613598263,
+            "macd_signal": 2.0347016557881723,
+            "return_5d": 0.004114581478143364,
+            "return_20d": 0.030240390673378803,
+            "volatility_20d": 0.016886769473726772,
+            "volume_ratio_20d": 0.9254184533291544,
+            "source_market_date": "2026-01-23"
+          }
+        },
+        {
+          "agent_name": "MacroAnalyst",
+          "ticker": "MACRO",
+          "analysis_date": "2025-12-31",
+          "signal": "bullish",
+          "confidence": 0.59,
+          "summary": "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "bullish_factors": [
+            "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+            "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+            "GDP growth is positive in the latest macro snapshot.",
+            "Industrial production growth is positive in the latest macro snapshot.",
+            "VIX is contained, indicating a calmer risk backdrop.",
+            "Housing permits are improving, which supports cyclical growth."
+          ],
+          "bearish_factors": [
+            "Retail sales are contracting, suggesting weaker consumer demand.",
+            "Payroll employment is contracting.",
+            "Consumer sentiment is weak."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "macro_date": "2025-12-31",
+            "macro_data_lag_days": 0,
+            "three_month_treasury": 3.67,
+            "two_year_treasury": 3.47,
+            "fed_funds_rate": 3.72,
+            "inflation_rate": 0.0029778842870459505,
+            "unemployment": 4.4,
+            "labor_force_participation": 62.4,
+            "ten_year_treasury": 4.18,
+            "yield_spread_10y2y": 0.71,
+            "yield_spread_10y3m": 0.51,
+            "vix": 14.95,
+            "credit_spread": 1.72,
+            "financial_stress_index": null,
+            "yield_curve_proxy": 0.71,
+            "gdp_growth": 0.010434713430533824,
+            "industrial_production_growth": 0.003133370494423358,
+            "retail_sales_growth": -1.3610664227635637e-06,
+            "payroll_employment_growth": -0.00010729004285290534,
+            "consumer_sentiment": 52.9,
+            "housing_permits_growth": 0.048270893371757925
+          }
+        },
+        {
+          "agent_name": "NewsTrendsAnalyst",
+          "ticker": "AMZN",
+          "analysis_date": "2026-01-25",
+          "signal": "neutral",
+          "confidence": 0.55,
+          "summary": "Recent news trends are mixed, without a strong directional edge.",
+          "bullish_factors": [
+            "Google Trends search interest is up 32% week-over-week."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [
+            "No recent company news available"
+          ],
+          "key_metrics_used": {
+            "article_count": 0,
+            "raw_article_count": 0,
+            "relevant_article_count": 0,
+            "relevance_ratio": null,
+            "positive_articles": 0,
+            "negative_articles": 0,
+            "avg_sentiment_score": null,
+            "uncertainty_articles": 0,
+            "litigious_articles": 0,
+            "avg_uncertainty_hits": null,
+            "has_trends_data": true,
+            "current_week_avg": 62.0,
+            "previous_week_avg": 47.0,
+            "wow_change": 0.3191489361702128,
+            "latest_search_interest": 62.0,
+            "current_week_peak": 62.0,
+            "news_score_diff": 0,
+            "trend_score": 1,
+            "combined_score": 0.2
+          }
+        }
+      ],
+      "memory_context": {
+        "short_term_memory": {
+          "ticker": "AMZN",
+          "round_history": [
+            {
+              "round": 1,
+              "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Net margin is healthy."
+              ],
+              "bear_thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+              "bear_top_points": [
+                "Quick liquidity risk",
+                "MACD is below its signal line, indicating weakening momentum.",
+                "Retail sales are contracting, suggesting weaker consumer demand."
+              ],
+              "repeated_bull_points": [],
+              "repeated_bear_points": []
+            }
+          ]
+        },
+        "cross_week_memory": {
+          "recent_weeks": [
+            {
+              "week_end_date": "2026-01-18",
+              "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+              "bear_thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Net margin is healthy."
+              ],
+              "bear_top_points": [
+                "Quick liquidity risk",
+                "The stock has negative 5-day return momentum.",
+                "Retail sales are contracting, suggesting weaker consumer demand."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Overbought risk",
+                "Quick liquidity risk"
+              ],
+              "dissenting_points": [
+                "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+                "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-11",
+              "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+              "bear_thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Net margin is healthy."
+              ],
+              "bear_top_points": [
+                "Quick liquidity risk",
+                "The 20-day moving average is below the 50-day moving average.",
+                "RSI is above 70, suggesting overbought conditions."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Overbought risk",
+                "Quick liquidity risk"
+              ],
+              "dissenting_points": [
+                "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+                "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-04",
+              "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive news trends.",
+              "bear_thesis": "AMZN's fundamental metrics are overstated, and the company is at risk due to quick liquidity risk, negative return momentum, and contracting retail sales.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Net margin is healthy."
+              ],
+              "bear_top_points": [
+                "Quick liquidity risk",
+                "The stock has negative 5-day return momentum.",
+                "The stock has negative 20-day return momentum."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "Quick liquidity risk"
+              ],
+              "dissenting_points": [
+                "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+                "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+              ]
+            }
+          ],
+          "signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ],
+          "recent_bull_theses": [
+            "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+            "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+            "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive news trends."
+          ],
+          "recent_bear_theses": [
+            "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+            "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+            "AMZN's fundamental metrics are overstated, and the company is at risk due to quick liquidity risk, negative return momentum, and contracting retail sales."
+          ],
+          "recurring_risk_flags": [
+            "Quick liquidity risk",
+            "Overbought risk"
+          ],
+          "recurring_dissenting_points": [
+            "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand.",
+            "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors."
+          ],
+          "ticker": "AMZN"
+        }
+      },
+      "bull_round_1": {
+        "agent_name": "BullAgent",
+        "ticker": "AMZN",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Net margin is healthy.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot.",
+          "Industrial production growth is positive in the latest macro snapshot.",
+          "Price is above the 20-day moving average."
+        ],
+        "counter_evidence": [
+          "Quick liquidity risk",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "rebuttal_points": [
+          "The risk of quick liquidity is mitigated by the company's strong cash flow and positive free cash flow.",
+          "The weakening momentum in MACD is offset by the positive technical indicators such as the 20-day moving average and the 12-day EMA.",
+          "The contracting retail sales and payroll employment are not specific to AMZN and are part of a broader macroeconomic trend."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Quick liquidity risk",
+            "Overbought risk"
+          ]
+        }
+      },
+      "bear_round_1": {
+        "agent_name": "BearAgent",
+        "ticker": "AMZN",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "Quick liquidity risk",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "counter_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Net margin is healthy.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot."
+        ],
+        "rebuttal_points": [
+          "The high valuation of AMZN is a concern, as it may indicate that the stock is overpriced.",
+          "The quick liquidity risk is a significant concern, as it may lead to a sharp decline in the stock price.",
+          "The weakening momentum in MACD is a negative technical indicator, which may indicate a decline in the stock price.",
+          "The contracting retail sales and payroll employment are negative macroeconomic trends, which may indicate weaker consumer demand."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Quick liquidity risk",
+            "Overbought risk"
+          ]
+        }
+      },
+      "bull_final": {
+        "agent_name": "BullAgent",
+        "ticker": "AMZN",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Net margin is healthy.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot.",
+          "Industrial production growth is positive in the latest macro snapshot.",
+          "Price is above the 20-day moving average."
+        ],
+        "counter_evidence": [
+          "Quick liquidity risk",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "rebuttal_points": [
+          "The risk of quick liquidity is mitigated by the company's strong cash flow and positive free cash flow.",
+          "The weakening momentum in MACD is offset by the positive technical indicators such as the 20-day moving average and the 12-day EMA.",
+          "The contracting retail sales and payroll employment are not specific to AMZN and are part of a broader macroeconomic trend."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Quick liquidity risk",
+            "Overbought risk"
+          ]
+        }
+      },
+      "bear_final": {
+        "agent_name": "BearAgent",
+        "ticker": "AMZN",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "Quick liquidity risk",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "counter_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Net margin is healthy.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot."
+        ],
+        "rebuttal_points": [
+          "The high valuation of AMZN is a concern, as it may indicate that the stock is overpriced.",
+          "The quick liquidity risk is a significant concern, as it may lead to a sharp decline in the stock price.",
+          "The weakening momentum in MACD is a negative technical indicator, which may indicate a decline in the stock price.",
+          "The contracting retail sales and payroll employment are negative macroeconomic trends, which may indicate weaker consumer demand."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Quick liquidity risk",
+            "Overbought risk"
+          ]
+        }
+      },
+      "judge_decision": {
+        "agent_name": "JudgeAgent",
+        "ticker": "AMZN",
+        "analysis_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "position_size": 0.8,
+        "summary": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+        "rationale": [
+          "The Bull case presented strong evidence of positive fundamental metrics, including revenue growth above a modest growth threshold, strong gross and net margins, and a positive yield-curve proxy.",
+          "The Technical Analyst report also supported a bullish view, with multiple indicators showing positive momentum, including a price above the 20-day moving average and a 12-day EMA above the 26-day EMA.",
+          "The MacroAnalyst report highlighted broadly supportive macro conditions, including a positive yield-curve proxy and a positive 10Y-3M term spread."
+        ],
+        "dissenting_points": [
+          "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+          "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+        ],
+        "risk_flags": [
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 1.0,
+          "cross_week_weeks_seen": 3.0,
+          "recent_signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ]
+        }
+      },
+      "source_report_dates": {
+        "fundamental": "2025-10-31",
+        "technical": "2026-01-25",
+        "macro": "2025-12-31",
+        "news_trends": "2026-01-25"
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "analyst_reports": [
+        {
+          "agent_name": "FundamentalAnalyst",
+          "ticker": "BRK.B",
+          "analysis_date": "2025-11-03",
+          "signal": "bullish",
+          "confidence": 0.8,
+          "summary": "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+          "bullish_factors": [
+            "Operating margin indicates solid operating profitability.",
+            "Net margin is healthy.",
+            "Return on equity is strong.",
+            "Return on assets is solid."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "pe_ratio_ttm": null,
+            "pe_ratio_forward": null,
+            "revenue_growth_yoy": 0.0273820268179473,
+            "earnings_growth_yoy": null,
+            "gross_margin": null,
+            "operating_margin": 0.5977536197781856,
+            "net_margin": 0.4830972437918647,
+            "debt_to_equity": null,
+            "current_ratio": null,
+            "quick_ratio": null,
+            "roe": 0.1764421940686523,
+            "roa": 0.1004793782520353,
+            "free_cash_flow": null,
+            "operating_cash_flow": null,
+            "dividend_yield": null
+          }
+        },
+        {
+          "agent_name": "TechnicalAnalyst",
+          "ticker": "BRK.B",
+          "analysis_date": "2026-01-25",
+          "signal": "bullish",
+          "confidence": 0.6,
+          "summary": "The stock has oversold conditions and rebound potential, but is also showing signs of weak momentum and negative return momentum, suggesting a cautious bullish view.",
+          "bullish_factors": [
+            "RSI is below 30, suggesting oversold conditions and rebound potential."
+          ],
+          "bearish_factors": [
+            "Price is below the 20-day moving average.",
+            "The 20-day moving average is below the 50-day moving average.",
+            "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 5-day return momentum.",
+            "The stock has negative 20-day return momentum."
+          ],
+          "risk_flags": [
+            "Oversold volatility risk"
+          ],
+          "key_metrics_used": {
+            "close": 478.9700012207031,
+            "sma_20": 495.1054962158203,
+            "sma_50": 499.7759991455078,
+            "ema_12": 489.7779747971257,
+            "ema_26": 494.07815460831023,
+            "rsi_14": 22.27045549202994,
+            "macd": -4.300179811184535,
+            "macd_signal": -2.420908376977467,
+            "return_5d": -0.02770897249762916,
+            "return_20d": -0.04303611940749885,
+            "volatility_20d": 0.006116934371045521,
+            "volume_ratio_20d": 1.2902996126680337,
+            "source_market_date": "2026-01-23"
+          }
+        },
+        {
+          "agent_name": "MacroAnalyst",
+          "ticker": "MACRO",
+          "analysis_date": "2025-12-31",
+          "signal": "bullish",
+          "confidence": 0.59,
+          "summary": "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "bullish_factors": [
+            "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+            "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+            "GDP growth is positive in the latest macro snapshot.",
+            "Industrial production growth is positive in the latest macro snapshot.",
+            "VIX is contained, indicating a calmer risk backdrop.",
+            "Housing permits are improving, which supports cyclical growth."
+          ],
+          "bearish_factors": [
+            "Retail sales are contracting, suggesting weaker consumer demand.",
+            "Payroll employment is contracting.",
+            "Consumer sentiment is weak."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "macro_date": "2025-12-31",
+            "macro_data_lag_days": 0,
+            "three_month_treasury": 3.67,
+            "two_year_treasury": 3.47,
+            "fed_funds_rate": 3.72,
+            "inflation_rate": 0.0029778842870459505,
+            "unemployment": 4.4,
+            "labor_force_participation": 62.4,
+            "ten_year_treasury": 4.18,
+            "yield_spread_10y2y": 0.71,
+            "yield_spread_10y3m": 0.51,
+            "vix": 14.95,
+            "credit_spread": 1.72,
+            "financial_stress_index": null,
+            "yield_curve_proxy": 0.71,
+            "gdp_growth": 0.010434713430533824,
+            "industrial_production_growth": 0.003133370494423358,
+            "retail_sales_growth": -1.3610664227635637e-06,
+            "payroll_employment_growth": -0.00010729004285290534,
+            "consumer_sentiment": 52.9,
+            "housing_permits_growth": 0.048270893371757925
+          }
+        },
+        {
+          "agent_name": "NewsTrendsAnalyst",
+          "ticker": "BRK.B",
+          "analysis_date": "2026-01-25",
+          "signal": "bearish",
+          "confidence": 0.66,
+          "summary": "Recent news trends lean cautious, with more bearish than bullish evidence.",
+          "bullish_factors": [],
+          "bearish_factors": [
+            "Recent company news flow is majority negative.",
+            "Average LM news sentiment is modestly negative."
+          ],
+          "risk_flags": [
+            "Litigious language appears in recent news"
+          ],
+          "key_metrics_used": {
+            "article_count": 23,
+            "raw_article_count": 23,
+            "relevant_article_count": 0,
+            "relevance_ratio": 0.0,
+            "positive_articles": 6,
+            "negative_articles": 8,
+            "avg_sentiment_score": -0.34782608695652173,
+            "uncertainty_articles": 9,
+            "litigious_articles": 1,
+            "avg_uncertainty_hits": 0.6956521739130435,
+            "has_trends_data": true,
+            "current_week_avg": 55.0,
+            "previous_week_avg": 53.0,
+            "wow_change": 0.03773584905660377,
+            "latest_search_interest": 55.0,
+            "current_week_peak": 55.0,
+            "news_score_diff": -2,
+            "trend_score": 0,
+            "combined_score": -0.8
+          }
+        }
+      ],
+      "memory_context": {
+        "short_term_memory": {
+          "ticker": "BRK.B",
+          "round_history": [
+            {
+              "round": 1,
+              "bull_thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+              "bull_top_points": [
+                "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+              "bear_top_points": [
+                "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+                "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price.",
+                "MACD is below its signal line, indicating weakening momentum."
+              ],
+              "repeated_bull_points": [],
+              "repeated_bear_points": []
+            }
+          ]
+        },
+        "cross_week_memory": {
+          "recent_weeks": [
+            {
+              "week_end_date": "2026-01-18",
+              "bull_thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+              "bear_thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+              "bull_top_points": [
+                "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_top_points": [
+                "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+                "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price.",
+                "MACD is below its signal line, indicating weakening momentum."
+              ],
+              "judge_signal": "bearish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "MACD is below its signal line, indicating weakening momentum",
+                "Price is below the 20-day moving average"
+              ],
+              "dissenting_points": [
+                "BullAgent's rebuttal points that the company's strong operating profitability, healthy net margin, and solid return on equity and assets outweigh the bearish technical factors are not convincing enough to overcome the bearish case.",
+                "The positive macro conditions and recent news trends presented by BullAgent are not sufficient to counter the bearish technical factors presented by BearAgent and TechnicalAnalyst."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-11",
+              "bull_thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+              "bear_thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+              "bull_top_points": [
+                "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_top_points": [
+                "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+                "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "MACD is below its signal line, indicating weakening momentum",
+                "Price is below the 20-day moving average"
+              ],
+              "dissenting_points": [
+                "The bearish technical factors outweigh the company's strong operating profitability and positive macro conditions.",
+                "The negative return momentum and weakening momentum are more significant than the company's solid return on equity and assets."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-04",
+              "bull_thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+              "bear_thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+              "bull_top_points": [
+                "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_top_points": [
+                "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+                "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "MACD is below its signal line, indicating weakening momentum",
+                "Price is below the 20-day moving average"
+              ],
+              "dissenting_points": [
+                "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors."
+              ]
+            }
+          ],
+          "signal_history": [
+            "bearish",
+            "bullish",
+            "bullish"
+          ],
+          "recent_bull_theses": [
+            "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+            "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+            "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends."
+          ],
+          "recent_bear_theses": [
+            "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+            "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+            "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions."
+          ],
+          "recurring_risk_flags": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum",
+            "Price is below the 20-day moving average"
+          ],
+          "recurring_dissenting_points": [],
+          "ticker": "BRK.B"
+        }
+      },
+      "bull_round_1": {
+        "agent_name": "BullAgent",
+        "ticker": "BRK.B",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "counter_evidence": [
+          "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price."
+        ],
+        "rebuttal_points": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets outweigh the bearish technical factors.",
+          "The positive macro conditions and recent news trends presented by BullAgent are sufficient to counter the bearish technical factors presented by BearAgent and TechnicalAnalyst."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum",
+            "Price is below the 20-day moving average"
+          ]
+        }
+      },
+      "bear_round_1": {
+        "agent_name": "BearAgent",
+        "ticker": "BRK.B",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price.",
+          "MACD is below its signal line, indicating weakening momentum."
+        ],
+        "counter_evidence": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "rebuttal_points": [
+          "The bearish technical factors presented by TechnicalAnalyst outweigh the company's strong operating profitability and positive macro conditions.",
+          "The negative return momentum and weakening momentum are more significant than the company's solid return on equity and assets.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.6,
+          "evidence_balance": 0.5
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum",
+            "Price is below the 20-day moving average"
+          ]
+        }
+      },
+      "bull_final": {
+        "agent_name": "BullAgent",
+        "ticker": "BRK.B",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "counter_evidence": [
+          "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price."
+        ],
+        "rebuttal_points": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets outweigh the bearish technical factors.",
+          "The positive macro conditions and recent news trends presented by BullAgent are sufficient to counter the bearish technical factors presented by BearAgent and TechnicalAnalyst."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum",
+            "Price is below the 20-day moving average"
+          ]
+        }
+      },
+      "bear_final": {
+        "agent_name": "BearAgent",
+        "ticker": "BRK.B",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price.",
+          "MACD is below its signal line, indicating weakening momentum."
+        ],
+        "counter_evidence": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "rebuttal_points": [
+          "The bearish technical factors presented by TechnicalAnalyst outweigh the company's strong operating profitability and positive macro conditions.",
+          "The negative return momentum and weakening momentum are more significant than the company's solid return on equity and assets.",
+          "Litigious language appears in recent news, which could negatively impact the company's reputation and stock price."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.6,
+          "evidence_balance": 0.5
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum",
+            "Price is below the 20-day moving average"
+          ]
+        }
+      },
+      "judge_decision": {
+        "agent_name": "JudgeAgent",
+        "ticker": "BRK.B",
+        "analysis_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "position_size": 0.8,
+        "summary": "The Bull case presented by BullAgent is more convincing than the Bear case presented by BearAgent, due to the strong operating profitability, healthy net margin, and solid return on equity and assets of the company, supported by positive macro conditions and recent news trends.",
+        "rationale": [
+          "The company's strong operating profitability, healthy net margin, and solid return on equity and assets outweigh the bearish technical factors.",
+          "The positive macro conditions and recent news trends presented by BullAgent are sufficient to counter the bearish technical factors presented by BearAgent and TechnicalAnalyst."
+        ],
+        "dissenting_points": [
+          "The bearish technical factors presented by TechnicalAnalyst outweigh the company's strong operating profitability and positive macro conditions.",
+          "The negative return momentum and weakening momentum are more significant than the company's solid return on equity and assets."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum",
+          "Price is below the 20-day moving average"
+        ],
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 1.0,
+          "cross_week_weeks_seen": 3.0,
+          "recent_signal_history": [
+            "bearish",
+            "bullish",
+            "bullish"
+          ]
+        }
+      },
+      "source_report_dates": {
+        "fundamental": "2025-11-03",
+        "technical": "2026-01-25",
+        "macro": "2025-12-31",
+        "news_trends": "2026-01-25"
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "analyst_reports": [
+        {
+          "agent_name": "FundamentalAnalyst",
+          "ticker": "GOOGL",
+          "analysis_date": "2025-10-30",
+          "signal": "bullish",
+          "confidence": 0.8,
+          "summary": "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "bullish_factors": [
+            "Return on equity is strong.",
+            "Return on assets is solid.",
+            "Current ratio suggests adequate short-term liquidity.",
+            "Free cash flow is positive.",
+            "Operating cash flow is positive."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "pe_ratio_ttm": null,
+            "pe_ratio_forward": null,
+            "revenue_growth_yoy": null,
+            "earnings_growth_yoy": null,
+            "gross_margin": null,
+            "operating_margin": null,
+            "net_margin": null,
+            "debt_to_equity": 0.0871436436811617,
+            "current_ratio": 1.7473329984932195,
+            "quick_ratio": 1.7473329984932195,
+            "roe": 0.3616643445938785,
+            "roa": 0.2608091054655534,
+            "free_cash_flow": 24461000000.0,
+            "operating_cash_flow": 48414000000.0,
+            "dividend_yield": null
+          }
+        },
+        {
+          "agent_name": "TechnicalAnalyst",
+          "ticker": "GOOGL",
+          "analysis_date": "2026-01-25",
+          "signal": "bullish",
+          "confidence": 0.7,
+          "summary": "GOOGL is showing positive momentum with price above the 20-day moving average and a positive 20-day return momentum, but MACD is below its signal line and the stock has negative 5-day return momentum.",
+          "bullish_factors": [
+            "Price is above the 20-day moving average.",
+            "The 20-day moving average is above the 50-day moving average.",
+            "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+            "The stock has positive 20-day return momentum."
+          ],
+          "bearish_factors": [
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 5-day return momentum."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "close": 327.6993103027344,
+            "sma_20": 323.0390991210937,
+            "sma_50": 312.4868988037109,
+            "ema_12": 326.81662737298547,
+            "ema_26": 321.0694282681828,
+            "rsi_14": 62.693644199409846,
+            "macd": 5.747199104802689,
+            "macd_signal": 6.252417841730532,
+            "return_5d": -0.014574193088947474,
+            "return_20d": 0.04320021372970473,
+            "volatility_20d": 0.011059285684251983,
+            "volume_ratio_20d": 0.9919262367580302,
+            "source_market_date": "2026-01-23"
+          }
+        },
+        {
+          "agent_name": "MacroAnalyst",
+          "ticker": "MACRO",
+          "analysis_date": "2025-12-31",
+          "signal": "bullish",
+          "confidence": 0.59,
+          "summary": "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "bullish_factors": [
+            "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+            "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+            "GDP growth is positive in the latest macro snapshot.",
+            "Industrial production growth is positive in the latest macro snapshot.",
+            "VIX is contained, indicating a calmer risk backdrop.",
+            "Housing permits are improving, which supports cyclical growth."
+          ],
+          "bearish_factors": [
+            "Retail sales are contracting, suggesting weaker consumer demand.",
+            "Payroll employment is contracting.",
+            "Consumer sentiment is weak."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "macro_date": "2025-12-31",
+            "macro_data_lag_days": 0,
+            "three_month_treasury": 3.67,
+            "two_year_treasury": 3.47,
+            "fed_funds_rate": 3.72,
+            "inflation_rate": 0.0029778842870459505,
+            "unemployment": 4.4,
+            "labor_force_participation": 62.4,
+            "ten_year_treasury": 4.18,
+            "yield_spread_10y2y": 0.71,
+            "yield_spread_10y3m": 0.51,
+            "vix": 14.95,
+            "credit_spread": 1.72,
+            "financial_stress_index": null,
+            "yield_curve_proxy": 0.71,
+            "gdp_growth": 0.010434713430533824,
+            "industrial_production_growth": 0.003133370494423358,
+            "retail_sales_growth": -1.3610664227635637e-06,
+            "payroll_employment_growth": -0.00010729004285290534,
+            "consumer_sentiment": 52.9,
+            "housing_permits_growth": 0.048270893371757925
+          }
+        },
+        {
+          "agent_name": "NewsTrendsAnalyst",
+          "ticker": "GOOGL",
+          "analysis_date": "2026-01-25",
+          "signal": "neutral",
+          "confidence": 0.55,
+          "summary": "Recent news trends are mixed, without a strong directional edge.",
+          "bullish_factors": [
+            "Google Trends search interest is up 28% week-over-week."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [
+            "No recent company news available"
+          ],
+          "key_metrics_used": {
+            "article_count": 0,
+            "raw_article_count": 0,
+            "relevant_article_count": 0,
+            "relevance_ratio": null,
+            "positive_articles": 0,
+            "negative_articles": 0,
+            "avg_sentiment_score": null,
+            "uncertainty_articles": 0,
+            "litigious_articles": 0,
+            "avg_uncertainty_hits": null,
+            "has_trends_data": true,
+            "current_week_avg": 32.0,
+            "previous_week_avg": 25.0,
+            "wow_change": 0.28,
+            "latest_search_interest": 32.0,
+            "current_week_peak": 32.0,
+            "news_score_diff": 0,
+            "trend_score": 1,
+            "combined_score": 0.2
+          }
+        }
+      ],
+      "memory_context": {
+        "short_term_memory": {
+          "ticker": "GOOGL",
+          "round_history": [
+            {
+              "round": 1,
+              "bull_thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+              "bull_top_points": [
+                "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_thesis": "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+              "bear_top_points": [
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum.",
+                "Litigious language appears in recent news"
+              ],
+              "repeated_bull_points": [],
+              "repeated_bear_points": []
+            }
+          ]
+        },
+        "cross_week_memory": {
+          "recent_weeks": [
+            {
+              "week_end_date": "2026-01-18",
+              "bull_thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+              "bear_thesis": "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+              "bull_top_points": [
+                "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_top_points": [
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum.",
+                "Litigious language appears in recent news"
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "MACD is below its signal line, indicating weakening momentum.",
+                "Overbought risk",
+                "RSI is above 70, suggesting overbought conditions.",
+                "The stock has negative 20-day return momentum."
+              ],
+              "dissenting_points": [
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum.",
+                "Litigious language appears in recent news"
+              ]
+            },
+            {
+              "week_end_date": "2026-01-11",
+              "bull_thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+              "bear_thesis": "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+              "bull_top_points": [
+                "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_top_points": [
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum.",
+                "Litigious language appears in recent news"
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "MACD is below its signal line, indicating weakening momentum.",
+                "Overbought risk",
+                "RSI is above 70, suggesting overbought conditions.",
+                "The stock has negative 20-day return momentum."
+              ],
+              "dissenting_points": [
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum.",
+                "Litigious language appears in recent news"
+              ]
+            },
+            {
+              "week_end_date": "2026-01-04",
+              "bull_thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+              "bear_thesis": "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+              "bull_top_points": [
+                "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+                "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+                "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+              ],
+              "bear_top_points": [
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum.",
+                "Litigious language appears in recent news"
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum."
+              ],
+              "dissenting_points": [
+                "The Bear case presents some valid points, including the presence of bearish technical indicators and risk flags.",
+                "The mixed momentum signals are a neutralizing factor, but the overall trend is still bearish."
+              ]
+            }
+          ],
+          "signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ],
+          "recent_bull_theses": [
+            "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+            "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+            "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends."
+          ],
+          "recent_bear_theses": [
+            "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+            "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+            "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook."
+          ],
+          "recurring_risk_flags": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 20-day return momentum.",
+            "Overbought risk"
+          ],
+          "recurring_dissenting_points": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 20-day return momentum."
+          ],
+          "ticker": "GOOGL"
+        }
+      },
+      "bull_round_1": {
+        "agent_name": "BullAgent",
+        "ticker": "GOOGL",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "counter_evidence": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "rebuttal_points": [
+          "The Bear case presents some valid points, including the presence of bearish technical indicators and risk flags.",
+          "The mixed momentum signals are a neutralizing factor, but the overall trend is still bearish."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 20-day return momentum."
+          ]
+        }
+      },
+      "bear_round_1": {
+        "agent_name": "BearAgent",
+        "ticker": "GOOGL",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+        "confidence": 0.65,
+        "supporting_evidence": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "counter_evidence": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "rebuttal_points": [
+          "The Bull case relies heavily on strong fundamentals, but these are overshadowed by bearish technical indicators and risk flags.",
+          "The mixed momentum signals are a neutralizing factor, but the overall trend is still bearish."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.7,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 20-day return momentum."
+          ]
+        }
+      },
+      "bull_final": {
+        "agent_name": "BullAgent",
+        "ticker": "GOOGL",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "counter_evidence": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "rebuttal_points": [
+          "The Bear case presents some valid points, including the presence of bearish technical indicators and risk flags.",
+          "The mixed momentum signals are a neutralizing factor, but the overall trend is still bearish."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 20-day return momentum."
+          ]
+        }
+      },
+      "bear_final": {
+        "agent_name": "BearAgent",
+        "ticker": "GOOGL",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "GOOGL's strong fundamentals are overshadowed by bearish technical indicators and risk flags, leading to a bearish outlook.",
+        "confidence": 0.65,
+        "supporting_evidence": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "counter_evidence": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "rebuttal_points": [
+          "The Bull case relies heavily on strong fundamentals, but these are overshadowed by bearish technical indicators and risk flags.",
+          "The mixed momentum signals are a neutralizing factor, but the overall trend is still bearish."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.7,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Litigious language appears in recent news",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 20-day return momentum."
+          ]
+        }
+      },
+      "judge_decision": {
+        "agent_name": "JudgeAgent",
+        "ticker": "GOOGL",
+        "analysis_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "position_size": 0.8,
+        "summary": "The Bull case presents a more convincing argument, citing strong fundamentals, positive macro conditions, and supportive news trends.",
+        "rationale": [
+          "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+          "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "dissenting_points": [
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Litigious language appears in recent news"
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum."
+        ],
+        "score_breakdown": {
+          "llm_margin": 0.8,
+          "llm_conviction": 0.9
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 1.0,
+          "cross_week_weeks_seen": 3.0,
+          "recent_signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ]
+        }
+      },
+      "source_report_dates": {
+        "fundamental": "2025-10-30",
+        "technical": "2026-01-25",
+        "macro": "2025-12-31",
+        "news_trends": "2026-01-25"
+      }
+    },
+    {
+      "ticker": "LLY",
+      "analyst_reports": [
+        {
+          "agent_name": "FundamentalAnalyst",
+          "ticker": "LLY",
+          "analysis_date": "2025-10-30",
+          "signal": "bullish",
+          "confidence": 0.9,
+          "summary": "Eli Lilly has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, with no bearish factors present.",
+          "bullish_factors": [
+            "Revenue growth is positive and above a modest growth threshold.",
+            "Gross margin is strong.",
+            "Operating margin indicates solid operating profitability.",
+            "Net margin is healthy.",
+            "Return on equity is strong.",
+            "Return on assets is solid.",
+            "Current ratio suggests adequate short-term liquidity.",
+            "Free cash flow is positive.",
+            "Operating cash flow is positive."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "pe_ratio_ttm": null,
+            "pe_ratio_forward": null,
+            "revenue_growth_yoy": 0.5386525163692948,
+            "earnings_growth_yoy": null,
+            "gross_margin": 0.8290816326530612,
+            "operating_margin": 0.410913140311804,
+            "net_margin": 0.3171730830416799,
+            "debt_to_equity": 1.786494517364132,
+            "current_ratio": 1.546335533084709,
+            "quick_ratio": 1.2428944044602883,
+            "roe": 0.9384994935549084,
+            "roa": 0.1942830494347259,
+            "free_cash_flow": 6027700000.0,
+            "operating_cash_flow": 8835900000.0,
+            "dividend_yield": null
+          }
+        },
+        {
+          "agent_name": "TechnicalAnalyst",
+          "ticker": "LLY",
+          "analysis_date": "2026-01-25",
+          "signal": "bearish",
+          "confidence": 0.7,
+          "summary": "The stock has bearish momentum indicators and is trading below its short-term moving averages, outweighing its positive momentum and return metrics.",
+          "bullish_factors": [
+            "The 20-day moving average is above the 50-day moving average.",
+            "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+            "The stock has positive 5-day return momentum."
+          ],
+          "bearish_factors": [
+            "Price is below the 20-day moving average.",
+            "MACD is below its signal line, indicating weakening momentum.",
+            "The stock has negative 20-day return momentum."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "close": 1062.5167236328125,
+            "sma_20": 1068.4651977539063,
+            "sma_50": 1050.7811706542968,
+            "ema_12": 1064.212237480055,
+            "ema_26": 1057.291505838543,
+            "rsi_14": 47.25704298694192,
+            "macd": 6.92073164151202,
+            "macd_signal": 9.875313399761293,
+            "return_5d": 0.03032046676191613,
+            "return_20d": -0.006858547003524618,
+            "volatility_20d": 0.020408598106705683,
+            "volume_ratio_20d": 1.000053996513368,
+            "source_market_date": "2026-01-23"
+          }
+        },
+        {
+          "agent_name": "MacroAnalyst",
+          "ticker": "MACRO",
+          "analysis_date": "2025-12-31",
+          "signal": "bullish",
+          "confidence": 0.59,
+          "summary": "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "bullish_factors": [
+            "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+            "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+            "GDP growth is positive in the latest macro snapshot.",
+            "Industrial production growth is positive in the latest macro snapshot.",
+            "VIX is contained, indicating a calmer risk backdrop.",
+            "Housing permits are improving, which supports cyclical growth."
+          ],
+          "bearish_factors": [
+            "Retail sales are contracting, suggesting weaker consumer demand.",
+            "Payroll employment is contracting.",
+            "Consumer sentiment is weak."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "macro_date": "2025-12-31",
+            "macro_data_lag_days": 0,
+            "three_month_treasury": 3.67,
+            "two_year_treasury": 3.47,
+            "fed_funds_rate": 3.72,
+            "inflation_rate": 0.0029778842870459505,
+            "unemployment": 4.4,
+            "labor_force_participation": 62.4,
+            "ten_year_treasury": 4.18,
+            "yield_spread_10y2y": 0.71,
+            "yield_spread_10y3m": 0.51,
+            "vix": 14.95,
+            "credit_spread": 1.72,
+            "financial_stress_index": null,
+            "yield_curve_proxy": 0.71,
+            "gdp_growth": 0.010434713430533824,
+            "industrial_production_growth": 0.003133370494423358,
+            "retail_sales_growth": -1.3610664227635637e-06,
+            "payroll_employment_growth": -0.00010729004285290534,
+            "consumer_sentiment": 52.9,
+            "housing_permits_growth": 0.048270893371757925
+          }
+        },
+        {
+          "agent_name": "NewsTrendsAnalyst",
+          "ticker": "LLY",
+          "analysis_date": "2026-01-25",
+          "signal": "bullish",
+          "confidence": 0.7,
+          "summary": "Recent news trends are broadly supportive, with more bullish than bearish evidence.",
+          "bullish_factors": [
+            "Recent company news flow is majority positive.",
+            "Average LM news sentiment is modestly positive."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [
+            "Litigious language appears in recent news"
+          ],
+          "key_metrics_used": {
+            "article_count": 81,
+            "raw_article_count": 81,
+            "relevant_article_count": 45,
+            "relevance_ratio": 0.5555555555555556,
+            "positive_articles": 35,
+            "negative_articles": 22,
+            "avg_sentiment_score": 0.3333333333333333,
+            "uncertainty_articles": 16,
+            "litigious_articles": 14,
+            "avg_uncertainty_hits": 0.32098765432098764,
+            "has_trends_data": true,
+            "current_week_avg": 60.0,
+            "previous_week_avg": 53.0,
+            "wow_change": 0.1320754716981132,
+            "latest_search_interest": 60.0,
+            "current_week_peak": 60.0,
+            "news_score_diff": 2,
+            "trend_score": 0,
+            "combined_score": 0.8
+          }
+        }
+      ],
+      "memory_context": {
+        "short_term_memory": {
+          "ticker": "LLY",
+          "round_history": [
+            {
+              "round": 1,
+              "bull_thesis": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_thesis": "Eli Lilly's bearish technical signals and macro risks outweigh its strong fundamental metrics.",
+              "bear_top_points": [
+                "Price is below the 20-day moving average.",
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum."
+              ],
+              "repeated_bull_points": [],
+              "repeated_bear_points": []
+            }
+          ]
+        },
+        "cross_week_memory": {
+          "recent_weeks": [
+            {
+              "week_end_date": "2026-01-18",
+              "bull_thesis": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+              "bear_thesis": "Eli Lilly's strong fundamental metrics are not enough to offset the bearish technical signals and macro risks.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_top_points": [
+                "Price is below the 20-day moving average.",
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 5-day return momentum."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Low relative trading volume",
+                "Negative 20-day return momentum",
+                "Weak consumer sentiment",
+                "Weakening housing permits",
+                "Weakening momentum"
+              ],
+              "dissenting_points": [
+                "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+                "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-11",
+              "bull_thesis": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+              "bear_thesis": "Eli Lilly's strong fundamental metrics are not enough to offset the bearish technical signals and macro risks.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_top_points": [
+                "Price is below the 20-day moving average.",
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 5-day return momentum."
+              ],
+              "judge_signal": "neutral",
+              "judge_confidence": 0.5,
+              "risk_flags": [
+                "Low relative trading volume",
+                "Negative 20-day return momentum",
+                "Weak consumer sentiment",
+                "Weakening housing permits",
+                "Weakening momentum"
+              ],
+              "dissenting_points": [
+                "The Bull case points out that Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+                "The FundamentalAnalyst's report notes that Eli Lilly has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, with no bearish factors present."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-04",
+              "bull_thesis": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+              "bear_thesis": "Eli Lilly's strong fundamental metrics are not enough to offset the bearish technical signals and macro risks.",
+              "bull_top_points": [
+                "Revenue growth is positive and above a modest growth threshold.",
+                "Gross margin is strong.",
+                "Operating margin indicates solid operating profitability."
+              ],
+              "bear_top_points": [
+                "MACD is below its signal line, indicating weakening momentum.",
+                "The stock has negative 20-day return momentum.",
+                "Consumer sentiment is weak."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Litigious language appears in recent news",
+                "Low relative trading volume",
+                "Negative 20-day return momentum",
+                "Weak consumer sentiment",
+                "Weakening housing permits",
+                "Weakening momentum"
+              ],
+              "dissenting_points": [
+                "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+                "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+              ]
+            }
+          ],
+          "signal_history": [
+            "bullish",
+            "neutral",
+            "bullish"
+          ],
+          "recent_bull_theses": [
+            "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+            "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+            "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance."
+          ],
+          "recent_bear_theses": [
+            "Eli Lilly's strong fundamental metrics are not enough to offset the bearish technical signals and macro risks.",
+            "Eli Lilly's strong fundamental metrics are not enough to offset the bearish technical signals and macro risks.",
+            "Eli Lilly's strong fundamental metrics are not enough to offset the bearish technical signals and macro risks."
+          ],
+          "recurring_risk_flags": [
+            "Low relative trading volume",
+            "Negative 20-day return momentum",
+            "Weak consumer sentiment",
+            "Weakening housing permits"
+          ],
+          "recurring_dissenting_points": [
+            "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+            "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+          ],
+          "ticker": "LLY"
+        }
+      },
+      "bull_round_1": {
+        "agent_name": "BullAgent",
+        "ticker": "LLY",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot.",
+          "Industrial production growth is positive in the latest macro snapshot.",
+          "VIX is contained, indicating a calmer risk backdrop."
+        ],
+        "counter_evidence": [
+          "Price is below the 20-day moving average.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "rebuttal_points": [
+          "The Bull case points out that Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+          "The FundamentalAnalyst's report notes that Eli Lilly has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, with no bearish factors present."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Low relative trading volume",
+            "Negative 20-day return momentum",
+            "Weak consumer sentiment"
+          ]
+        }
+      },
+      "bear_round_1": {
+        "agent_name": "BearAgent",
+        "ticker": "LLY",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "Eli Lilly's bearish technical signals and macro risks outweigh its strong fundamental metrics.",
+        "confidence": 0.65,
+        "supporting_evidence": [
+          "Price is below the 20-day moving average.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "counter_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot."
+        ],
+        "rebuttal_points": [
+          "The Bull case points out that Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+          "However, the TechnicalAnalyst's report notes that the stock has bearish momentum indicators and is trading below its short-term moving averages, outweighing its positive momentum and return metrics."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.6,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Low relative trading volume",
+            "Negative 20-day return momentum",
+            "Weak consumer sentiment"
+          ]
+        }
+      },
+      "bull_final": {
+        "agent_name": "BullAgent",
+        "ticker": "LLY",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot.",
+          "Industrial production growth is positive in the latest macro snapshot.",
+          "VIX is contained, indicating a calmer risk backdrop."
+        ],
+        "counter_evidence": [
+          "Price is below the 20-day moving average.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "rebuttal_points": [
+          "The Bull case points out that Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+          "The FundamentalAnalyst's report notes that Eli Lilly has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, with no bearish factors present."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Low relative trading volume",
+            "Negative 20-day return momentum",
+            "Weak consumer sentiment"
+          ]
+        }
+      },
+      "bear_final": {
+        "agent_name": "BearAgent",
+        "ticker": "LLY",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "Eli Lilly's bearish technical signals and macro risks outweigh its strong fundamental metrics.",
+        "confidence": 0.65,
+        "supporting_evidence": [
+          "Price is below the 20-day moving average.",
+          "MACD is below its signal line, indicating weakening momentum.",
+          "The stock has negative 20-day return momentum.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak."
+        ],
+        "counter_evidence": [
+          "Revenue growth is positive and above a modest growth threshold.",
+          "Gross margin is strong.",
+          "Operating margin indicates solid operating profitability.",
+          "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+          "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+          "GDP growth is positive in the latest macro snapshot."
+        ],
+        "rebuttal_points": [
+          "The Bull case points out that Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+          "However, the TechnicalAnalyst's report notes that the stock has bearish momentum indicators and is trading below its short-term moving averages, outweighing its positive momentum and return metrics."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.6,
+          "evidence_balance": 0.7
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Low relative trading volume",
+            "Negative 20-day return momentum",
+            "Weak consumer sentiment"
+          ]
+        }
+      },
+      "judge_decision": {
+        "agent_name": "JudgeAgent",
+        "ticker": "LLY",
+        "analysis_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "position_size": 0.8,
+        "summary": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+        "rationale": [
+          "The Bull case points out that Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+          "The FundamentalAnalyst's report notes that Eli Lilly has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, with no bearish factors present.",
+          "The MacroAnalyst's report notes that macro conditions are broadly supportive, with more bullish than bearish evidence."
+        ],
+        "dissenting_points": [
+          "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+          "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+        ],
+        "risk_flags": [
+          "Litigious language appears in recent news",
+          "Low relative trading volume",
+          "Negative 20-day return momentum",
+          "Weak consumer sentiment",
+          "Weakening housing permits",
+          "Weakening momentum"
+        ],
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 1.0,
+          "cross_week_weeks_seen": 3.0,
+          "recent_signal_history": [
+            "bullish",
+            "neutral",
+            "bullish"
+          ]
+        }
+      },
+      "source_report_dates": {
+        "fundamental": "2025-10-30",
+        "technical": "2026-01-25",
+        "macro": "2025-12-31",
+        "news_trends": "2026-01-25"
+      }
+    },
+    {
+      "ticker": "XOM",
+      "analyst_reports": [
+        {
+          "agent_name": "FundamentalAnalyst",
+          "ticker": "XOM",
+          "analysis_date": "2025-11-03",
+          "signal": "bullish",
+          "confidence": 0.8,
+          "summary": "ExxonMobil (XOM) has a solid financial position with positive free cash flow and operating cash flow, but is exposed to quick liquidity risk.",
+          "bullish_factors": [
+            "Return on assets is solid.",
+            "Free cash flow is positive.",
+            "Operating cash flow is positive."
+          ],
+          "bearish_factors": [],
+          "risk_flags": [
+            "Quick liquidity risk"
+          ],
+          "key_metrics_used": {
+            "pe_ratio_ttm": null,
+            "pe_ratio_forward": null,
+            "revenue_growth_yoy": null,
+            "earnings_growth_yoy": null,
+            "gross_margin": null,
+            "operating_margin": null,
+            "net_margin": null,
+            "debt_to_equity": 0.1613288251119699,
+            "current_ratio": 1.1368657675016056,
+            "quick_ratio": 0.7869877970456005,
+            "roe": 0.115873058516048,
+            "roa": 0.0664524365012985,
+            "free_cash_flow": 6061000000.0,
+            "operating_cash_flow": 14788000000.0,
+            "dividend_yield": null
+          }
+        },
+        {
+          "agent_name": "TechnicalAnalyst",
+          "ticker": "XOM",
+          "analysis_date": "2026-01-25",
+          "signal": "neutral",
+          "confidence": 0.5,
+          "summary": "The stock has both bullish and bearish factors, resulting in a neutral view. The overbought risk flag suggests caution, but the positive momentum indicators are not yet strongly bearish.",
+          "bullish_factors": [
+            "Price is above the 20-day moving average.",
+            "The 20-day moving average is above the 50-day moving average.",
+            "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+            "MACD is above its signal line, indicating positive momentum.",
+            "The stock has positive 5-day return momentum.",
+            "The stock has positive 20-day return momentum."
+          ],
+          "bearish_factors": [
+            "RSI is above 70, suggesting overbought conditions."
+          ],
+          "risk_flags": [
+            "Overbought risk"
+          ],
+          "key_metrics_used": {
+            "close": 134.0763397216797,
+            "sma_20": 124.5562873840332,
+            "sma_50": 119.7263247680664,
+            "ema_12": 128.41963993021668,
+            "ema_26": 124.44704187470472,
+            "rsi_14": 70.98094795636278,
+            "macd": 3.972598055511952,
+            "macd_signal": 3.0010494922901403,
+            "return_5d": 0.04522572716704221,
+            "return_20d": 0.13021280241055067,
+            "volatility_20d": 0.017077495406863912,
+            "volume_ratio_20d": 1.0346427804648266,
+            "source_market_date": "2026-01-23"
+          }
+        },
+        {
+          "agent_name": "MacroAnalyst",
+          "ticker": "MACRO",
+          "analysis_date": "2025-12-31",
+          "signal": "bullish",
+          "confidence": 0.59,
+          "summary": "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+          "bullish_factors": [
+            "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+            "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+            "GDP growth is positive in the latest macro snapshot.",
+            "Industrial production growth is positive in the latest macro snapshot.",
+            "VIX is contained, indicating a calmer risk backdrop.",
+            "Housing permits are improving, which supports cyclical growth."
+          ],
+          "bearish_factors": [
+            "Retail sales are contracting, suggesting weaker consumer demand.",
+            "Payroll employment is contracting.",
+            "Consumer sentiment is weak."
+          ],
+          "risk_flags": [],
+          "key_metrics_used": {
+            "macro_date": "2025-12-31",
+            "macro_data_lag_days": 0,
+            "three_month_treasury": 3.67,
+            "two_year_treasury": 3.47,
+            "fed_funds_rate": 3.72,
+            "inflation_rate": 0.0029778842870459505,
+            "unemployment": 4.4,
+            "labor_force_participation": 62.4,
+            "ten_year_treasury": 4.18,
+            "yield_spread_10y2y": 0.71,
+            "yield_spread_10y3m": 0.51,
+            "vix": 14.95,
+            "credit_spread": 1.72,
+            "financial_stress_index": null,
+            "yield_curve_proxy": 0.71,
+            "gdp_growth": 0.010434713430533824,
+            "industrial_production_growth": 0.003133370494423358,
+            "retail_sales_growth": -1.3610664227635637e-06,
+            "payroll_employment_growth": -0.00010729004285290534,
+            "consumer_sentiment": 52.9,
+            "housing_permits_growth": 0.048270893371757925
+          }
+        },
+        {
+          "agent_name": "NewsTrendsAnalyst",
+          "ticker": "XOM",
+          "analysis_date": "2026-01-25",
+          "signal": "neutral",
+          "confidence": 0.55,
+          "summary": "Recent news trends are mixed, without a strong directional edge.",
+          "bullish_factors": [
+            "Google Trends search interest is up 33% week-over-week."
+          ],
+          "bearish_factors": [
+            "Recent company news flow is majority negative."
+          ],
+          "risk_flags": [
+            "Litigious language appears in recent news"
+          ],
+          "key_metrics_used": {
+            "article_count": 80,
+            "raw_article_count": 80,
+            "relevant_article_count": 16,
+            "relevance_ratio": 0.2,
+            "positive_articles": 20,
+            "negative_articles": 29,
+            "avg_sentiment_score": -0.2375,
+            "uncertainty_articles": 29,
+            "litigious_articles": 5,
+            "avg_uncertainty_hits": 0.4625,
+            "has_trends_data": true,
+            "current_week_avg": 40.0,
+            "previous_week_avg": 30.0,
+            "wow_change": 0.3333333333333333,
+            "latest_search_interest": 40.0,
+            "current_week_peak": 40.0,
+            "news_score_diff": -1,
+            "trend_score": 1,
+            "combined_score": -0.2
+          }
+        }
+      ],
+      "memory_context": {
+        "short_term_memory": {
+          "ticker": "XOM",
+          "round_history": [
+            {
+              "round": 1,
+              "bull_thesis": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+              "bull_top_points": [
+                "Return on assets is solid.",
+                "Free cash flow is positive.",
+                "Operating cash flow is positive."
+              ],
+              "bear_thesis": "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+              "bear_top_points": [
+                "ExxonMobil's exposure to quick liquidity risk.",
+                "Low relative trading volume.",
+                "Retail sales are contracting, suggesting weaker consumer demand."
+              ],
+              "repeated_bull_points": [],
+              "repeated_bear_points": []
+            }
+          ]
+        },
+        "cross_week_memory": {
+          "recent_weeks": [
+            {
+              "week_end_date": "2026-01-18",
+              "bull_thesis": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+              "bear_thesis": "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+              "bull_top_points": [
+                "Return on assets is solid.",
+                "Free cash flow is positive.",
+                "Operating cash flow is positive."
+              ],
+              "bear_top_points": [
+                "ExxonMobil's exposure to quick liquidity risk.",
+                "Low relative trading volume.",
+                "Retail sales are contracting, suggesting weaker consumer demand."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Consumer sentiment is weak",
+                "Google Trends search interest is down 33% week-over-week",
+                "Low relative trading volume",
+                "Payroll employment is contracting",
+                "Quick liquidity risk",
+                "Recent company news flow is majority negative"
+              ],
+              "dissenting_points": [
+                "ExxonMobil's exposure to quick liquidity risk and low relative trading volume outweigh its solid financial position and positive free cash flow.",
+                "Weak consumer sentiment and weakening housing permits are macroeconomic factors that could negatively impact ExxonMobil's stock price.",
+                "Litigious language in recent news is a significant risk that could lead to a decline in the stock price."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-11",
+              "bull_thesis": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+              "bear_thesis": "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+              "bull_top_points": [
+                "Return on assets is solid.",
+                "Free cash flow is positive.",
+                "Operating cash flow is positive."
+              ],
+              "bear_top_points": [
+                "ExxonMobil's exposure to quick liquidity risk.",
+                "Low relative trading volume.",
+                "Retail sales are contracting, suggesting weaker consumer demand."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Consumer sentiment is weak",
+                "Google Trends search interest is down 54% week-over-week",
+                "Low relative trading volume",
+                "Payroll employment is contracting",
+                "Quick liquidity risk",
+                "Retail sales are contracting"
+              ],
+              "dissenting_points": [
+                "ExxonMobil's exposure to quick liquidity risk and low relative trading volume outweigh its solid financial position and positive free cash flow.",
+                "Weak consumer sentiment and weakening housing permits are macroeconomic factors that could negatively impact ExxonMobil's stock price."
+              ]
+            },
+            {
+              "week_end_date": "2026-01-04",
+              "bull_thesis": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+              "bear_thesis": "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+              "bull_top_points": [
+                "Return on assets is solid.",
+                "Free cash flow is positive.",
+                "Operating cash flow is positive."
+              ],
+              "bear_top_points": [
+                "ExxonMobil's exposure to quick liquidity risk.",
+                "Low relative trading volume.",
+                "Retail sales are contracting, suggesting weaker consumer demand."
+              ],
+              "judge_signal": "bullish",
+              "judge_confidence": 0.85,
+              "risk_flags": [
+                "Consumer sentiment is weak",
+                "Low relative trading volume",
+                "Payroll employment is contracting",
+                "Quick liquidity risk",
+                "Retail sales are contracting"
+              ],
+              "dissenting_points": [
+                "ExxonMobil's exposure to quick liquidity risk and low relative trading volume outweigh its solid financial position and positive free cash flow.",
+                "Weak consumer sentiment and weakening housing permits are macroeconomic factors that could negatively impact ExxonMobil's stock price.",
+                "Litigious language in recent news is a significant risk that could lead to a decline in the stock price."
+              ]
+            }
+          ],
+          "signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ],
+          "recent_bull_theses": [
+            "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+            "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+            "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions."
+          ],
+          "recent_bear_theses": [
+            "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+            "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+            "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions."
+          ],
+          "recurring_risk_flags": [
+            "Consumer sentiment is weak",
+            "Low relative trading volume",
+            "Payroll employment is contracting",
+            "Quick liquidity risk"
+          ],
+          "recurring_dissenting_points": [
+            "ExxonMobil's exposure to quick liquidity risk and low relative trading volume outweigh its solid financial position and positive free cash flow.",
+            "Weak consumer sentiment and weakening housing permits are macroeconomic factors that could negatively impact ExxonMobil's stock price.",
+            "Litigious language in recent news is a significant risk that could lead to a decline in the stock price."
+          ],
+          "ticker": "XOM"
+        }
+      },
+      "bull_round_1": {
+        "agent_name": "BullAgent",
+        "ticker": "XOM",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Return on assets is solid.",
+          "Free cash flow is positive.",
+          "Operating cash flow is positive.",
+          "Price is above the 20-day moving average.",
+          "The 20-day moving average is above the 50-day moving average.",
+          "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+          "MACD is above its signal line, indicating positive momentum.",
+          "The stock has positive 5-day return momentum."
+        ],
+        "counter_evidence": [
+          "RSI is above 70, suggesting overbought conditions.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak.",
+          "Recent company news flow is majority negative.",
+          "Litigious language appears in recent news."
+        ],
+        "rebuttal_points": [
+          "The overbought risk flag is a short-term concern, but it does not outweigh the long-term bullish factors.",
+          "The contraction in retail sales and payroll employment is a macroeconomic factor that could negatively impact ExxonMobil's stock price, but it is not a significant risk at this time.",
+          "The recent company news flow is majority negative, but it is not a strong enough factor to outweigh the bullish evidence."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Consumer sentiment is weak",
+            "Low relative trading volume",
+            "Payroll employment is contracting"
+          ]
+        }
+      },
+      "bear_round_1": {
+        "agent_name": "BearAgent",
+        "ticker": "XOM",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "ExxonMobil's exposure to quick liquidity risk.",
+          "Low relative trading volume.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak.",
+          "Recent company news flow is majority negative.",
+          "Litigious language appears in recent news."
+        ],
+        "counter_evidence": [
+          "Return on assets is solid.",
+          "Free cash flow is positive.",
+          "Operating cash flow is positive.",
+          "Price is above the 20-day moving average.",
+          "The 20-day moving average is above the 50-day moving average.",
+          "The 12-day EMA is above the 26-day EMA, supporting positive momentum."
+        ],
+        "rebuttal_points": [
+          "The overbought risk flag is a short-term concern, but it does not outweigh the long-term bearish factors.",
+          "The contraction in retail sales and payroll employment is a macroeconomic factor that could negatively impact ExxonMobil's stock price, and is not a short-term concern.",
+          "The recent company news flow is majority negative, and is a significant risk that could lead to a decline in the stock price."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Consumer sentiment is weak",
+            "Low relative trading volume",
+            "Payroll employment is contracting"
+          ]
+        }
+      },
+      "bull_final": {
+        "agent_name": "BullAgent",
+        "ticker": "XOM",
+        "analysis_date": "2026-01-25",
+        "stance": "bullish",
+        "thesis": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+        "confidence": 0.85,
+        "supporting_evidence": [
+          "Return on assets is solid.",
+          "Free cash flow is positive.",
+          "Operating cash flow is positive.",
+          "Price is above the 20-day moving average.",
+          "The 20-day moving average is above the 50-day moving average.",
+          "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+          "MACD is above its signal line, indicating positive momentum.",
+          "The stock has positive 5-day return momentum."
+        ],
+        "counter_evidence": [
+          "RSI is above 70, suggesting overbought conditions.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak.",
+          "Recent company news flow is majority negative.",
+          "Litigious language appears in recent news."
+        ],
+        "rebuttal_points": [
+          "The overbought risk flag is a short-term concern, but it does not outweigh the long-term bullish factors.",
+          "The contraction in retail sales and payroll employment is a macroeconomic factor that could negatively impact ExxonMobil's stock price, but it is not a significant risk at this time.",
+          "The recent company news flow is majority negative, but it is not a strong enough factor to outweigh the bullish evidence."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.9,
+          "evidence_balance": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Consumer sentiment is weak",
+            "Low relative trading volume",
+            "Payroll employment is contracting"
+          ]
+        }
+      },
+      "bear_final": {
+        "agent_name": "BearAgent",
+        "ticker": "XOM",
+        "analysis_date": "2026-01-25",
+        "stance": "bearish",
+        "thesis": "ExxonMobil (XOM) is vulnerable to a decline in its stock price due to its exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+        "confidence": 0.7,
+        "supporting_evidence": [
+          "ExxonMobil's exposure to quick liquidity risk.",
+          "Low relative trading volume.",
+          "Retail sales are contracting, suggesting weaker consumer demand.",
+          "Payroll employment is contracting.",
+          "Consumer sentiment is weak.",
+          "Recent company news flow is majority negative.",
+          "Litigious language appears in recent news."
+        ],
+        "counter_evidence": [
+          "Return on assets is solid.",
+          "Free cash flow is positive.",
+          "Operating cash flow is positive.",
+          "Price is above the 20-day moving average.",
+          "The 20-day moving average is above the 50-day moving average.",
+          "The 12-day EMA is above the 26-day EMA, supporting positive momentum."
+        ],
+        "rebuttal_points": [
+          "The overbought risk flag is a short-term concern, but it does not outweigh the long-term bearish factors.",
+          "The contraction in retail sales and payroll employment is a macroeconomic factor that could negatively impact ExxonMobil's stock price, and is not a short-term concern.",
+          "The recent company news flow is majority negative, and is a significant risk that could lead to a decline in the stock price."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_case_strength": 0.8,
+          "evidence_balance": 0.6
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 0.0,
+          "cross_week_weeks_seen": 3.0,
+          "recurring_risks_used": [
+            "Consumer sentiment is weak",
+            "Low relative trading volume",
+            "Payroll employment is contracting"
+          ]
+        }
+      },
+      "judge_decision": {
+        "agent_name": "JudgeAgent",
+        "ticker": "XOM",
+        "analysis_date": "2026-01-25",
+        "signal": "bullish",
+        "confidence": 0.85,
+        "position_size": 0.8,
+        "summary": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+        "rationale": [
+          "The Bull case presented a strong thesis with solid financial position, positive momentum indicators, and favorable macro conditions.",
+          "The supporting evidence included solid return on assets, positive free cash flow, and operating cash flow.",
+          "The counter-evidence presented by the Bear case was not strong enough to outweigh the bullish factors."
+        ],
+        "dissenting_points": [
+          "The Bear case highlighted the exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions.",
+          "The recent company news flow is majority negative, and is a significant risk that could lead to a decline in the stock price."
+        ],
+        "risk_flags": [
+          "Litigious language in recent news",
+          "Overbought risk",
+          "Quick liquidity risk"
+        ],
+        "score_breakdown": {
+          "llm_margin": 0.9,
+          "llm_conviction": 0.8
+        },
+        "memory_used": {
+          "short_term_rounds_seen": 1.0,
+          "cross_week_weeks_seen": 3.0,
+          "recent_signal_history": [
+            "bullish",
+            "bullish",
+            "bullish"
+          ]
+        }
+      },
+      "source_report_dates": {
+        "fundamental": "2025-11-03",
+        "technical": "2026-01-25",
+        "macro": "2025-12-31",
+        "news_trends": "2026-01-25"
+      }
+    }
+  ]
+}

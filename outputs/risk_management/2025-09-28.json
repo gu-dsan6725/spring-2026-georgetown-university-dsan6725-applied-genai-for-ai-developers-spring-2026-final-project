@@ -1,0 +1,36 @@
+{
+  "week_end_date": "2025-09-28",
+  "defensive_mode": false,
+  "rules_triggered": [],
+  "original_allocations": {
+    "AAPL": 16.6665,
+    "AMZN": 16.6667,
+    "BRK.B": 16.6667,
+    "GOOGL": 16.6667,
+    "LLY": 16.6667,
+    "XOM": 16.6667
+  },
+  "adjusted_allocations": {
+    "AAPL": 16.6665,
+    "AMZN": 16.6667,
+    "BRK.B": 16.6667,
+    "GOOGL": 16.6667,
+    "LLY": 16.6667,
+    "XOM": 16.6667
+  },
+  "adjustments": [],
+  "sector_exposures": {
+    "Technology": 16.6665,
+    "Consumer Discretionary": 16.6667,
+    "Financials": 16.6667,
+    "Communication Services": 16.6667,
+    "Health Care": 16.6667,
+    "Energy": 16.6667
+  },
+  "llm_risk_commentary": "[LLM commentary unavailable: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}] Rules triggered: none. Adjusted portfolio: AAPL 16.7%, AMZN 16.7%, BRK.B 16.7%, GOOGL 16.7%, LLY 16.7%, XOM 16.7%.",
+  "parameters": {
+    "max_single_pct": 55.0,
+    "max_sector_pct": 55.0,
+    "min_holdings": 3
+  }
+}

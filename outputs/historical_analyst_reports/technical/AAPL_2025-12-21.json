@@ -1,0 +1,35 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-12-21",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish indicators, resulting in a neutral view. Further analysis is required to determine the direction of the stock.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 20-day return momentum.",
+    "Recent trading volume is meaningfully above its 20-day average."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 273.4141845703125,
+    "sma_20": 277.2545684814453,
+    "sma_50": 269.15955932617186,
+    "ema_12": 275.08974510323554,
+    "ema_26": 274.06648052239865,
+    "rsi_14": 30.329660246942623,
+    "macd": 1.0232645808368943,
+    "macd_signal": 2.4354316764761457,
+    "return_5d": -0.016566018909667246,
+    "return_20d": 0.027868629022968827,
+    "volatility_20d": 0.009374142454415512,
+    "volume_ratio_20d": 2.979547439721806,
+    "source_market_date": "2025-12-19"
+  }
+}

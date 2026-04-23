@@ -1,0 +1,36 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2021-08-04",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "XOM has both bullish and bearish factors, with a neutral overall view due to mixed fundamental metrics.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 1.0430337391950926,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0956432070121165,
+    "net_margin": 0.0711220296316515,
+    "debt_to_equity": null,
+    "current_ratio": 0.8490311385327292,
+    "quick_ratio": 0.8490311385327292,
+    "roe": 0.1183066260539442,
+    "roa": 0.0556199579589017,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

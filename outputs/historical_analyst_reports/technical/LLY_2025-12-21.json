@@ -1,0 +1,35 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-12-21",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "LLY is showing strong bullish signs with positive momentum and recent trading volume above its 20-day average, but MACD is weakening. However, the overall bullish factors outweigh the bearish factor.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum.",
+    "Recent trading volume is meaningfully above its 20-day average."
+  ],
+  "bearish_factors": [
+    "MACD is below its signal line, indicating weakening momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 1069.6546630859375,
+    "sma_20": 1042.2060302734376,
+    "sma_50": 953.4635546875,
+    "ema_12": 1039.2512295636075,
+    "ema_26": 1016.3012781679402,
+    "rsi_14": 53.293778036169265,
+    "macd": 22.949951395667313,
+    "macd_signal": 25.240348988183253,
+    "return_5d": 0.04275372985755532,
+    "return_20d": 0.026981885851222742,
+    "volatility_20d": 0.017951984139769974,
+    "volume_ratio_20d": 1.566551777423928,
+    "source_market_date": "2025-12-19"
+  }
+}

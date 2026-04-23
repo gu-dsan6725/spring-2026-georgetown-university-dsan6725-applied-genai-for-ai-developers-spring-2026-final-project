@@ -1,0 +1,34 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2026-01-04",
+  "signal": "bearish",
+  "confidence": 0.8,
+  "summary": "The stock has multiple bearish factors, including price below the 20-day moving average, weak momentum, and weakening MACD, outweighing the single bullish factor.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum.",
+    "The stock has negative 20-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 270.75665283203125,
+    "sma_20": 274.5585876464844,
+    "sma_50": 272.5046533203125,
+    "ema_12": 272.9389518939935,
+    "ema_26": 273.2282434918226,
+    "rsi_14": 31.10886062630712,
+    "macd": -0.28929159782910574,
+    "macd_signal": 0.44539915837417826,
+    "return_5d": -0.010225999680047004,
+    "return_20d": -0.046243180332482536,
+    "volatility_20d": 0.0060473538130836665,
+    "volume_ratio_20d": 0.9244915835034468,
+    "source_market_date": "2026-01-02"
+  }
+}

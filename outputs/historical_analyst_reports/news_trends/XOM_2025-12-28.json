@@ -1,0 +1,38 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-12-28",
+  "signal": "bullish",
+  "confidence": 0.75,
+  "summary": "Recent news trends are broadly supportive, with more bullish than bearish evidence.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive.",
+    "Average LM news sentiment is modestly positive.",
+    "Google Trends search interest is up 59% week-over-week."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Litigious language appears in recent news"
+  ],
+  "key_metrics_used": {
+    "article_count": 35,
+    "raw_article_count": 35,
+    "relevant_article_count": 10,
+    "relevance_ratio": 0.2857142857142857,
+    "positive_articles": 13,
+    "negative_articles": 5,
+    "avg_sentiment_score": 0.6,
+    "uncertainty_articles": 8,
+    "litigious_articles": 4,
+    "avg_uncertainty_hits": 0.2857142857142857,
+    "has_trends_data": true,
+    "current_week_avg": 27.0,
+    "previous_week_avg": 17.0,
+    "wow_change": 0.5882352941176471,
+    "latest_search_interest": 27.0,
+    "current_week_peak": 27.0,
+    "news_score_diff": 2,
+    "trend_score": 1,
+    "combined_score": 1.0
+  }
+}

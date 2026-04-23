@@ -1,0 +1,30 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-07-13",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "The stock has positive momentum indicators and no bearish factors, suggesting a bullish view. However, the lack of key metrics such as SMA and RSI limits the confidence in this view.",
+  "bullish_factors": [
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 179.78475952148438,
+    "sma_20": null,
+    "sma_50": null,
+    "ema_12": 176.76972332362485,
+    "ema_26": 176.2180444327836,
+    "rsi_14": null,
+    "macd": 0.5516788908412309,
+    "macd_signal": 0.28245172505539434,
+    "return_5d": 0.003676395425384449,
+    "return_20d": null,
+    "volatility_20d": null,
+    "volume_ratio_20d": null,
+    "source_market_date": "2025-07-11"
+  }
+}

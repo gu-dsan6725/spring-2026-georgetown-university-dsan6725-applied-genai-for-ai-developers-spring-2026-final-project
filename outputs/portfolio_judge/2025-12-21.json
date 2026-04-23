@@ -1,0 +1,48 @@
+{
+  "week_end_date": "2025-12-21",
+  "agent_name": "PortfolioJudge",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_rationale": "LLY stands apart with 54% revenue growth, bullish technical signal, price above moving averages, and positive momentum — the only ticker with a clean multi-factor bull case. AAPL and GOOGL offer strong fundamentals with manageable bear cases, while AMZN and BRK.B have more technical headwinds. XOM is excluded due to a bearish technical signal, negative momentum on both 5-day and 20-day timeframes, and negative news sentiment, making its bull case the least convincing.",
+  "ranking": [
+    "LLY",
+    "AAPL",
+    "GOOGL",
+    "AMZN",
+    "BRK.B",
+    "XOM"
+  ],
+  "holdings": {
+    "LLY": {
+      "weight_pct": 40.0,
+      "reason": "Exceptional revenue growth (54%), bullish technical signal with price above MAs and positive momentum on both timeframes, and the strongest fundamental profile in the universe with no material bear case."
+    },
+    "AAPL": {
+      "weight_pct": 25.0,
+      "reason": "Strong FCF, 22% revenue growth, and high margins with an RSI near 30 suggesting oversold conditions; bear case liquidity concerns are immaterial given cash generation."
+    },
+    "GOOGL": {
+      "weight_pct": 18.0,
+      "reason": "Strong ROE (36%), adequate liquidity, positive 20-day momentum, and well-rebutted bear case, though slightly weaker technical picture than AAPL."
+    },
+    "AMZN": {
+      "weight_pct": 12.0,
+      "reason": "Solid fundamentals and positive news sentiment, but recurring technical weakness (20-day below 50-day MA, EMA crossover negative) warrants a smaller position."
+    },
+    "BRK.B": {
+      "weight_pct": 5.0,
+      "reason": "Solid profitability metrics but negative momentum on both timeframes, minimal revenue growth, and neutral news trends make this the weakest bullish case among held positions."
+    },
+    "XOM": {
+      "weight_pct": 0.0,
+      "reason": "Excluded due to bearish technical analyst signal, negative 5-day and 20-day return momentum, negative news sentiment, and the weakest fundamental bull case in the universe."
+    }
+  },
+  "total_allocated_pct": 100.0
+}

@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2023-08-01",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "XOM has a strong fundamental profile with positive revenue growth, solid profitability, and adequate liquidity, supporting a bullish view.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.2252248153708506,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.1442663531159106,
+    "net_margin": 0.0975307877962745,
+    "debt_to_equity": null,
+    "current_ratio": 1.4844293456280837,
+    "quick_ratio": 1.4844293456280837,
+    "roe": 0.1583553550435577,
+    "roa": 0.0867726732149936,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

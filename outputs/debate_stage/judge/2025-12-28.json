@@ -1,0 +1,219 @@
+{
+  "agent_name": "JudgeAgent",
+  "week_end_date": "2025-12-28",
+  "input_data_date": "2025-12-28",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_summary": "For the week ending 2025-12-28, the judge prefers a concentrated long book in AMZN, BRK.B, GOOGL, LLY, XOM, AAPL while avoiding or underweighting the remaining names.",
+  "allocation_method": "Use each bullish stock's raw judge conviction as its target weight. If combined bullish weights exceed 100%, scale them down proportionally; otherwise leave the remainder as cash. Bearish and neutral names receive 0%.",
+  "holdings": [
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2025-12-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.67,
+      "summary": "AMZN's strong fundamental metrics, positive macro conditions, and supportive news trends outweigh the technical and macro concerns, making it a compelling long-term investment opportunity.",
+      "rationale": [
+        "AMZN's fundamental metrics are strong, including positive revenue growth, healthy margins, and solid return on equity and assets.",
+        "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+        "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+      ],
+      "dissenting_points": [
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity."
+      ],
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-10-31",
+        "technical": "2025-12-28",
+        "macro": "2025-11-30",
+        "news_trends": "2025-12-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2025-12-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.67,
+      "summary": "The Bull case presented by BullAgent is more convincing than the Bear case presented by BearAgent, with a stronger thesis and more supporting evidence.",
+      "rationale": [
+        "BullAgent's thesis is more comprehensive and well-supported by various fundamental and macro indicators.",
+        "The Bull case has a higher confidence level (0.85) compared to the Bear case (0.7).",
+        "BullAgent's supporting evidence includes multiple fundamental indicators such as operating margin, net margin, return on equity, and return on assets, which are all strong.",
+        "The Bull case also has a more balanced view of the market, considering both fundamental and technical indicators, as well as macro conditions."
+      ],
+      "dissenting_points": [
+        "BearAgent's counter-evidence highlights some technical indicators that are bearish, such as price below the 20-day moving average and weak momentum.",
+        "The Bear case also points out some mixed news trends and potential macro headwinds."
+      ],
+      "risk_flags": [
+        "Low relative trading volume"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-11-03",
+        "technical": "2025-12-28",
+        "macro": "2025-11-30",
+        "news_trends": "2025-12-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2025-12-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.67,
+      "summary": "The BullAgent's thesis is more convincing due to strong fundamental and macro evidence, outweighing the BearAgent's bearish technical indicators and risk flags.",
+      "rationale": [
+        "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive outlook for GOOGL.",
+        "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+        "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+      ],
+      "dissenting_points": [
+        "The stock has both bullish and bearish indicators, with a slight lean towards a neutral view due to the presence of risk flags and mixed momentum signals.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 20-day return momentum."
+      ],
+      "risk_flags": [
+        "Low relative trading volume"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-10-30",
+        "technical": "2025-12-28",
+        "macro": "2025-11-30",
+        "news_trends": "2025-12-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2025-12-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.67,
+      "summary": "Eli Lilly's strong fundamental metrics, positive macro conditions, and neutral technical signals support a bullish stance.",
+      "rationale": [
+        "The Bull case presented by BullAgent effectively countered the Bear case's concerns about weakening momentum and negative 20-day return momentum.",
+        "The FundamentalAnalyst's report highlighted Eli Lilly's strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins.",
+        "The MacroAnalyst's report indicated that macro conditions are broadly supportive, with more bullish than bearish evidence."
+      ],
+      "dissenting_points": [
+        "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+        "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+      ],
+      "risk_flags": [
+        "Low relative trading volume"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-10-30",
+        "technical": "2025-12-28",
+        "macro": "2025-11-30",
+        "news_trends": "2025-12-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2025-12-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.67,
+      "summary": "ExxonMobil (XOM) is poised for long-term growth due to its solid financial position, positive momentum indicators, and favorable macro conditions.",
+      "rationale": [
+        "ExxonMobil's solid financial position and positive free cash flow mitigate quick liquidity risk.",
+        "Low relative trading volume is a minor concern, but the stock's positive momentum indicators outweigh this risk.",
+        "Weak consumer sentiment and weakening housing permits are macroeconomic factors beyond ExxonMobil's control."
+      ],
+      "dissenting_points": [
+        "ExxonMobil's exposure to quick liquidity risk and low relative trading volume outweigh its solid financial position and positive free cash flow.",
+        "Weak consumer sentiment and weakening housing permits are macroeconomic factors that could negatively impact ExxonMobil's stock price.",
+        "Litigious language in recent news is a significant risk that could lead to a decline in the stock price."
+      ],
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-11-03",
+        "technical": "2025-12-28",
+        "macro": "2025-11-30",
+        "news_trends": "2025-12-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2025-12-28",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 16.65,
+      "summary": "AAPL's strong fundamental metrics, positive macro conditions, and recent news trends support a bullish outlook, outweighing liquidity concerns and conflicting technical indicators.",
+      "rationale": [
+        "AAPL's strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, support a bullish outlook.",
+        "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+        "Recent news trends are broadly supportive, with more bullish than bearish evidence."
+      ],
+      "dissenting_points": [
+        "Liquidity concerns and conflicting technical indicators are significant red flags that could impact AAPL's stock price.",
+        "The weak consumer sentiment and housing permits data are directly relevant to AAPL's business, as they indicate a softer economic environment that could impact the company's sales and profitability."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Low relative trading volume"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-10-31",
+        "technical": "2025-12-28",
+        "macro": "2025-11-30",
+        "news_trends": "2025-12-28"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    }
+  ],
+  "bullish_tickers": [
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM",
+    "AAPL"
+  ],
+  "bearish_tickers": [],
+  "neutral_tickers": [],
+  "total_allocated_pct": 100.0,
+  "cash_pct": 0.0
+}

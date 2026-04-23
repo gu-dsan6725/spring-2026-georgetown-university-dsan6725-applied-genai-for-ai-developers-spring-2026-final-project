@@ -1,0 +1,30 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2022-05-04",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "Neutral view due to lack of strong bullish or bearish factors and mixed key metrics, with solid operating and net margins, but flat revenue growth.",
+  "bullish_factors": [
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.1486655546288574,
+    "net_margin": 0.0952182374200722,
+    "debt_to_equity": null,
+    "current_ratio": 1.0721075785120526,
+    "quick_ratio": 1.0721075785120526,
+    "roe": 0.1295393434388204,
+    "roa": 0.0617863354107297,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

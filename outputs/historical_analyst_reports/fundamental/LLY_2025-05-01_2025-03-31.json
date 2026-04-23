@@ -1,0 +1,42 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-05-01",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish factors, with strong profitability and liquidity metrics offset by elevated leverage and negative free cash flow.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [
+    "Debt-to-equity appears elevated relative to a moderate leverage threshold.",
+    "Free cash flow is negative."
+  ],
+  "risk_flags": [
+    "Leverage risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.4516993613138686,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.8252582786659858,
+    "operating_margin": 0.2715245315630278,
+    "net_margin": 0.2167812389519582,
+    "debt_to_equity": 2.443158175175073,
+    "current_ratio": 1.3722583069764966,
+    "quick_ratio": 1.062594576976929,
+    "roe": 0.7001167157211001,
+    "roa": 0.1234740817641583,
+    "free_cash_flow": -1600900000.0,
+    "operating_cash_flow": 1665600000.0,
+    "dividend_yield": null
+  }
+}

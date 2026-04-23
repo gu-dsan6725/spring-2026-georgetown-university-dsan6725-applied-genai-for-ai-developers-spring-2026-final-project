@@ -1,0 +1,33 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-11-09",
+  "signal": "bullish",
+  "confidence": 0.9,
+  "summary": "XOM is showing strong bullish signs with multiple indicators supporting positive momentum, including a price above the 20-day moving average and a positive MACD crossover.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 115.4342041015625,
+    "sma_20": 112.27704467773438,
+    "sma_50": 111.71454666137696,
+    "ema_12": 112.98451768278326,
+    "ema_26": 112.36214232806006,
+    "rsi_14": 66.35314457352452,
+    "macd": 0.6223753547232036,
+    "macd_signal": 0.5320707622259131,
+    "return_5d": 0.02500874430434674,
+    "return_20d": 0.058611044370562526,
+    "volatility_20d": 0.010167079405225557,
+    "volume_ratio_20d": 1.3324140936810158,
+    "source_market_date": "2025-11-07"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "week_end_date": "2025-09-28",
+  "agent_name": "PortfolioJudge",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_rationale": "LLM unavailable. Fallback: weights proportional to per-stock judge confidence among bullish tickers.",
+  "ranking": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "holdings": {
+    "AAPL": {
+      "weight_pct": 16.67,
+      "reason": "Fallback: confidence-weighted bullish allocation."
+    },
+    "AMZN": {
+      "weight_pct": 16.67,
+      "reason": "Fallback: confidence-weighted bullish allocation."
+    },
+    "BRK.B": {
+      "weight_pct": 16.67,
+      "reason": "Fallback: confidence-weighted bullish allocation."
+    },
+    "GOOGL": {
+      "weight_pct": 16.67,
+      "reason": "Fallback: confidence-weighted bullish allocation."
+    },
+    "LLY": {
+      "weight_pct": 16.67,
+      "reason": "Fallback: confidence-weighted bullish allocation."
+    },
+    "XOM": {
+      "weight_pct": 16.67,
+      "reason": "Fallback: confidence-weighted bullish allocation."
+    }
+  },
+  "total_allocated_pct": 100.02
+}

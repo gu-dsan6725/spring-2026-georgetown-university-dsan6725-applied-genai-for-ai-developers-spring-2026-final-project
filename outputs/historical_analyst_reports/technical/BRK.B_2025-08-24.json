@@ -1,0 +1,36 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-08-24",
+  "signal": "neutral",
+  "confidence": 0.4,
+  "summary": "The stock has both bullish and bearish signals, with the bullish factors slightly outweighing the bearish factors, but the overbought risk flag is a concern.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 489.0,
+    "sma_20": 474.8505004882812,
+    "sma_50": null,
+    "ema_12": 480.6114333966693,
+    "ema_26": 478.1663084020032,
+    "rsi_14": 79.69405995105541,
+    "macd": 2.4451249946661164,
+    "macd_signal": -0.25475265071152325,
+    "return_5d": 0.02472755132254556,
+    "return_20d": 0.010184462167017072,
+    "volatility_20d": 0.010915308459273096,
+    "volume_ratio_20d": 0.8692353804493871,
+    "source_market_date": "2025-08-22"
+  }
+}

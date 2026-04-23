@@ -1,0 +1,29 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-07-06",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "AAPL is showing positive momentum with the 12-day EMA above the 26-day EMA and MACD above its signal line, but lacks recent price data and volatility metrics.",
+  "bullish_factors": [
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 212.9021148681641,
+    "sma_20": null,
+    "sma_50": null,
+    "ema_12": 208.66796983346433,
+    "ema_26": 207.9285800761156,
+    "rsi_14": null,
+    "macd": 0.7393897573487322,
+    "macd_signal": 0.20666642970158705,
+    "return_5d": null,
+    "return_20d": null,
+    "volatility_20d": null,
+    "volume_ratio_20d": null,
+    "source_market_date": "2025-07-03"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-11-03",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "ExxonMobil (XOM) has a solid financial position with positive free cash flow and operating cash flow, but is exposed to quick liquidity risk.",
+  "bullish_factors": [
+    "Return on assets is solid.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "debt_to_equity": 0.1613288251119699,
+    "current_ratio": 1.1368657675016056,
+    "quick_ratio": 0.7869877970456005,
+    "roe": 0.115873058516048,
+    "roa": 0.0664524365012985,
+    "free_cash_flow": 6061000000.0,
+    "operating_cash_flow": 14788000000.0,
+    "dividend_yield": null
+  }
+}

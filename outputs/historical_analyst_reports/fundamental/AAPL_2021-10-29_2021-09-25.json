@@ -1,0 +1,35 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2021-10-29",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "AAPL has strong fundamental metrics, including positive revenue growth, solid margins, and healthy return on equity, indicating a bullish outlook.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.2884478654672478,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.4219529750479846,
+    "operating_margin": 0.2853406909788867,
+    "net_margin": 0.2465331094049904,
+    "debt_to_equity": null,
+    "current_ratio": 1.0745531195957954,
+    "quick_ratio": 1.022114901857652,
+    "roe": 1.3029640196544618,
+    "roa": 0.2341980957373462,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

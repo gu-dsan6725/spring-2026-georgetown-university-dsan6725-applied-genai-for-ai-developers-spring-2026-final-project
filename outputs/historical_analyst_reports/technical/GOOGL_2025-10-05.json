@@ -1,0 +1,34 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-10-05",
+  "signal": "bearish",
+  "confidence": 0.7,
+  "summary": "The stock has bearish indicators such as price below the 20-day moving average and weakening momentum, but also has some bullish indicators like positive 20-day return momentum.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 245.0171356201172,
+    "sma_20": 245.65677185058593,
+    "sma_50": 220.45028259277345,
+    "ema_12": 244.81835882328642,
+    "ema_26": 237.7595377049497,
+    "rsi_14": 36.57806266294244,
+    "macd": 7.058821118336709,
+    "macd_signal": 9.285182249089464,
+    "return_5d": -0.004826800823658606,
+    "return_20d": 0.04497627701825602,
+    "volatility_20d": 0.013406528789111496,
+    "volume_ratio_20d": 0.9060504603396251,
+    "source_market_date": "2025-10-03"
+  }
+}

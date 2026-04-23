@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2020-07-31",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "Amazon's strong operating and net margins, along with solid return on equity and assets, outweigh the quick liquidity risk, indicating a bullish view.",
+  "bullish_factors": [
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0657166636674464,
+    "net_margin": 0.058968418211265,
+    "debt_to_equity": null,
+    "current_ratio": 1.181179176961745,
+    "quick_ratio": 0.9724482406066286,
+    "roe": 0.2844509548611111,
+    "roa": 0.0811880114898921,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

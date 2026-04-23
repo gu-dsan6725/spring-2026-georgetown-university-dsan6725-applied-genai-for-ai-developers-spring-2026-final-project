@@ -1,0 +1,165 @@
+{
+  "ticker": "BRK.B",
+  "updated_at": "2026-03-15",
+  "recent_weeks": [
+    {
+      "week_end_date": "2026-04-05",
+      "bull_thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+      "bear_thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+      "bull_top_points": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view."
+      ],
+      "bear_top_points": [
+        "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+        "Recent company news flow is majority negative.",
+        "Average LM news sentiment is modestly negative."
+      ],
+      "judge_signal": "bearish",
+      "judge_confidence": 0.7,
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "MACD is below its signal line, indicating weakening momentum",
+        "Price is below the 20-day moving average"
+      ],
+      "dissenting_points": [
+        "While revenue growth is negative year-over-year, the company's strong operating profitability and positive free cash flow indicate a positive fundamental view.",
+        "Although operating margin is thin, the company's solid return on equity and assets outweigh this concern."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-29",
+      "bull_thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+      "bear_thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+      "bull_top_points": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view."
+      ],
+      "bear_top_points": [
+        "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+        "Recent company news flow is majority negative.",
+        "Average LM news sentiment is modestly negative."
+      ],
+      "judge_signal": "bearish",
+      "judge_confidence": 0.7,
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "MACD is below its signal line, indicating weakening momentum",
+        "Price is below the 20-day moving average"
+      ],
+      "dissenting_points": [
+        "Although operating margin is thin, the company's solid return on equity and assets outweigh this concern.",
+        "While revenue growth is negative year-over-year, the company's strong operating profitability and positive free cash flow indicate a positive fundamental view."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-22",
+      "bull_thesis": "The stock is poised for long-term growth due to its strong operating profitability, healthy net margin, and solid return on equity and assets, supported by positive macro conditions and recent news trends.",
+      "bear_thesis": "The stock is poised for a decline due to its weakening momentum, negative return momentum, and bearish technical factors, outweighing the company's strong operating profitability and positive macro conditions.",
+      "bull_top_points": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view."
+      ],
+      "bear_top_points": [
+        "The stock has multiple bearish factors, including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+        "Recent company news flow is majority negative.",
+        "Average LM news sentiment is modestly negative."
+      ],
+      "judge_signal": "bearish",
+      "judge_confidence": 0.7,
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "MACD is below its signal line, indicating weakening momentum",
+        "Price is below the 20-day moving average"
+      ],
+      "dissenting_points": [
+        "While revenue growth is negative year-over-year, the company's strong operating profitability and positive free cash flow indicate a positive fundamental view.",
+        "Although operating margin is thin, the company's solid return on equity and assets outweigh this concern."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-15",
+      "bull_thesis": "The stock price of BRK.B is expected to increase due to its strong fundamental and technical indicators.",
+      "bear_thesis": "The stock price of BRK.B is expected to decrease due to its weak fundamental and technical indicators.",
+      "bull_top_points": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "The 20-day moving average is above the 50-day moving average."
+      ],
+      "bear_top_points": [
+        "Revenue growth is negative year-over-year.",
+        "Operating margin is thin.",
+        "Price is below the 20-day moving average."
+      ],
+      "judge_signal": "bearish",
+      "judge_confidence": 0.7,
+      "risk_flags": [
+        "Consumer sentiment is weak",
+        "Housing permits are weakening, pointing to softer forward activity",
+        "Payroll employment is contracting",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "dissenting_points": [
+        "BullAgent's rebuttal points, such as the positive yield-curve proxy and term spread, may have been relevant if the bearish case had not presented such strong evidence.",
+        "FundamentalAnalyst's neutral report highlighted the importance of considering both bullish and bearish factors, which may have been relevant if the bearish case had not presented such strong evidence."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-08",
+      "bull_thesis": "The stock price of BRK.B is expected to increase due to its strong fundamental and technical indicators.",
+      "bear_thesis": "The stock price of BRK.B is expected to decrease due to its weak fundamental and technical indicators.",
+      "bull_top_points": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "Price is above the 20-day moving average."
+      ],
+      "bear_top_points": [
+        "Revenue growth is negative year-over-year.",
+        "Operating margin is thin.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bearish",
+      "judge_confidence": 0.65,
+      "risk_flags": [
+        "Consumer sentiment is weak",
+        "Housing permits are weakening, pointing to softer forward activity",
+        "Payroll employment is contracting",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "dissenting_points": [
+        "While the company's free cash flow and operating cash flow are positive, the negative revenue growth and thin operating margin indicate a weak financial position.",
+        "The positive yield-curve proxy and term spread may not outweigh the company's weak fundamental indicators.",
+        "The bearish momentum indicators may be more significant than the company's strong fundamental indicators."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-01",
+      "bull_thesis": "The stock price of BRK.B is expected to increase due to its strong fundamental and technical indicators.",
+      "bear_thesis": "The stock price of BRK.B is expected to decrease due to its weak fundamental and technical indicators.",
+      "bull_top_points": [
+        "The company's strong operating profitability, healthy net margin, and solid return on equity and assets indicate a positive fundamental view.",
+        "The stock has a strong bullish case due to its positive momentum indicators and favorable moving averages.",
+        "Google Trends search interest is up 60% week-over-week."
+      ],
+      "bear_top_points": [
+        "Recent company news flow is majority negative.",
+        "Payroll employment is contracting.",
+        "Consumer sentiment is weak."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "dissenting_points": [
+        "Recent company news flow is majority negative.",
+        "Payroll employment is contracting.",
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity."
+      ]
+    }
+  ]
+}

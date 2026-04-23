@@ -1,0 +1,34 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-10-19",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "LLY is showing positive momentum with price above the 20-day moving average and 12-day EMA above the 26-day EMA, but MACD is below its signal line and the stock has negative 5-day return momentum.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 800.3169555664062,
+    "sma_20": 795.5683380126953,
+    "sma_50": 748.5608117675781,
+    "ema_12": 812.4633103079996,
+    "ema_26": 792.9417291674808,
+    "rsi_14": 67.0524649979808,
+    "macd": 19.52158114051872,
+    "macd_signal": 22.235673472650678,
+    "return_5d": -0.03678501225983433,
+    "return_20d": 0.06760735210291258,
+    "volatility_20d": 0.026460691514911365,
+    "volume_ratio_20d": 1.0900636714318752,
+    "source_market_date": "2025-10-17"
+  }
+}

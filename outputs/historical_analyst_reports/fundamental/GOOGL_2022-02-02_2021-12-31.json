@@ -1,0 +1,32 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2022-02-02",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "Strong return on equity and solid return on assets, combined with adequate short-term liquidity, suggest a positive fundamental view for GOOGL.",
+  "bullish_factors": [
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "debt_to_equity": null,
+    "current_ratio": 2.928113424845146,
+    "quick_ratio": 2.9099044417468174,
+    "roe": 0.3281260555963995,
+    "roa": 0.229822862041707,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2022-08-08",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "The company has strong operating profitability, healthy net margin, and solid return on equity, indicating a bullish fundamental view.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.7424859696528788,
+    "net_margin": 0.5839534400332571,
+    "debt_to_equity": null,
+    "current_ratio": null,
+    "quick_ratio": null,
+    "roe": 0.2436446971027407,
+    "roa": 0.123509111291847,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

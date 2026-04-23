@@ -1,0 +1,37 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-08-31",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish factors, with a neutral signal due to the conflicting indicators.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum."
+  ],
+  "bearish_factors": [
+    "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+    "The stock has negative 20-day return momentum.",
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Low relative trading volume",
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 730.286865234375,
+    "sma_20": 698.4759033203125,
+    "sma_50": null,
+    "ema_12": 714.3339957308531,
+    "ema_26": 719.0848657010462,
+    "rsi_14": 83.83029937939372,
+    "macd": -4.750869970193094,
+    "macd_signal": -13.035764373592567,
+    "return_5d": 0.029367154906206006,
+    "return_20d": -0.03691440932204115,
+    "volatility_20d": 0.03890839106291593,
+    "volume_ratio_20d": 0.37635173958678314,
+    "source_market_date": "2025-08-29"
+  }
+}

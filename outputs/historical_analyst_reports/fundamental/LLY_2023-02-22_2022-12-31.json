@@ -1,0 +1,37 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2023-02-22",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish factors, with solid profitability metrics but negative revenue growth, and a moderate quick liquidity risk.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Revenue growth is negative year-over-year."
+  ],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": -0.0976762209527619,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.2650966267230034,
+    "net_margin": 0.2551222553162014,
+    "debt_to_equity": null,
+    "current_ratio": 1.0522983743917098,
+    "quick_ratio": 0.8008308923924333,
+    "roe": 0.6916937407275254,
+    "roa": 0.1488468330847972,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

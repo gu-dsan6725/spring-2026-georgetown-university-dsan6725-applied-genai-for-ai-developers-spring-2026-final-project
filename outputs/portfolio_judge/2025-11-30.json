@@ -1,0 +1,48 @@
+{
+  "week_end_date": "2025-11-30",
+  "agent_name": "PortfolioJudge",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_rationale": "BRK.B and AAPL lead with the cleanest bull cases — both have fully aligned technical setups (price above all MAs, MACD positive) and strong fundamentals with well-rebutted bear cases. LLY gets a smaller allocation due to extreme overbought conditions (RSI 81.6) and a mixed signal history despite exceptional fundamentals. AMZN and XOM receive minimal weight given neutral/mixed technicals and thinner fundamental support, while GOOGL is excluded on a neutral judge signal.",
+  "ranking": [
+    "BRK.B",
+    "AAPL",
+    "LLY",
+    "AMZN",
+    "XOM",
+    "GOOGL"
+  ],
+  "holdings": {
+    "BRK.B": {
+      "weight_pct": 35.0,
+      "reason": "Strongest technical setup with all MAs aligned bullishly, solid 60% operating margin and 48% net margin, and bear case relies on stale data now contradicted by current positive revenue growth."
+    },
+    "AAPL": {
+      "weight_pct": 30.0,
+      "reason": "Clean bull case with strong technicals (MACD positive, price above all MAs), exceptional margins and 22% revenue growth, and the liquidity concern is structurally normal for AAPL and well-rebutted."
+    },
+    "LLY": {
+      "weight_pct": 15.0,
+      "reason": "Outstanding fundamentals with 54% revenue growth and 83% gross margin, but extreme overbought RSI of 81.6 and a bearish signal just 3 weeks ago warrant a reduced position."
+    },
+    "AMZN": {
+      "weight_pct": 10.0,
+      "reason": "Strong fundamental metrics but recurring weakening momentum (price below 20-day MA, MACD below signal) and neutral technical signal limit conviction."
+    },
+    "XOM": {
+      "weight_pct": 10.0,
+      "reason": "Consistent bullish judge signal over 3 weeks and positive news sentiment, but thin fundamental disclosure and mixed technicals with negative 5-day momentum cap the allocation."
+    },
+    "GOOGL": {
+      "weight_pct": 0.0,
+      "reason": "Judge returned a neutral signal at 0.5 confidence — bull and bear cases too balanced to justify a directional position."
+    }
+  },
+  "total_allocated_pct": 100.0
+}

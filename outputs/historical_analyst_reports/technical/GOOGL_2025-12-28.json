@@ -1,0 +1,36 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-12-28",
+  "signal": "neutral",
+  "confidence": 0.6,
+  "summary": "The stock has both bullish and bearish indicators, with a slight lean towards a neutral view due to the presence of risk flags and mixed momentum signals.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 5-day return momentum."
+  ],
+  "bearish_factors": [
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 20-day return momentum."
+  ],
+  "risk_flags": [
+    "Low relative trading volume"
+  ],
+  "key_metrics_used": {
+    "close": 313.2894592285156,
+    "sma_20": 312.46712799072264,
+    "sma_50": 292.6766418457031,
+    "ema_12": 310.24876246614184,
+    "ema_26": 305.7331391098435,
+    "rsi_14": 43.23358544458488,
+    "macd": 4.515623356298363,
+    "macd_signal": 5.879528877977327,
+    "return_5d": 0.03653378920131245,
+    "return_20d": -0.019487294003504685,
+    "volatility_20d": 0.014497920178219912,
+    "volume_ratio_20d": 0.3349174744475237,
+    "source_market_date": "2025-12-26"
+  }
+}

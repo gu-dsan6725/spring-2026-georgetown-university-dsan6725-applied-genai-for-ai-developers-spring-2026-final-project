@@ -1,0 +1,227 @@
+{
+  "agent_name": "BearAgent",
+  "week_end_date": "2026-03-15",
+  "input_data_date": "2026-03-15",
+  "stance": "bearish",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "company_views": [
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2026-03-15",
+      "supports_stance": true,
+      "confidence": 0.7,
+      "thesis": "AAPL's strong fundamental performance is overshadowed by liquidity risk, negative momentum, and mixed macro conditions.",
+      "reasons": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum."
+      ],
+      "counterpoints": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "The 20-day moving average is above the 50-day moving average."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Negative momentum",
+        "Oversold volatility risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-01-30",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.6
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2026-03-15",
+      "supports_stance": true,
+      "confidence": 0.6,
+      "thesis": "AMZN is at risk of a sharp decline due to its weak technical indicators, mixed macro conditions, and potential liquidity issues.",
+      "reasons": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "The stock has negative 5-day return momentum.",
+        "Payroll employment is contracting."
+      ],
+      "counterpoints": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy.",
+        "Return on equity is strong."
+      ],
+      "risk_flags": [
+        "High debt-to-equity ratio",
+        "Litigious language appears in recent news",
+        "Quick liquidity risk",
+        "Weak current ratio"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-06",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.7,
+        "evidence_balance": 0.5
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2026-03-15",
+      "supports_stance": true,
+      "confidence": 0.7,
+      "thesis": "The stock price of BRK.B is expected to decrease due to its weak fundamental and technical indicators.",
+      "reasons": [
+        "Revenue growth is negative year-over-year.",
+        "Operating margin is thin.",
+        "Price is below the 20-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum."
+      ],
+      "counterpoints": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "The 20-day moving average is above the 50-day moving average.",
+        "The yield-curve proxy is positive, which is less recessionary than an inverted curve."
+      ],
+      "risk_flags": [
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-03-02",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.6
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2026-03-15",
+      "supports_stance": true,
+      "confidence": 0.7,
+      "thesis": "GOOGL's mixed macro conditions and bearish technical indicators outweigh its strong fundamentals.",
+      "reasons": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "The stock has negative 20-day return momentum.",
+        "Payroll employment is contracting."
+      ],
+      "counterpoints": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity.",
+        "Free cash flow is positive."
+      ],
+      "risk_flags": [
+        "Debt levels are a concern, but are outweighed by the company's strong cash flow and liquidity.",
+        "Litigious language appears in recent news"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-05",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.6
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2026-03-15",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "Eli Lilly & Co. is vulnerable to a decline in its stock price due to weak momentum, negative news trends, and a mixed macro environment.",
+      "reasons": [
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum.",
+        "Recent company news flow is majority negative.",
+        "Average LM news sentiment is modestly negative."
+      ],
+      "counterpoints": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "Return on equity is strong."
+      ],
+      "risk_flags": [
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity.",
+        "Payroll employment is contracting."
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-12",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.7
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2026-03-15",
+      "supports_stance": true,
+      "confidence": 0.6,
+      "thesis": "XOM's financials and momentum are overstated, and the company is exposed to significant risks.",
+      "reasons": [
+        "XOM is exposed to quick liquidity risk.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "Payroll employment is contracting.",
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity."
+      ],
+      "counterpoints": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "Price is above the 20-day moving average.",
+        "The 20-day moving average is above the 50-day moving average."
+      ],
+      "risk_flags": [
+        "Consumer sentiment is weak.",
+        "Google Trends search interest is down 22% week-over-week.",
+        "Housing permits are weakening, pointing to softer forward activity.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "Payroll employment is contracting.",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-18",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.7,
+        "evidence_balance": 0.5
+      }
+    }
+  ]
+}

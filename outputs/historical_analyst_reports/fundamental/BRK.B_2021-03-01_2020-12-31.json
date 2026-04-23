@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2021-03-01",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "Strong operating and net margins, along with solid return on equity and assets, indicate a healthy financial position for BRK.B.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 1.0223828503231327,
+    "net_margin": 0.8069310274944268,
+    "debt_to_equity": null,
+    "current_ratio": null,
+    "quick_ratio": null,
+    "roe": 0.323446850375933,
+    "roa": 0.1640554451094103,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "ticker": "LLY",
+  "updated_at": "2026-03-15",
+  "recent_weeks": [
+    {
+      "week_end_date": "2026-04-05",
+      "bull_thesis": "Eli Lilly & Co. exhibits strong fundamental performance with positive revenue growth, solid profitability, and healthy liquidity, outweighing the lack of bearish factors and risk flags.",
+      "bear_thesis": "Eli Lilly & Co. exhibits weak fundamental performance with negative revenue growth, declining profitability, and inadequate liquidity, outweighing the lack of bearish factors and risk flags.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "The FundamentalAnalyst's report noted that revenue growth is positive, but this is outweighed by the bearish technical indicators.",
+        "The TechnicalAnalyst's report noted that the stock has multiple bearish technical indicators, including a price below the 20-day moving average, weak momentum, and negative 20-day return momentum.",
+        "The NewsTrendsAnalyst's report noted that recent company news flow is majority negative."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.8,
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Negative 20-day return momentum"
+      ],
+      "dissenting_points": [
+        "The Bear case pointed out that the stock has multiple bearish technical indicators, including a price below the 20-day moving average, weak momentum, and negative 20-day return momentum.",
+        "The NewsTrendsAnalyst's report noted that recent company news flow is majority negative."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-29",
+      "bull_thesis": "Eli Lilly & Co. exhibits strong fundamental performance with positive revenue growth, solid profitability, and healthy liquidity, outweighing the lack of bearish factors and risk flags.",
+      "bear_thesis": "Eli Lilly & Co. exhibits weak fundamental performance with negative revenue growth, declining profitability, and inadequate liquidity, outweighing the lack of bearish factors and risk flags.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "The TechnicalAnalyst's report noted that the stock has negative 5-day return momentum.",
+        "The TechnicalAnalyst's report noted that the stock has negative 20-day return momentum.",
+        "The TechnicalAnalyst's report noted that MACD is below its signal line, indicating weakening momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Negative 20-day return momentum",
+        "Weak consumer sentiment",
+        "Weakening housing permits"
+      ],
+      "dissenting_points": [
+        "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+        "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-22",
+      "bull_thesis": "Eli Lilly & Co. exhibits strong fundamental performance with positive revenue growth, solid profitability, and healthy liquidity, outweighing the lack of bearish factors and risk flags.",
+      "bear_thesis": "Eli Lilly & Co. exhibits weak fundamental performance with negative revenue growth, declining profitability, and inadequate liquidity, outweighing the lack of bearish factors and risk flags.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "Revenue growth is negative and below a modest growth threshold.",
+        "Gross margin is declining.",
+        "Operating margin indicates declining operating profitability."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Negative 20-day return momentum",
+        "Weak consumer sentiment",
+        "Weakening housing permits"
+      ],
+      "dissenting_points": [
+        "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+        "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-15",
+      "bull_thesis": "Eli Lilly & Co. is poised for continued growth driven by strong fundamentals, positive momentum, and a favorable macro environment.",
+      "bear_thesis": "Eli Lilly & Co. is vulnerable to a decline in its stock price due to weak momentum, negative news trends, and a mixed macro environment.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum."
+      ],
+      "judge_signal": "bearish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity.",
+        "Payroll employment is contracting."
+      ],
+      "dissenting_points": [
+        "While the Fundamental Analyst's report highlights strong fundamentals, it does not outweigh the weak momentum and negative news trends.",
+        "The Macro Analyst's report indicates a mixed macro environment, which could negatively impact the company's stock price despite its strong fundamentals."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-08",
+      "bull_thesis": "Eli Lilly & Co. is poised for continued growth driven by strong fundamentals, positive momentum, and a favorable macro environment.",
+      "bear_thesis": "Eli Lilly & Co. is vulnerable to a decline in its stock price due to weak momentum, negative news trends, and a mixed macro environment.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.6,
+      "risk_flags": [
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity.",
+        "Payroll employment is contracting."
+      ],
+      "dissenting_points": [
+        "The Technical Analyst's indicators suggest weakening momentum, which could offset the company's strong fundamentals.",
+        "The Macro Analyst's report indicates a mixed macro environment, which could negatively impact the company's stock price despite its strong fundamentals."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-01",
+      "bull_thesis": "Eli Lilly & Co. is poised for continued growth driven by strong fundamentals, positive momentum, and a favorable macro environment.",
+      "bear_thesis": "Eli Lilly & Co. is vulnerable to a decline in its stock price due to weak momentum, negative news trends, and a mixed macro environment.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "Recent company news flow is majority negative.",
+        "Average LM news sentiment is modestly negative."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity.",
+        "Litigious language appears in recent news",
+        "Payroll employment is contracting."
+      ],
+      "dissenting_points": [
+        "While revenue growth is positive, it may not be sustainable in the face of a weakening macro environment.",
+        "Strong gross margin and operating profitability are not enough to offset the negative impact of weak momentum and negative news trends.",
+        "The contraction in payroll employment and weakness in consumer sentiment are macroeconomic trends that may not be specific to Eli Lilly & Co., but they still pose a risk to the company's stock price."
+      ]
+    }
+  ]
+}

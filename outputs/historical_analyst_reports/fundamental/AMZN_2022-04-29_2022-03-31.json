@@ -1,0 +1,39 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2022-04-29",
+  "signal": "bearish",
+  "confidence": 0.8,
+  "summary": "AMZN has a bearish fundamental view due to thin operating margin, negative net margin, and negative return on equity and assets, outweighing positive revenue growth.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold."
+  ],
+  "bearish_factors": [
+    "Operating margin is thin.",
+    "Net margin is negative.",
+    "Return on equity is negative.",
+    "Return on assets is negative.",
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0730385742457472,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.031508708048504,
+    "net_margin": -0.0330115763800625,
+    "debt_to_equity": null,
+    "current_ratio": 0.95962955529432,
+    "quick_ratio": 0.7088410700461623,
+    "roe": -0.114745412347669,
+    "roa": -0.0374324130224677,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

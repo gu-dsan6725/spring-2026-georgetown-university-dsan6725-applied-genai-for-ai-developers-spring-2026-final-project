@@ -1,0 +1,31 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-07-13",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has mixed signals with positive momentum indicators but also negative short-term return momentum.",
+  "bullish_factors": [
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum."
+  ],
+  "bearish_factors": [
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 210.5193634033203,
+    "sma_20": null,
+    "sma_50": null,
+    "ema_12": 209.67434890120285,
+    "ema_26": 208.7072321133901,
+    "rsi_14": null,
+    "macd": 0.9671167878127562,
+    "macd_signal": 0.6527724943391955,
+    "return_5d": -0.01119176982492287,
+    "return_20d": null,
+    "volatility_20d": null,
+    "volume_ratio_20d": null,
+    "source_market_date": "2025-07-11"
+  }
+}

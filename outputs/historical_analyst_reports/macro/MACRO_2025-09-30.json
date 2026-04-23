@@ -1,0 +1,45 @@
+{
+  "agent_name": "MacroAnalyst",
+  "ticker": "MACRO",
+  "analysis_date": "2025-09-30",
+  "signal": "bullish",
+  "confidence": 0.71,
+  "summary": "Macro conditions are broadly supportive, with more bullish than bearish evidence.",
+  "bullish_factors": [
+    "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+    "The 10Y-3M term spread is positive, which supports a healthier growth backdrop.",
+    "Industrial production growth is positive in the latest macro snapshot.",
+    "Retail sales are growing, which supports consumer demand.",
+    "Payroll employment is still expanding.",
+    "VIX is contained, indicating a calmer risk backdrop.",
+    "Financial stress remains subdued.",
+    "Housing permits are improving, which supports cyclical growth."
+  ],
+  "bearish_factors": [
+    "Consumer sentiment is weak."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "macro_date": "2025-09-30",
+    "macro_data_lag_days": 0,
+    "three_month_treasury": 4.02,
+    "two_year_treasury": 3.6,
+    "fed_funds_rate": 4.22,
+    "inflation_rate": 0.002950901819104175,
+    "unemployment": 4.4,
+    "labor_force_participation": 62.5,
+    "ten_year_treasury": 4.16,
+    "yield_spread_10y2y": 0.56,
+    "yield_spread_10y3m": 0.14,
+    "vix": 16.28,
+    "credit_spread": 1.67,
+    "financial_stress_index": -0.5398,
+    "yield_curve_proxy": 0.56,
+    "gdp_growth": null,
+    "industrial_production_growth": 0.0004260775185560411,
+    "retail_sales_growth": 0.0006724067240672407,
+    "payroll_employment_growth": 0.0004795799888939371,
+    "consumer_sentiment": 55.1,
+    "housing_permits_growth": 0.06390977443609022
+  }
+}

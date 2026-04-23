@@ -1,0 +1,32 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2025-08-17",
+  "signal": "bullish",
+  "confidence": 0.9,
+  "summary": "AMZN is showing strong bullish technical signals, including a price above its 20-day moving average and positive momentum indicators, with no bearish factors present.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 231.02999877929688,
+    "sma_20": 225.72249908447264,
+    "sma_50": null,
+    "ema_12": 225.17891227755678,
+    "ema_26": 224.55578185336105,
+    "rsi_14": 48.3083483638162,
+    "macd": 0.6231304241957218,
+    "macd_signal": -0.0037220458279913077,
+    "return_5d": 0.03745114844158759,
+    "return_20d": 0.021668924029005776,
+    "volatility_20d": 0.02379695129904835,
+    "volume_ratio_20d": 0.8246130219942145,
+    "source_market_date": "2025-08-15"
+  }
+}

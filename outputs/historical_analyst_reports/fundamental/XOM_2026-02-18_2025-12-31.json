@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2026-02-18",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "XOM has a positive free cash flow and operating cash flow, but is exposed to quick liquidity risk. The company's debt-to-equity ratio and profitability metrics are relatively stable.",
+  "bullish_factors": [
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "debt_to_equity": 0.1678463756717787,
+    "current_ratio": 1.152799668187474,
+    "quick_ratio": 0.7891607908198535,
+    "roe": 0.0669735452183232,
+    "roa": 0.038692146643503,
+    "free_cash_flow": 5229000000.0,
+    "operating_cash_flow": 12679000000.0,
+    "dividend_yield": null
+  }
+}

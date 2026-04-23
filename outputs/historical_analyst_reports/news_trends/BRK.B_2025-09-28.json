@@ -1,0 +1,36 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-09-28",
+  "signal": "bullish",
+  "confidence": 0.6,
+  "summary": "Recent news trends are broadly supportive, with more bullish than bearish evidence.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Litigious language appears in recent news"
+  ],
+  "key_metrics_used": {
+    "article_count": 23,
+    "raw_article_count": 23,
+    "relevant_article_count": 4,
+    "relevance_ratio": 0.17391304347826086,
+    "positive_articles": 9,
+    "negative_articles": 5,
+    "avg_sentiment_score": 0.17391304347826086,
+    "uncertainty_articles": 6,
+    "litigious_articles": 1,
+    "avg_uncertainty_hits": 0.391304347826087,
+    "has_trends_data": true,
+    "current_week_avg": 62.0,
+    "previous_week_avg": 59.0,
+    "wow_change": 0.05084745762711865,
+    "latest_search_interest": 62.0,
+    "current_week_peak": 62.0,
+    "news_score_diff": 1,
+    "trend_score": 0,
+    "combined_score": 0.4
+  }
+}

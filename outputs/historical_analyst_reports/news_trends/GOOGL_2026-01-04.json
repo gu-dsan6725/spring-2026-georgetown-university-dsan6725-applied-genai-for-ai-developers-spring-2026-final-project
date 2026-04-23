@@ -1,0 +1,38 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2026-01-04",
+  "signal": "bullish",
+  "confidence": 0.75,
+  "summary": "Recent news trends are broadly supportive, with more bullish than bearish evidence.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive.",
+    "Average LM news sentiment is modestly positive.",
+    "Google Trends search interest is up 39% week-over-week."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Litigious language appears in recent news"
+  ],
+  "key_metrics_used": {
+    "article_count": 101,
+    "raw_article_count": 101,
+    "relevant_article_count": 17,
+    "relevance_ratio": 0.16831683168316833,
+    "positive_articles": 40,
+    "negative_articles": 20,
+    "avg_sentiment_score": 0.26732673267326734,
+    "uncertainty_articles": 18,
+    "litigious_articles": 4,
+    "avg_uncertainty_hits": 0.22772277227722773,
+    "has_trends_data": true,
+    "current_week_avg": 32.0,
+    "previous_week_avg": 23.0,
+    "wow_change": 0.391304347826087,
+    "latest_search_interest": 32.0,
+    "current_week_peak": 32.0,
+    "news_score_diff": 2,
+    "trend_score": 1,
+    "combined_score": 1.0
+  }
+}

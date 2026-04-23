@@ -1,0 +1,37 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2022-02-04",
+  "signal": "bullish",
+  "confidence": 0.6,
+  "summary": "AMZN has strong fundamental metrics, including healthy net margin, solid return on equity, and a positive revenue growth rate, but also exhibits thin operating margin and quick liquidity risk.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Operating margin is thin."
+  ],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0944367010473497,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0251797514045352,
+    "net_margin": 0.1042339824760574,
+    "debt_to_equity": null,
+    "current_ratio": 1.1357597739445826,
+    "quick_ratio": 0.9063303951752352,
+    "roe": 0.4144236681254294,
+    "roa": 0.1362314498429434,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

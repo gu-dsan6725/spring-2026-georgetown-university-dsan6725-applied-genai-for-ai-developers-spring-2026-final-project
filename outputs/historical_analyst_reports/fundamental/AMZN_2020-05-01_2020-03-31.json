@@ -1,0 +1,32 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2020-05-01",
+  "signal": "bullish",
+  "confidence": 0.6,
+  "summary": "Amazon's strong return on equity and operating margin, despite quick liquidity risk, suggest a bullish view.",
+  "bullish_factors": [
+    "Return on equity is strong."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0528680485606743,
+    "net_margin": 0.0335975189524465,
+    "debt_to_equity": null,
+    "current_ratio": 1.0787093374816523,
+    "quick_ratio": 0.8421422388378016,
+    "roe": 0.1553499203333742,
+    "roa": 0.0458329943318959,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

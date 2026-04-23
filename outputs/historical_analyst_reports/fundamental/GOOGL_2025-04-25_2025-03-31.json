@@ -1,0 +1,38 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-04-25",
+  "signal": "bullish",
+  "confidence": 0.9,
+  "summary": "GOOGL has a strong fundamental profile with positive revenue growth, high margins, and solid profitability, indicating a bullish outlook.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.2929915313740381,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.5970365937451515,
+    "operating_margin": 0.3391847862224882,
+    "net_margin": 0.3827825431655473,
+    "debt_to_equity": 0.06824863076981,
+    "current_ratio": 1.7680843171056364,
+    "quick_ratio": 1.7680843171056364,
+    "roe": 0.4001540836512032,
+    "roa": 0.2906343216078287,
+    "free_cash_flow": 18953000000.0,
+    "operating_cash_flow": 36150000000.0,
+    "dividend_yield": null
+  }
+}

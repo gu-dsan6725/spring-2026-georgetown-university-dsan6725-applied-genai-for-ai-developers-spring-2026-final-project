@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2020-10-30",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "Neutral view due to strong operating and net margins, but quick liquidity risk and lack of key metrics data.",
+  "bullish_factors": [
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0644235269644807,
+    "net_margin": 0.0658484580581413,
+    "debt_to_equity": null,
+    "current_ratio": 1.1084955648010049,
+    "quick_ratio": 0.8755985556166104,
+    "roe": 0.3059377831470855,
+    "roa": 0.0897444529890601,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

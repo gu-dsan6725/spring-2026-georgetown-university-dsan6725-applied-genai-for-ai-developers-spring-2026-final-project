@@ -1,0 +1,37 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2020-05-06",
+  "signal": "bearish",
+  "confidence": 0.8,
+  "summary": "ExxonMobil (XOM) has several bearish fundamental factors, including thin operating margin, negative net margin, and negative return on equity and assets, as well as liquidity concerns, outweighing any potential bullish factors.",
+  "bullish_factors": [],
+  "bearish_factors": [
+    "Operating margin is thin.",
+    "Net margin is negative.",
+    "Return on equity is negative.",
+    "Return on assets is negative.",
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": -0.0046795081075198,
+    "net_margin": -0.0110639532774694,
+    "debt_to_equity": null,
+    "current_ratio": 0.7757707686844827,
+    "quick_ratio": 0.7757707686844827,
+    "roe": -0.0134007765859874,
+    "roa": -0.0068577081764117,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

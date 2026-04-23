@@ -1,0 +1,29 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-07-06",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "The stock LLY has positive momentum indicators, with the 12-day EMA above the 26-day EMA and MACD above its signal line, suggesting a bullish trend.",
+  "bullish_factors": [
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 776.5206909179688,
+    "sma_20": null,
+    "sma_50": null,
+    "ema_12": 772.9437212520802,
+    "ema_26": 772.3581665206511,
+    "rsi_14": null,
+    "macd": 0.5855547314290561,
+    "macd_signal": 0.1600227162288138,
+    "return_5d": null,
+    "return_20d": null,
+    "volatility_20d": null,
+    "volume_ratio_20d": null,
+    "source_market_date": "2025-07-03"
+  }
+}

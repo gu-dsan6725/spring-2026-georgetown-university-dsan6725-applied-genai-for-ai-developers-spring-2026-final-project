@@ -1,0 +1,35 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-07-27",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "Recent news trends are broadly supportive, with more bullish than bearish evidence.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive.",
+    "Average LM news sentiment is modestly positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "article_count": 6,
+    "raw_article_count": 6,
+    "relevant_article_count": 1,
+    "relevance_ratio": 0.16666666666666666,
+    "positive_articles": 2,
+    "negative_articles": 1,
+    "avg_sentiment_score": 0.5,
+    "uncertainty_articles": 1,
+    "litigious_articles": 0,
+    "avg_uncertainty_hits": 0.16666666666666666,
+    "has_trends_data": false,
+    "current_week_avg": null,
+    "previous_week_avg": null,
+    "wow_change": null,
+    "latest_search_interest": null,
+    "current_week_peak": null,
+    "news_score_diff": 2,
+    "trend_score": 0,
+    "combined_score": 0.8
+  }
+}

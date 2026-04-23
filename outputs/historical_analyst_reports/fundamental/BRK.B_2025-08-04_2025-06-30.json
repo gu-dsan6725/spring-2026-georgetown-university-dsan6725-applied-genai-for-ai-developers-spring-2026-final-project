@@ -1,0 +1,37 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-08-04",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "The company's solid operating profitability, healthy net margin, and strong return on equity outweigh the negative revenue growth, resulting in a bullish view.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [
+    "Revenue growth is negative year-over-year."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": -0.0285089396326262,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.6004030290149404,
+    "net_margin": 0.477778302555141,
+    "debt_to_equity": 0.1901528318580096,
+    "current_ratio": null,
+    "quick_ratio": null,
+    "roe": 0.1817275434176311,
+    "roa": 0.1042915269148292,
+    "free_cash_flow": 5227000000.0,
+    "operating_cash_flow": 10085000000.0,
+    "dividend_yield": null
+  }
+}

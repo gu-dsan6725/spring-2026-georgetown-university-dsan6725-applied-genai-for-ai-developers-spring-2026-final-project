@@ -1,0 +1,42 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2026-01-30",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "AAPL shows strong fundamental performance with positive revenue growth, solid profitability, and healthy margins, but is also flagged for liquidity risk.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.1565245374094931,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.4815868555051615,
+    "operating_margin": 0.3537382787501043,
+    "net_margin": 0.292836472912435,
+    "debt_to_equity": 1.0262954983558226,
+    "current_ratio": 0.9737446648641658,
+    "quick_ratio": 0.9375612039392242,
+    "roe": 1.9093774804399597,
+    "roa": 0.4439476188844098,
+    "free_cash_flow": 51552000000.0,
+    "operating_cash_flow": 53925000000.0,
+    "dividend_yield": null
+  }
+}

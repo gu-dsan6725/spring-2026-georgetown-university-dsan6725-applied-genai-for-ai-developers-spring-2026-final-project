@@ -1,0 +1,48 @@
+{
+  "week_end_date": "2025-11-16",
+  "agent_name": "PortfolioJudge",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_rationale": "XOM leads with the cleanest technical picture (TechnicalAnalyst confidence 0.9, zero bearish technical factors) combined with positive news flow and consistent bullish history, while the bear case relied on factually incorrect momentum claims. LLY earns the second slot on exceptional fundamental strength (54% revenue growth, 83% gross margin, highest fundamental analyst confidence at 0.9) with all technical indicators aligned bullishly. AAPL and GOOGL are solid but less differentiated; AMZN and BRK.B face more unresolved technical headwinds and weaker bull-vs-bear separation.",
+  "ranking": [
+    "XOM",
+    "LLY",
+    "AAPL",
+    "GOOGL",
+    "AMZN",
+    "BRK.B"
+  ],
+  "holdings": {
+    "XOM": {
+      "weight_pct": 32.0,
+      "reason": "Cleanest technical setup in the universe with all 6 bullish signals firing, zero bearish technicals, positive news sentiment, and a bear case built on stale/incorrect data."
+    },
+    "LLY": {
+      "weight_pct": 28.0,
+      "reason": "Highest fundamental analyst confidence (0.9), exceptional 54% revenue growth and 83% gross margin, with all technical indicators including MACD aligned bullishly despite overbought RSI."
+    },
+    "AAPL": {
+      "weight_pct": 20.0,
+      "reason": "Three consecutive weeks of bullish judge signals, strong profitability across all metrics, and solid technicals with the liquidity concern well-understood and manageable."
+    },
+    "GOOGL": {
+      "weight_pct": 12.0,
+      "reason": "Strong ROE/ROA and liquidity fundamentals with consistent bullish history, though missing revenue/margin data and lower technical confidence limit conviction relative to top picks."
+    },
+    "AMZN": {
+      "weight_pct": 8.0,
+      "reason": "Solid fundamentals but price below 20-day MA and negative 5-day momentum give the bear case more traction, warranting a reduced position."
+    },
+    "BRK.B": {
+      "weight_pct": 0.0,
+      "reason": "Mixed signal history including a bearish verdict two weeks ago, negative news sentiment, minimal revenue growth, and the 20-day MA below the 50-day MA make this the weakest bull case in the universe."
+    }
+  },
+  "total_allocated_pct": 100.0
+}

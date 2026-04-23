@@ -1,0 +1,31 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2022-05-02",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "The stock has a positive revenue growth and healthy net margin, indicating a bullish trend.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Net margin is healthy."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.1076350760818412,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.1378221988427143,
+    "net_margin": 0.1104681746449237,
+    "debt_to_equity": null,
+    "current_ratio": null,
+    "quick_ratio": null,
+    "roe": 0.0429801964415388,
+    "roa": 0.0225269363985369,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

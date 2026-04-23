@@ -1,0 +1,36 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2025-08-24",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish factors, with no clear indication of a strong trend. The overbought risk flag also suggests caution.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum."
+  ],
+  "bearish_factors": [
+    "The stock has negative 5-day return momentum.",
+    "The stock has negative 20-day return momentum.",
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 228.83999633789065,
+    "sma_20": 224.99099884033203,
+    "sma_50": null,
+    "ema_12": 225.93262979756656,
+    "ema_26": 225.22770686142832,
+    "rsi_14": 71.52515960003879,
+    "macd": 0.7049229361382459,
+    "macd_signal": 0.5296925509885981,
+    "return_5d": -0.009479299021675214,
+    "return_20d": -0.011234039388561823,
+    "volatility_20d": 0.024935764935354043,
+    "volume_ratio_20d": 0.7896137895951683,
+    "source_market_date": "2025-08-22"
+  }
+}

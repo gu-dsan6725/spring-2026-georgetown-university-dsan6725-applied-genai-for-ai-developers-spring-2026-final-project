@@ -1,0 +1,32 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2022-11-02",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "XOM shows strong operating performance with solid margins and positive revenue growth, but lacks forward-looking valuation metrics.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 1.3447881122729777,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.090187021180712,
+    "net_margin": 0.063373141054529,
+    "debt_to_equity": null,
+    "current_ratio": 1.3407105337780358,
+    "quick_ratio": 1.3407105337780358,
+    "roe": 0.1450832885545405,
+    "roa": 0.0729430071970433,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

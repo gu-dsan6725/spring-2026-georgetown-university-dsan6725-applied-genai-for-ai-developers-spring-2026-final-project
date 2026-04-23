@@ -1,0 +1,38 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-10-30",
+  "signal": "bullish",
+  "confidence": 0.9,
+  "summary": "Eli Lilly has strong fundamental metrics, including positive revenue growth, solid profitability, and healthy margins, with no bearish factors present.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.5386525163692948,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.8290816326530612,
+    "operating_margin": 0.410913140311804,
+    "net_margin": 0.3171730830416799,
+    "debt_to_equity": 1.786494517364132,
+    "current_ratio": 1.546335533084709,
+    "quick_ratio": 1.2428944044602883,
+    "roe": 0.9384994935549084,
+    "roa": 0.1942830494347259,
+    "free_cash_flow": 6027700000.0,
+    "operating_cash_flow": 8835900000.0,
+    "dividend_yield": null
+  }
+}

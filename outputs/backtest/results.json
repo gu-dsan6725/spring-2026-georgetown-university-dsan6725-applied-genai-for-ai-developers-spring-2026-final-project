@@ -1,0 +1,5359 @@
+{
+  "initial_capital": 1000000.0,
+  "strategy": {
+    "periods": [
+      {
+        "entry_date": "2025-08-04",
+        "exit_date": "2025-08-11",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 204.51,
+            "exit_price": 227.92,
+            "exit_price_col": "open",
+            "return_pct": 11.4469,
+            "contribution_pct": 1.9078
+          },
+          "AMZN": {
+            "weight_pct": 33.33,
+            "entry_price": 217.4,
+            "exit_price": 221.78,
+            "exit_price_col": "open",
+            "return_pct": 2.0147,
+            "contribution_pct": 0.6716
+          },
+          "GOOGL": {
+            "weight_pct": 50.0,
+            "entry_price": 190.29,
+            "exit_price": 200.94,
+            "exit_price_col": "open",
+            "return_pct": 5.5967,
+            "contribution_pct": 2.7984
+          }
+        },
+        "portfolio_return_pct": 5.3778,
+        "capital_start": 1000000.0,
+        "capital_end": 1053777.52,
+        "week_end_date": "2025-08-03",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-08-11",
+        "exit_date": "2025-08-18",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 30.0,
+            "entry_price": 227.92,
+            "exit_price": 231.7,
+            "exit_price_col": "open",
+            "return_pct": 1.6585,
+            "contribution_pct": 0.4975
+          },
+          "AMZN": {
+            "weight_pct": 5.0,
+            "entry_price": 221.78,
+            "exit_price": 230.23,
+            "exit_price_col": "open",
+            "return_pct": 3.8101,
+            "contribution_pct": 0.1905
+          },
+          "GOOGL": {
+            "weight_pct": 40.0,
+            "entry_price": 200.94,
+            "exit_price": 204.2,
+            "exit_price_col": "open",
+            "return_pct": 1.6224,
+            "contribution_pct": 0.6489
+          },
+          "LLY": {
+            "weight_pct": 15.0,
+            "entry_price": 629.42,
+            "exit_price": 695.02,
+            "exit_price_col": "open",
+            "return_pct": 10.4223,
+            "contribution_pct": 1.5633
+          },
+          "XOM": {
+            "weight_pct": 10.0,
+            "entry_price": 107.11,
+            "exit_price": 106.1,
+            "exit_price_col": "open",
+            "return_pct": -0.943,
+            "contribution_pct": -0.0943
+          }
+        },
+        "portfolio_return_pct": 2.806,
+        "capital_start": 1053777.52,
+        "capital_end": 1083346.99,
+        "week_end_date": "2025-08-10",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-08-18",
+        "exit_date": "2025-08-25",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 22.0,
+            "entry_price": 231.7,
+            "exit_price": 226.48,
+            "exit_price_col": "open",
+            "return_pct": -2.2529,
+            "contribution_pct": -0.4956
+          },
+          "AMZN": {
+            "weight_pct": 28.0,
+            "entry_price": 230.23,
+            "exit_price": 227.35,
+            "exit_price_col": "open",
+            "return_pct": -1.2509,
+            "contribution_pct": -0.3503
+          },
+          "BRK.B": {
+            "weight_pct": 10.0,
+            "entry_price": 477.97,
+            "exit_price": 489.01,
+            "exit_price_col": "open",
+            "return_pct": 2.3098,
+            "contribution_pct": 0.231
+          },
+          "GOOGL": {
+            "weight_pct": 32.0,
+            "entry_price": 204.2,
+            "exit_price": 206.43,
+            "exit_price_col": "open",
+            "return_pct": 1.0921,
+            "contribution_pct": 0.3495
+          },
+          "XOM": {
+            "weight_pct": 8.0,
+            "entry_price": 106.1,
+            "exit_price": 110.9,
+            "exit_price_col": "open",
+            "return_pct": 4.524,
+            "contribution_pct": 0.3619
+          }
+        },
+        "portfolio_return_pct": 0.0965,
+        "capital_start": 1083346.99,
+        "capital_end": 1084392.01,
+        "week_end_date": "2025-08-17",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-08-25",
+        "exit_date": "2025-09-02",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 18.0,
+            "entry_price": 226.48,
+            "exit_price": 229.25,
+            "exit_price_col": "open",
+            "return_pct": 1.2231,
+            "contribution_pct": 0.2202
+          },
+          "AMZN": {
+            "weight_pct": 35.0,
+            "entry_price": 227.35,
+            "exit_price": 223.52,
+            "exit_price_col": "open",
+            "return_pct": -1.6846,
+            "contribution_pct": -0.5896
+          },
+          "LLY": {
+            "weight_pct": 25.0,
+            "entry_price": 711.0,
+            "exit_price": 727.99,
+            "exit_price_col": "open",
+            "return_pct": 2.3896,
+            "contribution_pct": 0.5974
+          },
+          "XOM": {
+            "weight_pct": 22.0,
+            "entry_price": 110.9,
+            "exit_price": 114.18,
+            "exit_price_col": "open",
+            "return_pct": 2.9576,
+            "contribution_pct": 0.6507
+          }
+        },
+        "portfolio_return_pct": 0.8786,
+        "capital_start": 1084392.01,
+        "capital_end": 1093919.54,
+        "week_end_date": "2025-08-24",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-09-02",
+        "exit_date": "2025-09-08",
+        "holdings": {
+          "AMZN": {
+            "weight_pct": 28.0,
+            "entry_price": 223.52,
+            "exit_price": 234.94,
+            "exit_price_col": "open",
+            "return_pct": 5.1092,
+            "contribution_pct": 1.4306
+          },
+          "BRK.B": {
+            "weight_pct": 10.0,
+            "entry_price": 504.24,
+            "exit_price": 499.0,
+            "exit_price_col": "open",
+            "return_pct": -1.0392,
+            "contribution_pct": -0.1039
+          },
+          "GOOGL": {
+            "weight_pct": 22.0,
+            "entry_price": 208.44,
+            "exit_price": 235.47,
+            "exit_price_col": "open",
+            "return_pct": 12.9678,
+            "contribution_pct": 2.8529
+          },
+          "LLY": {
+            "weight_pct": 35.0,
+            "entry_price": 727.99,
+            "exit_price": 729.71,
+            "exit_price_col": "open",
+            "return_pct": 0.2363,
+            "contribution_pct": 0.0827
+          },
+          "XOM": {
+            "weight_pct": 5.0,
+            "entry_price": 114.18,
+            "exit_price": 109.73,
+            "exit_price_col": "open",
+            "return_pct": -3.8974,
+            "contribution_pct": -0.1949
+          }
+        },
+        "portfolio_return_pct": 4.0674,
+        "capital_start": 1093919.54,
+        "capital_end": 1138413.42,
+        "week_end_date": "2025-08-31",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-09-08",
+        "exit_date": "2025-09-15",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 20.22,
+            "entry_price": 239.3,
+            "exit_price": 237.0,
+            "exit_price_col": "open",
+            "return_pct": -0.9611,
+            "contribution_pct": -0.1944
+          },
+          "AMZN": {
+            "weight_pct": 28.09,
+            "entry_price": 234.94,
+            "exit_price": 230.63,
+            "exit_price_col": "open",
+            "return_pct": -1.8345,
+            "contribution_pct": -0.5153
+          },
+          "GOOGL": {
+            "weight_pct": 8.99,
+            "entry_price": 235.47,
+            "exit_price": 244.66,
+            "exit_price_col": "open",
+            "return_pct": 3.9028,
+            "contribution_pct": 0.3508
+          },
+          "LLY": {
+            "weight_pct": 42.7,
+            "entry_price": 729.71,
+            "exit_price": 753.07,
+            "exit_price_col": "open",
+            "return_pct": 3.2013,
+            "contribution_pct": 1.3668
+          }
+        },
+        "portfolio_return_pct": 1.008,
+        "capital_start": 1138413.42,
+        "capital_end": 1149888.08,
+        "week_end_date": "2025-09-07",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-09-15",
+        "exit_date": "2025-09-22",
+        "holdings": {
+          "AMZN": {
+            "weight_pct": 15.0,
+            "entry_price": 230.63,
+            "exit_price": 230.56,
+            "exit_price_col": "open",
+            "return_pct": -0.0304,
+            "contribution_pct": -0.0046
+          },
+          "BRK.B": {
+            "weight_pct": 10.0,
+            "entry_price": 493.6,
+            "exit_price": 490.57,
+            "exit_price_col": "open",
+            "return_pct": -0.6139,
+            "contribution_pct": -0.0614
+          },
+          "GOOGL": {
+            "weight_pct": 25.0,
+            "entry_price": 244.66,
+            "exit_price": 254.43,
+            "exit_price_col": "open",
+            "return_pct": 3.9933,
+            "contribution_pct": 0.9983
+          },
+          "LLY": {
+            "weight_pct": 38.0,
+            "entry_price": 753.07,
+            "exit_price": 748.56,
+            "exit_price_col": "open",
+            "return_pct": -0.5989,
+            "contribution_pct": -0.2276
+          },
+          "XOM": {
+            "weight_pct": 12.0,
+            "entry_price": 112.18,
+            "exit_price": 112.45,
+            "exit_price_col": "open",
+            "return_pct": 0.2407,
+            "contribution_pct": 0.0289
+          }
+        },
+        "portfolio_return_pct": 0.7337,
+        "capital_start": 1149888.08,
+        "capital_end": 1158324.7,
+        "week_end_date": "2025-09-14",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-09-22",
+        "exit_date": "2025-09-29",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 38.89,
+            "entry_price": 248.3,
+            "exit_price": 254.56,
+            "exit_price_col": "open",
+            "return_pct": 2.5211,
+            "contribution_pct": 0.9804
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 230.56,
+            "exit_price": 220.08,
+            "exit_price_col": "open",
+            "return_pct": -4.5455,
+            "contribution_pct": -0.7576
+          },
+          "LLY": {
+            "weight_pct": 44.44,
+            "entry_price": 748.56,
+            "exit_price": 725.55,
+            "exit_price_col": "open",
+            "return_pct": -3.0739,
+            "contribution_pct": -1.3662
+          }
+        },
+        "portfolio_return_pct": -1.1433,
+        "capital_start": 1158324.7,
+        "capital_end": 1145081.45,
+        "week_end_date": "2025-09-21",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-09-29",
+        "exit_date": "2025-10-06",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 254.56,
+            "exit_price": 257.99,
+            "exit_price_col": "open",
+            "return_pct": 1.3474,
+            "contribution_pct": 0.2246
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 220.08,
+            "exit_price": 221.0,
+            "exit_price_col": "open",
+            "return_pct": 0.418,
+            "contribution_pct": 0.0697
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 500.0,
+            "exit_price": 499.5,
+            "exit_price_col": "open",
+            "return_pct": -0.1,
+            "contribution_pct": -0.0167
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 247.85,
+            "exit_price": 244.78,
+            "exit_price_col": "open",
+            "return_pct": -1.2387,
+            "contribution_pct": -0.2064
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 725.55,
+            "exit_price": 839.95,
+            "exit_price_col": "open",
+            "return_pct": 15.7674,
+            "contribution_pct": 2.6279
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 116.06,
+            "exit_price": 113.29,
+            "exit_price_col": "open",
+            "return_pct": -2.3867,
+            "contribution_pct": -0.3978
+          }
+        },
+        "portfolio_return_pct": 2.3012,
+        "capital_start": 1145081.45,
+        "capital_end": 1171432.57,
+        "week_end_date": "2025-09-28",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-10-06",
+        "exit_date": "2025-10-13",
+        "holdings": {
+          "AMZN": {
+            "weight_pct": 11.11,
+            "entry_price": 221.0,
+            "exit_price": 217.7,
+            "exit_price_col": "open",
+            "return_pct": -1.4932,
+            "contribution_pct": -0.1659
+          },
+          "BRK.B": {
+            "weight_pct": 20.0,
+            "entry_price": 499.5,
+            "exit_price": 488.15,
+            "exit_price_col": "open",
+            "return_pct": -2.2723,
+            "contribution_pct": -0.4545
+          },
+          "GOOGL": {
+            "weight_pct": 24.44,
+            "entry_price": 244.78,
+            "exit_price": 240.21,
+            "exit_price_col": "open",
+            "return_pct": -1.867,
+            "contribution_pct": -0.4564
+          },
+          "LLY": {
+            "weight_pct": 44.44,
+            "entry_price": 839.95,
+            "exit_price": 832.68,
+            "exit_price_col": "open",
+            "return_pct": -0.8655,
+            "contribution_pct": -0.3847
+          }
+        },
+        "portfolio_return_pct": -1.4614,
+        "capital_start": 1171432.57,
+        "capital_end": 1154313.02,
+        "week_end_date": "2025-10-05",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-10-13",
+        "exit_date": "2025-10-20",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 12.63,
+            "entry_price": 249.38,
+            "exit_price": 255.89,
+            "exit_price_col": "open",
+            "return_pct": 2.6105,
+            "contribution_pct": 0.3297
+          },
+          "BRK.B": {
+            "weight_pct": 12.63,
+            "entry_price": 488.15,
+            "exit_price": 492.36,
+            "exit_price_col": "open",
+            "return_pct": 0.8624,
+            "contribution_pct": 0.1089
+          },
+          "GOOGL": {
+            "weight_pct": 26.32,
+            "entry_price": 240.21,
+            "exit_price": 254.69,
+            "exit_price_col": "open",
+            "return_pct": 6.0281,
+            "contribution_pct": 1.5863
+          },
+          "LLY": {
+            "weight_pct": 42.11,
+            "entry_price": 832.68,
+            "exit_price": 805.6,
+            "exit_price_col": "open",
+            "return_pct": -3.2522,
+            "contribution_pct": -1.3693
+          },
+          "XOM": {
+            "weight_pct": 6.32,
+            "entry_price": 111.54,
+            "exit_price": 112.0,
+            "exit_price_col": "open",
+            "return_pct": 0.4124,
+            "contribution_pct": 0.026
+          }
+        },
+        "portfolio_return_pct": 0.6817,
+        "capital_start": 1154313.02,
+        "capital_end": 1162182.4,
+        "week_end_date": "2025-10-12",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-10-20",
+        "exit_date": "2025-10-27",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 18.07,
+            "entry_price": 255.89,
+            "exit_price": 264.88,
+            "exit_price_col": "open",
+            "return_pct": 3.5132,
+            "contribution_pct": 0.6349
+          },
+          "GOOGL": {
+            "weight_pct": 33.73,
+            "entry_price": 254.69,
+            "exit_price": 264.82,
+            "exit_price_col": "open",
+            "return_pct": 3.9774,
+            "contribution_pct": 1.3418
+          },
+          "LLY": {
+            "weight_pct": 48.19,
+            "entry_price": 805.6,
+            "exit_price": 825.0,
+            "exit_price_col": "open",
+            "return_pct": 2.4081,
+            "contribution_pct": 1.1606
+          }
+        },
+        "portfolio_return_pct": 3.1372,
+        "capital_start": 1162182.4,
+        "capital_end": 1198642.87,
+        "week_end_date": "2025-10-19",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-10-27",
+        "exit_date": "2025-11-03",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 18.0,
+            "entry_price": 264.88,
+            "exit_price": 270.42,
+            "exit_price_col": "open",
+            "return_pct": 2.0915,
+            "contribution_pct": 0.3765
+          },
+          "AMZN": {
+            "weight_pct": 14.0,
+            "entry_price": 227.66,
+            "exit_price": 255.36,
+            "exit_price_col": "open",
+            "return_pct": 12.1673,
+            "contribution_pct": 1.7034
+          },
+          "GOOGL": {
+            "weight_pct": 32.0,
+            "entry_price": 264.82,
+            "exit_price": 282.18,
+            "exit_price_col": "open",
+            "return_pct": 6.5554,
+            "contribution_pct": 2.0977
+          },
+          "LLY": {
+            "weight_pct": 28.0,
+            "entry_price": 825.0,
+            "exit_price": 866.53,
+            "exit_price_col": "open",
+            "return_pct": 5.0339,
+            "contribution_pct": 1.4095
+          },
+          "XOM": {
+            "weight_pct": 8.0,
+            "entry_price": 115.7,
+            "exit_price": 114.5,
+            "exit_price_col": "open",
+            "return_pct": -1.0372,
+            "contribution_pct": -0.083
+          }
+        },
+        "portfolio_return_pct": 5.5041,
+        "capital_start": 1198642.87,
+        "capital_end": 1264617.92,
+        "week_end_date": "2025-10-26",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-11-03",
+        "exit_date": "2025-11-10",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 18.0,
+            "entry_price": 270.42,
+            "exit_price": 268.96,
+            "exit_price_col": "open",
+            "return_pct": -0.5399,
+            "contribution_pct": -0.0972
+          },
+          "AMZN": {
+            "weight_pct": 25.0,
+            "entry_price": 255.36,
+            "exit_price": 248.34,
+            "exit_price_col": "open",
+            "return_pct": -2.7491,
+            "contribution_pct": -0.6873
+          },
+          "GOOGL": {
+            "weight_pct": 10.0,
+            "entry_price": 282.18,
+            "exit_price": 284.42,
+            "exit_price_col": "open",
+            "return_pct": 0.7938,
+            "contribution_pct": 0.0794
+          },
+          "LLY": {
+            "weight_pct": 40.0,
+            "entry_price": 866.53,
+            "exit_price": 939.74,
+            "exit_price_col": "open",
+            "return_pct": 8.4486,
+            "contribution_pct": 3.3795
+          },
+          "XOM": {
+            "weight_pct": 7.0,
+            "entry_price": 114.5,
+            "exit_price": 117.44,
+            "exit_price_col": "open",
+            "return_pct": 2.5677,
+            "contribution_pct": 0.1797
+          }
+        },
+        "portfolio_return_pct": 2.8541,
+        "capital_start": 1264617.92,
+        "capital_end": 1300711.71,
+        "week_end_date": "2025-11-02",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-11-10",
+        "exit_date": "2025-11-17",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 20.0,
+            "entry_price": 268.96,
+            "exit_price": 268.82,
+            "exit_price_col": "open",
+            "return_pct": -0.052,
+            "contribution_pct": -0.0104
+          },
+          "AMZN": {
+            "weight_pct": 35.0,
+            "entry_price": 248.34,
+            "exit_price": 233.25,
+            "exit_price_col": "open",
+            "return_pct": -6.0763,
+            "contribution_pct": -2.1267
+          },
+          "GOOGL": {
+            "weight_pct": 30.0,
+            "entry_price": 284.42,
+            "exit_price": 285.78,
+            "exit_price_col": "open",
+            "return_pct": 0.4782,
+            "contribution_pct": 0.1434
+          },
+          "XOM": {
+            "weight_pct": 15.0,
+            "entry_price": 117.44,
+            "exit_price": 118.97,
+            "exit_price_col": "open",
+            "return_pct": 1.3028,
+            "contribution_pct": 0.1954
+          }
+        },
+        "portfolio_return_pct": -1.7983,
+        "capital_start": 1300711.71,
+        "capital_end": 1277321.49,
+        "week_end_date": "2025-11-09",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-11-17",
+        "exit_date": "2025-11-24",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 20.0,
+            "entry_price": 268.82,
+            "exit_price": 270.9,
+            "exit_price_col": "open",
+            "return_pct": 0.7737,
+            "contribution_pct": 0.1547
+          },
+          "AMZN": {
+            "weight_pct": 8.0,
+            "entry_price": 233.25,
+            "exit_price": 222.56,
+            "exit_price_col": "open",
+            "return_pct": -4.5831,
+            "contribution_pct": -0.3666
+          },
+          "GOOGL": {
+            "weight_pct": 12.0,
+            "entry_price": 285.78,
+            "exit_price": 311.13,
+            "exit_price_col": "open",
+            "return_pct": 8.8705,
+            "contribution_pct": 1.0645
+          },
+          "LLY": {
+            "weight_pct": 28.0,
+            "entry_price": 1003.72,
+            "exit_price": 1056.77,
+            "exit_price_col": "open",
+            "return_pct": 5.2853,
+            "contribution_pct": 1.4799
+          },
+          "XOM": {
+            "weight_pct": 32.0,
+            "entry_price": 118.97,
+            "exit_price": 117.2,
+            "exit_price_col": "open",
+            "return_pct": -1.4878,
+            "contribution_pct": -0.4761
+          }
+        },
+        "portfolio_return_pct": 1.8564,
+        "capital_start": 1277321.49,
+        "capital_end": 1301033.28,
+        "week_end_date": "2025-11-16",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-11-24",
+        "exit_date": "2025-12-01",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 18.0,
+            "entry_price": 270.9,
+            "exit_price": 278.01,
+            "exit_price_col": "open",
+            "return_pct": 2.6246,
+            "contribution_pct": 0.4724
+          },
+          "AMZN": {
+            "weight_pct": 7.0,
+            "entry_price": 222.56,
+            "exit_price": 233.22,
+            "exit_price_col": "open",
+            "return_pct": 4.7897,
+            "contribution_pct": 0.3353
+          },
+          "BRK.B": {
+            "weight_pct": 3.0,
+            "entry_price": 501.9,
+            "exit_price": 513.65,
+            "exit_price_col": "open",
+            "return_pct": 2.3411,
+            "contribution_pct": 0.0702
+          },
+          "GOOGL": {
+            "weight_pct": 35.0,
+            "entry_price": 311.13,
+            "exit_price": 317.7,
+            "exit_price_col": "open",
+            "return_pct": 2.1117,
+            "contribution_pct": 0.7391
+          },
+          "LLY": {
+            "weight_pct": 25.0,
+            "entry_price": 1056.77,
+            "exit_price": 1074.38,
+            "exit_price_col": "open",
+            "return_pct": 1.6664,
+            "contribution_pct": 0.4166
+          },
+          "XOM": {
+            "weight_pct": 12.0,
+            "entry_price": 117.2,
+            "exit_price": 116.1,
+            "exit_price_col": "open",
+            "return_pct": -0.9386,
+            "contribution_pct": -0.1126
+          }
+        },
+        "portfolio_return_pct": 1.921,
+        "capital_start": 1301033.28,
+        "capital_end": 1326026.03,
+        "week_end_date": "2025-11-23",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-12-01",
+        "exit_date": "2025-12-08",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 30.0,
+            "entry_price": 278.01,
+            "exit_price": 278.13,
+            "exit_price_col": "open",
+            "return_pct": 0.0432,
+            "contribution_pct": 0.0129
+          },
+          "AMZN": {
+            "weight_pct": 10.0,
+            "entry_price": 233.22,
+            "exit_price": 229.59,
+            "exit_price_col": "open",
+            "return_pct": -1.5565,
+            "contribution_pct": -0.1556
+          },
+          "BRK.B": {
+            "weight_pct": 35.0,
+            "entry_price": 513.65,
+            "exit_price": 502.1,
+            "exit_price_col": "open",
+            "return_pct": -2.2486,
+            "contribution_pct": -0.787
+          },
+          "LLY": {
+            "weight_pct": 15.0,
+            "entry_price": 1074.38,
+            "exit_price": 1010.74,
+            "exit_price_col": "open",
+            "return_pct": -5.9234,
+            "contribution_pct": -0.8885
+          },
+          "XOM": {
+            "weight_pct": 10.0,
+            "entry_price": 116.1,
+            "exit_price": 115.83,
+            "exit_price_col": "open",
+            "return_pct": -0.2326,
+            "contribution_pct": -0.0233
+          }
+        },
+        "portfolio_return_pct": -1.8415,
+        "capital_start": 1326026.03,
+        "capital_end": 1301607.49,
+        "week_end_date": "2025-11-30",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-12-08",
+        "exit_date": "2025-12-15",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 30.0,
+            "entry_price": 278.13,
+            "exit_price": 280.15,
+            "exit_price_col": "open",
+            "return_pct": 0.7263,
+            "contribution_pct": 0.2179
+          },
+          "AMZN": {
+            "weight_pct": 5.0,
+            "entry_price": 229.59,
+            "exit_price": 227.93,
+            "exit_price_col": "open",
+            "return_pct": -0.723,
+            "contribution_pct": -0.0362
+          },
+          "BRK.B": {
+            "weight_pct": 10.0,
+            "entry_price": 502.1,
+            "exit_price": 500.42,
+            "exit_price_col": "open",
+            "return_pct": -0.3346,
+            "contribution_pct": -0.0335
+          },
+          "GOOGL": {
+            "weight_pct": 15.0,
+            "entry_price": 320.05,
+            "exit_price": 311.32,
+            "exit_price_col": "open",
+            "return_pct": -2.7277,
+            "contribution_pct": -0.4092
+          },
+          "LLY": {
+            "weight_pct": 35.0,
+            "entry_price": 1010.74,
+            "exit_price": 1032.55,
+            "exit_price_col": "open",
+            "return_pct": 2.1578,
+            "contribution_pct": 0.7552
+          },
+          "XOM": {
+            "weight_pct": 5.0,
+            "entry_price": 115.83,
+            "exit_price": 119.01,
+            "exit_price_col": "open",
+            "return_pct": 2.7454,
+            "contribution_pct": 0.1373
+          }
+        },
+        "portfolio_return_pct": 0.6316,
+        "capital_start": 1301607.49,
+        "capital_end": 1309828.82,
+        "week_end_date": "2025-12-07",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-12-15",
+        "exit_date": "2025-12-22",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 29.47,
+            "entry_price": 280.15,
+            "exit_price": 272.86,
+            "exit_price_col": "open",
+            "return_pct": -2.6022,
+            "contribution_pct": -0.767
+          },
+          "BRK.B": {
+            "weight_pct": 5.26,
+            "entry_price": 500.42,
+            "exit_price": 496.34,
+            "exit_price_col": "open",
+            "return_pct": -0.8153,
+            "contribution_pct": -0.0429
+          },
+          "GOOGL": {
+            "weight_pct": 21.05,
+            "entry_price": 311.32,
+            "exit_price": 309.88,
+            "exit_price_col": "open",
+            "return_pct": -0.4625,
+            "contribution_pct": -0.0974
+          },
+          "LLY": {
+            "weight_pct": 10.53,
+            "entry_price": 1032.55,
+            "exit_price": 1076.72,
+            "exit_price_col": "open",
+            "return_pct": 4.2778,
+            "contribution_pct": 0.4503
+          },
+          "XOM": {
+            "weight_pct": 33.68,
+            "entry_price": 119.01,
+            "exit_price": 117.34,
+            "exit_price_col": "open",
+            "return_pct": -1.4032,
+            "contribution_pct": -0.4727
+          }
+        },
+        "portfolio_return_pct": -0.9296,
+        "capital_start": 1309828.82,
+        "capital_end": 1297652.22,
+        "week_end_date": "2025-12-14",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-12-22",
+        "exit_date": "2025-12-29",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 25.0,
+            "entry_price": 272.86,
+            "exit_price": 272.69,
+            "exit_price_col": "open",
+            "return_pct": -0.0623,
+            "contribution_pct": -0.0156
+          },
+          "AMZN": {
+            "weight_pct": 12.0,
+            "entry_price": 228.61,
+            "exit_price": 231.94,
+            "exit_price_col": "open",
+            "return_pct": 1.4566,
+            "contribution_pct": 0.1748
+          },
+          "BRK.B": {
+            "weight_pct": 5.0,
+            "entry_price": 496.34,
+            "exit_price": 499.2,
+            "exit_price_col": "open",
+            "return_pct": 0.5762,
+            "contribution_pct": 0.0288
+          },
+          "GOOGL": {
+            "weight_pct": 18.0,
+            "entry_price": 309.88,
+            "exit_price": 311.37,
+            "exit_price_col": "open",
+            "return_pct": 0.4808,
+            "contribution_pct": 0.0865
+          },
+          "LLY": {
+            "weight_pct": 40.0,
+            "entry_price": 1076.72,
+            "exit_price": 1077.95,
+            "exit_price_col": "open",
+            "return_pct": 0.1142,
+            "contribution_pct": 0.0457
+          }
+        },
+        "portfolio_return_pct": 0.3203,
+        "capital_start": 1297652.22,
+        "capital_end": 1301808.28,
+        "week_end_date": "2025-12-21",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2025-12-29",
+        "exit_date": "2026-01-05",
+        "holdings": {
+          "AMZN": {
+            "weight_pct": 13.33,
+            "entry_price": 231.94,
+            "exit_price": 228.84,
+            "exit_price_col": "open",
+            "return_pct": -1.3366,
+            "contribution_pct": -0.1782
+          },
+          "GOOGL": {
+            "weight_pct": 20.0,
+            "entry_price": 311.37,
+            "exit_price": 317.66,
+            "exit_price_col": "open",
+            "return_pct": 2.0201,
+            "contribution_pct": 0.404
+          },
+          "LLY": {
+            "weight_pct": 38.89,
+            "entry_price": 1077.95,
+            "exit_price": 1069.23,
+            "exit_price_col": "open",
+            "return_pct": -0.8089,
+            "contribution_pct": -0.3146
+          },
+          "XOM": {
+            "weight_pct": 27.78,
+            "entry_price": 120.15,
+            "exit_price": 125.21,
+            "exit_price_col": "open",
+            "return_pct": 4.2114,
+            "contribution_pct": 1.1698
+          }
+        },
+        "portfolio_return_pct": 1.0811,
+        "capital_start": 1301808.28,
+        "capital_end": 1315881.62,
+        "week_end_date": "2025-12-28",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-01-05",
+        "exit_date": "2026-01-12",
+        "holdings": {
+          "AMZN": {
+            "weight_pct": 29.17,
+            "entry_price": 228.84,
+            "exit_price": 246.73,
+            "exit_price_col": "open",
+            "return_pct": 7.8177,
+            "contribution_pct": 2.2802
+          },
+          "BRK.B": {
+            "weight_pct": 10.42,
+            "entry_price": 494.94,
+            "exit_price": 497.4,
+            "exit_price_col": "open",
+            "return_pct": 0.497,
+            "contribution_pct": 0.0518
+          },
+          "GOOGL": {
+            "weight_pct": 36.46,
+            "entry_price": 317.66,
+            "exit_price": 325.8,
+            "exit_price_col": "open",
+            "return_pct": 2.5625,
+            "contribution_pct": 0.9342
+          },
+          "LLY": {
+            "weight_pct": 18.75,
+            "entry_price": 1069.23,
+            "exit_price": 1058.0,
+            "exit_price_col": "open",
+            "return_pct": -1.0503,
+            "contribution_pct": -0.1969
+          },
+          "XOM": {
+            "weight_pct": 5.21,
+            "entry_price": 125.21,
+            "exit_price": 124.46,
+            "exit_price_col": "open",
+            "return_pct": -0.599,
+            "contribution_pct": -0.0312
+          }
+        },
+        "portfolio_return_pct": 3.038,
+        "capital_start": 1315881.62,
+        "capital_end": 1355858.73,
+        "week_end_date": "2026-01-04",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-01-12",
+        "exit_date": "2026-01-20",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 10.0,
+            "entry_price": 259.16,
+            "exit_price": 252.73,
+            "exit_price_col": "open",
+            "return_pct": -2.4811,
+            "contribution_pct": -0.2481
+          },
+          "AMZN": {
+            "weight_pct": 25.0,
+            "entry_price": 246.73,
+            "exit_price": 233.76,
+            "exit_price_col": "open",
+            "return_pct": -5.2568,
+            "contribution_pct": -1.3142
+          },
+          "BRK.B": {
+            "weight_pct": 10.0,
+            "entry_price": 497.4,
+            "exit_price": 490.8,
+            "exit_price_col": "open",
+            "return_pct": -1.3269,
+            "contribution_pct": -0.1327
+          },
+          "GOOGL": {
+            "weight_pct": 20.0,
+            "entry_price": 325.8,
+            "exit_price": 320.87,
+            "exit_price_col": "open",
+            "return_pct": -1.5132,
+            "contribution_pct": -0.3026
+          },
+          "XOM": {
+            "weight_pct": 35.0,
+            "entry_price": 124.46,
+            "exit_price": 131.51,
+            "exit_price_col": "open",
+            "return_pct": 5.6645,
+            "contribution_pct": 1.9826
+          }
+        },
+        "portfolio_return_pct": -0.0151,
+        "capital_start": 1355858.73,
+        "capital_end": 1355654.47,
+        "week_end_date": "2026-01-11",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-01-20",
+        "exit_date": "2026-01-26",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 12.0,
+            "entry_price": 252.73,
+            "exit_price": 251.48,
+            "exit_price_col": "open",
+            "return_pct": -0.4946,
+            "contribution_pct": -0.0594
+          },
+          "AMZN": {
+            "weight_pct": 25.0,
+            "entry_price": 233.76,
+            "exit_price": 239.98,
+            "exit_price_col": "open",
+            "return_pct": 2.6608,
+            "contribution_pct": 0.6652
+          },
+          "GOOGL": {
+            "weight_pct": 20.0,
+            "entry_price": 320.87,
+            "exit_price": 327.81,
+            "exit_price_col": "open",
+            "return_pct": 2.1629,
+            "contribution_pct": 0.4326
+          },
+          "LLY": {
+            "weight_pct": 8.0,
+            "entry_price": 1028.15,
+            "exit_price": 1062.21,
+            "exit_price_col": "open",
+            "return_pct": 3.3127,
+            "contribution_pct": 0.265
+          },
+          "XOM": {
+            "weight_pct": 35.0,
+            "entry_price": 131.51,
+            "exit_price": 136.93,
+            "exit_price_col": "open",
+            "return_pct": 4.1214,
+            "contribution_pct": 1.4425
+          }
+        },
+        "portfolio_return_pct": 2.7459,
+        "capital_start": 1355654.47,
+        "capital_end": 1392879.78,
+        "week_end_date": "2026-01-18",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-01-26",
+        "exit_date": "2026-02-02",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 15.0,
+            "entry_price": 251.48,
+            "exit_price": 260.03,
+            "exit_price_col": "open",
+            "return_pct": 3.3999,
+            "contribution_pct": 0.51
+          },
+          "AMZN": {
+            "weight_pct": 35.0,
+            "entry_price": 239.98,
+            "exit_price": 238.31,
+            "exit_price_col": "open",
+            "return_pct": -0.6959,
+            "contribution_pct": -0.2436
+          },
+          "GOOGL": {
+            "weight_pct": 30.0,
+            "entry_price": 327.81,
+            "exit_price": 336.22,
+            "exit_price_col": "open",
+            "return_pct": 2.5655,
+            "contribution_pct": 0.7697
+          },
+          "LLY": {
+            "weight_pct": 20.0,
+            "entry_price": 1062.21,
+            "exit_price": 1037.5699,
+            "exit_price_col": "open",
+            "return_pct": -2.3197,
+            "contribution_pct": -0.4639
+          }
+        },
+        "portfolio_return_pct": 0.5721,
+        "capital_start": 1392879.78,
+        "capital_end": 1400848.92,
+        "week_end_date": "2026-01-25",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-02-02",
+        "exit_date": "2026-02-09",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 10.64,
+            "entry_price": 260.03,
+            "exit_price": 277.91,
+            "exit_price_col": "open",
+            "return_pct": 6.8761,
+            "contribution_pct": 0.7315
+          },
+          "AMZN": {
+            "weight_pct": 29.79,
+            "entry_price": 238.31,
+            "exit_price": 208.97,
+            "exit_price_col": "open",
+            "return_pct": -12.3117,
+            "contribution_pct": -3.6673
+          },
+          "GOOGL": {
+            "weight_pct": 40.43,
+            "entry_price": 336.22,
+            "exit_price": 320.93,
+            "exit_price_col": "open",
+            "return_pct": -4.5476,
+            "contribution_pct": -1.8384
+          },
+          "LLY": {
+            "weight_pct": 19.15,
+            "entry_price": 1037.5699,
+            "exit_price": 1077.09,
+            "exit_price_col": "open",
+            "return_pct": 3.8089,
+            "contribution_pct": 0.7294
+          }
+        },
+        "portfolio_return_pct": -4.0448,
+        "capital_start": 1400848.92,
+        "capital_end": 1344186.75,
+        "week_end_date": "2026-02-01",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-02-09",
+        "exit_date": "2026-02-17",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 26.32,
+            "entry_price": 277.91,
+            "exit_price": 258.05,
+            "exit_price_col": "open",
+            "return_pct": -7.1462,
+            "contribution_pct": -1.8806
+          },
+          "AMZN": {
+            "weight_pct": 13.68,
+            "entry_price": 208.97,
+            "exit_price": 198.13,
+            "exit_price_col": "open",
+            "return_pct": -5.1873,
+            "contribution_pct": -0.7098
+          },
+          "BRK.B": {
+            "weight_pct": 33.68,
+            "entry_price": 507.32,
+            "exit_price": 500.02,
+            "exit_price_col": "open",
+            "return_pct": -1.4389,
+            "contribution_pct": -0.4847
+          },
+          "LLY": {
+            "weight_pct": 21.05,
+            "entry_price": 1077.09,
+            "exit_price": 1045.61,
+            "exit_price_col": "open",
+            "return_pct": -2.9227,
+            "contribution_pct": -0.6153
+          },
+          "XOM": {
+            "weight_pct": 5.26,
+            "entry_price": 149.26,
+            "exit_price": 148.2,
+            "exit_price_col": "open",
+            "return_pct": -0.7102,
+            "contribution_pct": -0.0374
+          }
+        },
+        "portfolio_return_pct": -3.7278,
+        "capital_start": 1344186.75,
+        "capital_end": 1294078.14,
+        "week_end_date": "2026-02-08",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-02-17",
+        "exit_date": "2026-02-23",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 19.15,
+            "entry_price": 258.05,
+            "exit_price": 263.49,
+            "exit_price_col": "open",
+            "return_pct": 2.1081,
+            "contribution_pct": 0.4037
+          },
+          "BRK.B": {
+            "weight_pct": 29.79,
+            "entry_price": 500.02,
+            "exit_price": 496.5,
+            "exit_price_col": "open",
+            "return_pct": -0.704,
+            "contribution_pct": -0.2097
+          },
+          "GOOGL": {
+            "weight_pct": 10.64,
+            "entry_price": 300.04,
+            "exit_price": 319.05,
+            "exit_price_col": "open",
+            "return_pct": 6.3358,
+            "contribution_pct": 0.674
+          },
+          "LLY": {
+            "weight_pct": 40.43,
+            "entry_price": 1045.61,
+            "exit_price": 1047.02,
+            "exit_price_col": "open",
+            "return_pct": 0.1349,
+            "contribution_pct": 0.0545
+          }
+        },
+        "portfolio_return_pct": 0.9225,
+        "capital_start": 1294078.14,
+        "capital_end": 1306016.36,
+        "week_end_date": "2026-02-15",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-02-23",
+        "exit_date": "2026-03-02",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 22.22,
+            "entry_price": 263.49,
+            "exit_price": 262.41,
+            "exit_price_col": "open",
+            "return_pct": -0.4099,
+            "contribution_pct": -0.0911
+          },
+          "AMZN": {
+            "weight_pct": 11.11,
+            "entry_price": 208.1,
+            "exit_price": 204.55,
+            "exit_price_col": "open",
+            "return_pct": -1.7059,
+            "contribution_pct": -0.1895
+          },
+          "BRK.B": {
+            "weight_pct": 27.78,
+            "entry_price": 496.5,
+            "exit_price": 495.23,
+            "exit_price_col": "open",
+            "return_pct": -0.2558,
+            "contribution_pct": -0.0711
+          },
+          "LLY": {
+            "weight_pct": 38.89,
+            "entry_price": 1047.02,
+            "exit_price": 1044.62,
+            "exit_price_col": "open",
+            "return_pct": -0.2292,
+            "contribution_pct": -0.0891
+          }
+        },
+        "portfolio_return_pct": -0.4408,
+        "capital_start": 1306016.36,
+        "capital_end": 1300259.12,
+        "week_end_date": "2026-02-22",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-03-02",
+        "exit_date": "2026-03-09",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 23.16,
+            "entry_price": 262.41,
+            "exit_price": 255.69,
+            "exit_price_col": "open",
+            "return_pct": -2.5609,
+            "contribution_pct": -0.593
+          },
+          "BRK.B": {
+            "weight_pct": 36.84,
+            "entry_price": 495.23,
+            "exit_price": 494.9,
+            "exit_price_col": "open",
+            "return_pct": -0.0666,
+            "contribution_pct": -0.0246
+          },
+          "LLY": {
+            "weight_pct": 29.47,
+            "entry_price": 1044.62,
+            "exit_price": 986.89,
+            "exit_price_col": "open",
+            "return_pct": -5.5264,
+            "contribution_pct": -1.6288
+          },
+          "XOM": {
+            "weight_pct": 10.53,
+            "entry_price": 159.35,
+            "exit_price": 152.02,
+            "exit_price_col": "open",
+            "return_pct": -4.5999,
+            "contribution_pct": -0.4842
+          }
+        },
+        "portfolio_return_pct": -2.7306,
+        "capital_start": 1300259.12,
+        "capital_end": 1264753.76,
+        "week_end_date": "2026-03-01",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-03-09",
+        "exit_date": "2026-03-16",
+        "holdings": {
+          "AMZN": {
+            "weight_pct": 45.0,
+            "entry_price": 210.45,
+            "exit_price": 208.35,
+            "exit_price_col": "open",
+            "return_pct": -0.9979,
+            "contribution_pct": -0.449
+          },
+          "GOOGL": {
+            "weight_pct": 20.0,
+            "entry_price": 294.36,
+            "exit_price": 304.35,
+            "exit_price_col": "open",
+            "return_pct": 3.3938,
+            "contribution_pct": 0.6788
+          },
+          "LLY": {
+            "weight_pct": 10.0,
+            "entry_price": 986.89,
+            "exit_price": 991.98,
+            "exit_price_col": "open",
+            "return_pct": 0.5158,
+            "contribution_pct": 0.0516
+          },
+          "XOM": {
+            "weight_pct": 25.0,
+            "entry_price": 152.02,
+            "exit_price": 156.0,
+            "exit_price_col": "open",
+            "return_pct": 2.6181,
+            "contribution_pct": 0.6545
+          }
+        },
+        "portfolio_return_pct": 0.9358,
+        "capital_start": 1264753.76,
+        "capital_end": 1276589.59,
+        "week_end_date": "2026-03-08",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-03-16",
+        "exit_date": "2026-03-23",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 28.0,
+            "entry_price": 252.11,
+            "exit_price": 253.97,
+            "exit_price_col": "open",
+            "return_pct": 0.7378,
+            "contribution_pct": 0.2066
+          },
+          "AMZN": {
+            "weight_pct": 22.0,
+            "entry_price": 208.35,
+            "exit_price": 209.79,
+            "exit_price_col": "open",
+            "return_pct": 0.6911,
+            "contribution_pct": 0.1521
+          },
+          "GOOGL": {
+            "weight_pct": 15.0,
+            "entry_price": 304.35,
+            "exit_price": 302.11,
+            "exit_price_col": "open",
+            "return_pct": -0.736,
+            "contribution_pct": -0.1104
+          },
+          "XOM": {
+            "weight_pct": 35.0,
+            "entry_price": 156.0,
+            "exit_price": 156.12,
+            "exit_price_col": "open",
+            "return_pct": 0.0769,
+            "contribution_pct": 0.0269
+          }
+        },
+        "portfolio_return_pct": 0.2751,
+        "capital_start": 1276589.59,
+        "capital_end": 1280102.11,
+        "week_end_date": "2026-03-15",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-03-23",
+        "exit_date": "2026-03-30",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 20.0,
+            "entry_price": 253.97,
+            "exit_price": 250.07,
+            "exit_price_col": "open",
+            "return_pct": -1.5356,
+            "contribution_pct": -0.3071
+          },
+          "AMZN": {
+            "weight_pct": 8.0,
+            "entry_price": 209.79,
+            "exit_price": 201.48,
+            "exit_price_col": "open",
+            "return_pct": -3.9611,
+            "contribution_pct": -0.3169
+          },
+          "GOOGL": {
+            "weight_pct": 12.0,
+            "entry_price": 302.11,
+            "exit_price": 276.42,
+            "exit_price_col": "open",
+            "return_pct": -8.5035,
+            "contribution_pct": -1.0204
+          },
+          "LLY": {
+            "weight_pct": 25.0,
+            "entry_price": 913.49,
+            "exit_price": 888.48,
+            "exit_price_col": "open",
+            "return_pct": -2.7379,
+            "contribution_pct": -0.6845
+          },
+          "XOM": {
+            "weight_pct": 35.0,
+            "entry_price": 156.12,
+            "exit_price": 172.51,
+            "exit_price_col": "open",
+            "return_pct": 10.4983,
+            "contribution_pct": 3.6744
+          }
+        },
+        "portfolio_return_pct": 1.3455,
+        "capital_start": 1280102.11,
+        "capital_end": 1297326.16,
+        "week_end_date": "2026-03-22",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-03-30",
+        "exit_date": "2026-04-06",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 25.0,
+            "entry_price": 250.07,
+            "exit_price": 256.51,
+            "exit_price_col": "open",
+            "return_pct": 2.5753,
+            "contribution_pct": 0.6438
+          },
+          "AMZN": {
+            "weight_pct": 15.0,
+            "entry_price": 201.48,
+            "exit_price": 209.8,
+            "exit_price_col": "open",
+            "return_pct": 4.1294,
+            "contribution_pct": 0.6194
+          },
+          "GOOGL": {
+            "weight_pct": 20.0,
+            "entry_price": 276.42,
+            "exit_price": 295.87,
+            "exit_price_col": "open",
+            "return_pct": 7.0364,
+            "contribution_pct": 1.4073
+          },
+          "LLY": {
+            "weight_pct": 40.0,
+            "entry_price": 888.48,
+            "exit_price": 932.04,
+            "exit_price_col": "open",
+            "return_pct": 4.9028,
+            "contribution_pct": 1.9611
+          }
+        },
+        "portfolio_return_pct": 4.6316,
+        "capital_start": 1297326.16,
+        "capital_end": 1357413.33,
+        "week_end_date": "2026-03-29",
+        "defensive_mode": false,
+        "rules_triggered": []
+      },
+      {
+        "entry_date": "2026-04-06",
+        "exit_date": "2026-04-09",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 20.0,
+            "entry_price": 256.51,
+            "exit_price": 259.0,
+            "exit_price_col": "open",
+            "return_pct": 0.9707,
+            "contribution_pct": 0.1941
+          },
+          "AMZN": {
+            "weight_pct": 28.0,
+            "entry_price": 209.8,
+            "exit_price": 225.23,
+            "exit_price_col": "open",
+            "return_pct": 7.3546,
+            "contribution_pct": 2.0593
+          },
+          "GOOGL": {
+            "weight_pct": 14.0,
+            "entry_price": 295.87,
+            "exit_price": 315.91,
+            "exit_price_col": "open",
+            "return_pct": 6.7732,
+            "contribution_pct": 0.9483
+          },
+          "LLY": {
+            "weight_pct": 38.0,
+            "entry_price": 932.04,
+            "exit_price": 948.47,
+            "exit_price_col": "open",
+            "return_pct": 1.7628,
+            "contribution_pct": 0.6699
+          }
+        },
+        "portfolio_return_pct": 3.8716,
+        "capital_start": 1357413.33,
+        "capital_end": 1409966.34,
+        "week_end_date": "2026-04-05",
+        "defensive_mode": false,
+        "rules_triggered": []
+      }
+    ],
+    "metrics": {
+      "num_periods": 36,
+      "total_return_pct": 40.9966,
+      "annualised_return_pct": 64.2569,
+      "sharpe_ratio": 3.0521,
+      "max_drawdown_pct": 9.7152,
+      "win_rate_pct": 72.22,
+      "avg_weekly_return_pct": 0.985,
+      "weekly_return_std_pct": 2.3274
+    }
+  },
+  "benchmark_equal_weight": {
+    "periods": [
+      {
+        "entry_date": "2025-08-04",
+        "exit_date": "2025-08-11",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 204.51,
+            "exit_price": 227.92,
+            "exit_price_col": "open",
+            "return_pct": 11.4469,
+            "contribution_pct": 1.9078
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 217.4,
+            "exit_price": 221.78,
+            "exit_price_col": "open",
+            "return_pct": 2.0147,
+            "contribution_pct": 0.3358
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 468.05,
+            "exit_price": 466.46,
+            "exit_price_col": "open",
+            "return_pct": -0.3397,
+            "contribution_pct": -0.0566
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 190.29,
+            "exit_price": 200.94,
+            "exit_price_col": "open",
+            "return_pct": 5.5967,
+            "contribution_pct": 0.9328
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 759.97,
+            "exit_price": 629.42,
+            "exit_price_col": "open",
+            "return_pct": -17.1783,
+            "contribution_pct": -2.8631
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 109.22,
+            "exit_price": 107.11,
+            "exit_price_col": "open",
+            "return_pct": -1.9319,
+            "contribution_pct": -0.322
+          }
+        },
+        "portfolio_return_pct": -0.0653,
+        "capital_start": 1000000.0,
+        "capital_end": 999347.38
+      },
+      {
+        "entry_date": "2025-08-11",
+        "exit_date": "2025-08-18",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 227.92,
+            "exit_price": 231.7,
+            "exit_price_col": "open",
+            "return_pct": 1.6585,
+            "contribution_pct": 0.2764
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 221.78,
+            "exit_price": 230.23,
+            "exit_price_col": "open",
+            "return_pct": 3.8101,
+            "contribution_pct": 0.635
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 466.46,
+            "exit_price": 477.97,
+            "exit_price_col": "open",
+            "return_pct": 2.4675,
+            "contribution_pct": 0.4113
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 200.94,
+            "exit_price": 204.2,
+            "exit_price_col": "open",
+            "return_pct": 1.6224,
+            "contribution_pct": 0.2704
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 629.42,
+            "exit_price": 695.02,
+            "exit_price_col": "open",
+            "return_pct": 10.4223,
+            "contribution_pct": 1.737
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 107.11,
+            "exit_price": 106.1,
+            "exit_price_col": "open",
+            "return_pct": -0.943,
+            "contribution_pct": -0.1572
+          }
+        },
+        "portfolio_return_pct": 3.173,
+        "capital_start": 999347.38,
+        "capital_end": 1031056.33
+      },
+      {
+        "entry_date": "2025-08-18",
+        "exit_date": "2025-08-25",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 231.7,
+            "exit_price": 226.48,
+            "exit_price_col": "open",
+            "return_pct": -2.2529,
+            "contribution_pct": -0.3755
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 230.23,
+            "exit_price": 227.35,
+            "exit_price_col": "open",
+            "return_pct": -1.2509,
+            "contribution_pct": -0.2085
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 477.97,
+            "exit_price": 489.01,
+            "exit_price_col": "open",
+            "return_pct": 2.3098,
+            "contribution_pct": 0.385
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 204.2,
+            "exit_price": 206.43,
+            "exit_price_col": "open",
+            "return_pct": 1.0921,
+            "contribution_pct": 0.182
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 695.02,
+            "exit_price": 711.0,
+            "exit_price_col": "open",
+            "return_pct": 2.2992,
+            "contribution_pct": 0.3832
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 106.1,
+            "exit_price": 110.9,
+            "exit_price_col": "open",
+            "return_pct": 4.524,
+            "contribution_pct": 0.754
+          }
+        },
+        "portfolio_return_pct": 1.1202,
+        "capital_start": 1031056.33,
+        "capital_end": 1042606.31
+      },
+      {
+        "entry_date": "2025-08-25",
+        "exit_date": "2025-09-02",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 226.48,
+            "exit_price": 229.25,
+            "exit_price_col": "open",
+            "return_pct": 1.2231,
+            "contribution_pct": 0.2038
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 227.35,
+            "exit_price": 223.52,
+            "exit_price_col": "open",
+            "return_pct": -1.6846,
+            "contribution_pct": -0.2808
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 489.01,
+            "exit_price": 504.24,
+            "exit_price_col": "open",
+            "return_pct": 3.1145,
+            "contribution_pct": 0.5191
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 206.43,
+            "exit_price": 208.44,
+            "exit_price_col": "open",
+            "return_pct": 0.9737,
+            "contribution_pct": 0.1623
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 711.0,
+            "exit_price": 727.99,
+            "exit_price_col": "open",
+            "return_pct": 2.3896,
+            "contribution_pct": 0.3983
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 110.9,
+            "exit_price": 114.18,
+            "exit_price_col": "open",
+            "return_pct": 2.9576,
+            "contribution_pct": 0.4929
+          }
+        },
+        "portfolio_return_pct": 1.4956,
+        "capital_start": 1042606.31,
+        "capital_end": 1058199.88
+      },
+      {
+        "entry_date": "2025-09-02",
+        "exit_date": "2025-09-08",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 229.25,
+            "exit_price": 239.3,
+            "exit_price_col": "open",
+            "return_pct": 4.3839,
+            "contribution_pct": 0.7306
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 223.52,
+            "exit_price": 234.94,
+            "exit_price_col": "open",
+            "return_pct": 5.1092,
+            "contribution_pct": 0.8515
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 504.24,
+            "exit_price": 499.0,
+            "exit_price_col": "open",
+            "return_pct": -1.0392,
+            "contribution_pct": -0.1732
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 208.44,
+            "exit_price": 235.47,
+            "exit_price_col": "open",
+            "return_pct": 12.9678,
+            "contribution_pct": 2.1613
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 727.99,
+            "exit_price": 729.71,
+            "exit_price_col": "open",
+            "return_pct": 0.2363,
+            "contribution_pct": 0.0394
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 114.18,
+            "exit_price": 109.73,
+            "exit_price_col": "open",
+            "return_pct": -3.8974,
+            "contribution_pct": -0.6496
+          }
+        },
+        "portfolio_return_pct": 2.9601,
+        "capital_start": 1058199.88,
+        "capital_end": 1089523.51
+      },
+      {
+        "entry_date": "2025-09-08",
+        "exit_date": "2025-09-15",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 239.3,
+            "exit_price": 237.0,
+            "exit_price_col": "open",
+            "return_pct": -0.9611,
+            "contribution_pct": -0.1602
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 234.94,
+            "exit_price": 230.63,
+            "exit_price_col": "open",
+            "return_pct": -1.8345,
+            "contribution_pct": -0.3058
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 499.0,
+            "exit_price": 493.6,
+            "exit_price_col": "open",
+            "return_pct": -1.0822,
+            "contribution_pct": -0.1804
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 235.47,
+            "exit_price": 244.66,
+            "exit_price_col": "open",
+            "return_pct": 3.9028,
+            "contribution_pct": 0.6505
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 729.71,
+            "exit_price": 753.07,
+            "exit_price_col": "open",
+            "return_pct": 3.2013,
+            "contribution_pct": 0.5335
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 109.73,
+            "exit_price": 112.18,
+            "exit_price_col": "open",
+            "return_pct": 2.2328,
+            "contribution_pct": 0.3721
+          }
+        },
+        "portfolio_return_pct": 0.9098,
+        "capital_start": 1089523.51,
+        "capital_end": 1099436.44
+      },
+      {
+        "entry_date": "2025-09-15",
+        "exit_date": "2025-09-22",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 237.0,
+            "exit_price": 248.3,
+            "exit_price_col": "open",
+            "return_pct": 4.7679,
+            "contribution_pct": 0.7947
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 230.63,
+            "exit_price": 230.56,
+            "exit_price_col": "open",
+            "return_pct": -0.0304,
+            "contribution_pct": -0.0051
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 493.6,
+            "exit_price": 490.57,
+            "exit_price_col": "open",
+            "return_pct": -0.6139,
+            "contribution_pct": -0.1023
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 244.66,
+            "exit_price": 254.43,
+            "exit_price_col": "open",
+            "return_pct": 3.9933,
+            "contribution_pct": 0.6655
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 753.07,
+            "exit_price": 748.56,
+            "exit_price_col": "open",
+            "return_pct": -0.5989,
+            "contribution_pct": -0.0998
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 112.18,
+            "exit_price": 112.45,
+            "exit_price_col": "open",
+            "return_pct": 0.2407,
+            "contribution_pct": 0.0401
+          }
+        },
+        "portfolio_return_pct": 1.2931,
+        "capital_start": 1099436.44,
+        "capital_end": 1113653.64
+      },
+      {
+        "entry_date": "2025-09-22",
+        "exit_date": "2025-09-29",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 248.3,
+            "exit_price": 254.56,
+            "exit_price_col": "open",
+            "return_pct": 2.5211,
+            "contribution_pct": 0.4202
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 230.56,
+            "exit_price": 220.08,
+            "exit_price_col": "open",
+            "return_pct": -4.5455,
+            "contribution_pct": -0.7576
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 490.57,
+            "exit_price": 500.0,
+            "exit_price_col": "open",
+            "return_pct": 1.9223,
+            "contribution_pct": 0.3204
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 254.43,
+            "exit_price": 247.85,
+            "exit_price_col": "open",
+            "return_pct": -2.5862,
+            "contribution_pct": -0.431
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 748.56,
+            "exit_price": 725.55,
+            "exit_price_col": "open",
+            "return_pct": -3.0739,
+            "contribution_pct": -0.5123
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 112.45,
+            "exit_price": 116.06,
+            "exit_price_col": "open",
+            "return_pct": 3.2103,
+            "contribution_pct": 0.5351
+          }
+        },
+        "portfolio_return_pct": -0.4253,
+        "capital_start": 1113653.64,
+        "capital_end": 1108917.25
+      },
+      {
+        "entry_date": "2025-09-29",
+        "exit_date": "2025-10-06",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 254.56,
+            "exit_price": 257.99,
+            "exit_price_col": "open",
+            "return_pct": 1.3474,
+            "contribution_pct": 0.2246
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 220.08,
+            "exit_price": 221.0,
+            "exit_price_col": "open",
+            "return_pct": 0.418,
+            "contribution_pct": 0.0697
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 500.0,
+            "exit_price": 499.5,
+            "exit_price_col": "open",
+            "return_pct": -0.1,
+            "contribution_pct": -0.0167
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 247.85,
+            "exit_price": 244.78,
+            "exit_price_col": "open",
+            "return_pct": -1.2387,
+            "contribution_pct": -0.2064
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 725.55,
+            "exit_price": 839.95,
+            "exit_price_col": "open",
+            "return_pct": 15.7674,
+            "contribution_pct": 2.6279
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 116.06,
+            "exit_price": 113.29,
+            "exit_price_col": "open",
+            "return_pct": -2.3867,
+            "contribution_pct": -0.3978
+          }
+        },
+        "portfolio_return_pct": 2.3012,
+        "capital_start": 1108917.25,
+        "capital_end": 1134436.12
+      },
+      {
+        "entry_date": "2025-10-06",
+        "exit_date": "2025-10-13",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 257.99,
+            "exit_price": 249.38,
+            "exit_price_col": "open",
+            "return_pct": -3.3373,
+            "contribution_pct": -0.5562
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 221.0,
+            "exit_price": 217.7,
+            "exit_price_col": "open",
+            "return_pct": -1.4932,
+            "contribution_pct": -0.2489
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 499.5,
+            "exit_price": 488.15,
+            "exit_price_col": "open",
+            "return_pct": -2.2723,
+            "contribution_pct": -0.3787
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 244.78,
+            "exit_price": 240.21,
+            "exit_price_col": "open",
+            "return_pct": -1.867,
+            "contribution_pct": -0.3112
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 839.95,
+            "exit_price": 832.68,
+            "exit_price_col": "open",
+            "return_pct": -0.8655,
+            "contribution_pct": -0.1443
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 113.29,
+            "exit_price": 111.54,
+            "exit_price_col": "open",
+            "return_pct": -1.5447,
+            "contribution_pct": -0.2575
+          }
+        },
+        "portfolio_return_pct": -1.8967,
+        "capital_start": 1134436.12,
+        "capital_end": 1112919.58
+      },
+      {
+        "entry_date": "2025-10-13",
+        "exit_date": "2025-10-20",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 249.38,
+            "exit_price": 255.89,
+            "exit_price_col": "open",
+            "return_pct": 2.6105,
+            "contribution_pct": 0.4351
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 217.7,
+            "exit_price": 213.88,
+            "exit_price_col": "open",
+            "return_pct": -1.7547,
+            "contribution_pct": -0.2925
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 488.15,
+            "exit_price": 492.36,
+            "exit_price_col": "open",
+            "return_pct": 0.8624,
+            "contribution_pct": 0.1437
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 240.21,
+            "exit_price": 254.69,
+            "exit_price_col": "open",
+            "return_pct": 6.0281,
+            "contribution_pct": 1.0047
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 832.68,
+            "exit_price": 805.6,
+            "exit_price_col": "open",
+            "return_pct": -3.2522,
+            "contribution_pct": -0.542
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 111.54,
+            "exit_price": 112.0,
+            "exit_price_col": "open",
+            "return_pct": 0.4124,
+            "contribution_pct": 0.0687
+          }
+        },
+        "portfolio_return_pct": 0.8178,
+        "capital_start": 1112919.58,
+        "capital_end": 1122020.51
+      },
+      {
+        "entry_date": "2025-10-20",
+        "exit_date": "2025-10-27",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 255.89,
+            "exit_price": 264.88,
+            "exit_price_col": "open",
+            "return_pct": 3.5132,
+            "contribution_pct": 0.5855
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 213.88,
+            "exit_price": 227.66,
+            "exit_price_col": "open",
+            "return_pct": 6.4429,
+            "contribution_pct": 1.0738
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 492.36,
+            "exit_price": 491.92,
+            "exit_price_col": "open",
+            "return_pct": -0.0894,
+            "contribution_pct": -0.0149
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 254.69,
+            "exit_price": 264.82,
+            "exit_price_col": "open",
+            "return_pct": 3.9774,
+            "contribution_pct": 0.6629
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 805.6,
+            "exit_price": 825.0,
+            "exit_price_col": "open",
+            "return_pct": 2.4081,
+            "contribution_pct": 0.4014
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 112.0,
+            "exit_price": 115.7,
+            "exit_price_col": "open",
+            "return_pct": 3.3036,
+            "contribution_pct": 0.5506
+          }
+        },
+        "portfolio_return_pct": 3.2593,
+        "capital_start": 1122020.51,
+        "capital_end": 1158590.59
+      },
+      {
+        "entry_date": "2025-10-27",
+        "exit_date": "2025-11-03",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 264.88,
+            "exit_price": 270.42,
+            "exit_price_col": "open",
+            "return_pct": 2.0915,
+            "contribution_pct": 0.3486
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 227.66,
+            "exit_price": 255.36,
+            "exit_price_col": "open",
+            "return_pct": 12.1673,
+            "contribution_pct": 2.0279
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 491.92,
+            "exit_price": 479.51,
+            "exit_price_col": "open",
+            "return_pct": -2.5228,
+            "contribution_pct": -0.4205
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 264.82,
+            "exit_price": 282.18,
+            "exit_price_col": "open",
+            "return_pct": 6.5554,
+            "contribution_pct": 1.0926
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 825.0,
+            "exit_price": 866.53,
+            "exit_price_col": "open",
+            "return_pct": 5.0339,
+            "contribution_pct": 0.839
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 115.7,
+            "exit_price": 114.5,
+            "exit_price_col": "open",
+            "return_pct": -1.0372,
+            "contribution_pct": -0.1729
+          }
+        },
+        "portfolio_return_pct": 3.7147,
+        "capital_start": 1158590.59,
+        "capital_end": 1201628.72
+      },
+      {
+        "entry_date": "2025-11-03",
+        "exit_date": "2025-11-10",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 270.42,
+            "exit_price": 268.96,
+            "exit_price_col": "open",
+            "return_pct": -0.5399,
+            "contribution_pct": -0.09
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 255.36,
+            "exit_price": 248.34,
+            "exit_price_col": "open",
+            "return_pct": -2.7491,
+            "contribution_pct": -0.4582
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 479.51,
+            "exit_price": 497.08,
+            "exit_price_col": "open",
+            "return_pct": 3.6642,
+            "contribution_pct": 0.6107
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 282.18,
+            "exit_price": 284.42,
+            "exit_price_col": "open",
+            "return_pct": 0.7938,
+            "contribution_pct": 0.1323
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 866.53,
+            "exit_price": 939.74,
+            "exit_price_col": "open",
+            "return_pct": 8.4486,
+            "contribution_pct": 1.4081
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 114.5,
+            "exit_price": 117.44,
+            "exit_price_col": "open",
+            "return_pct": 2.5677,
+            "contribution_pct": 0.4279
+          }
+        },
+        "portfolio_return_pct": 2.0309,
+        "capital_start": 1201628.72,
+        "capital_end": 1226032.46
+      },
+      {
+        "entry_date": "2025-11-10",
+        "exit_date": "2025-11-17",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 268.96,
+            "exit_price": 268.82,
+            "exit_price_col": "open",
+            "return_pct": -0.052,
+            "contribution_pct": -0.0087
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 248.34,
+            "exit_price": 233.25,
+            "exit_price_col": "open",
+            "return_pct": -6.0763,
+            "contribution_pct": -1.0127
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 497.08,
+            "exit_price": 510.73,
+            "exit_price_col": "open",
+            "return_pct": 2.746,
+            "contribution_pct": 0.4577
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 284.42,
+            "exit_price": 285.78,
+            "exit_price_col": "open",
+            "return_pct": 0.4782,
+            "contribution_pct": 0.0797
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 939.74,
+            "exit_price": 1003.72,
+            "exit_price_col": "open",
+            "return_pct": 6.8083,
+            "contribution_pct": 1.1347
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 117.44,
+            "exit_price": 118.97,
+            "exit_price_col": "open",
+            "return_pct": 1.3028,
+            "contribution_pct": 0.2171
+          }
+        },
+        "portfolio_return_pct": 0.8678,
+        "capital_start": 1226032.46,
+        "capital_end": 1236672.11
+      },
+      {
+        "entry_date": "2025-11-17",
+        "exit_date": "2025-11-24",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 268.82,
+            "exit_price": 270.9,
+            "exit_price_col": "open",
+            "return_pct": 0.7737,
+            "contribution_pct": 0.129
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 233.25,
+            "exit_price": 222.56,
+            "exit_price_col": "open",
+            "return_pct": -4.5831,
+            "contribution_pct": -0.7638
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 510.73,
+            "exit_price": 501.9,
+            "exit_price_col": "open",
+            "return_pct": -1.7289,
+            "contribution_pct": -0.2882
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 285.78,
+            "exit_price": 311.13,
+            "exit_price_col": "open",
+            "return_pct": 8.8705,
+            "contribution_pct": 1.4784
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1003.72,
+            "exit_price": 1056.77,
+            "exit_price_col": "open",
+            "return_pct": 5.2853,
+            "contribution_pct": 0.8809
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 118.97,
+            "exit_price": 117.2,
+            "exit_price_col": "open",
+            "return_pct": -1.4878,
+            "contribution_pct": -0.248
+          }
+        },
+        "portfolio_return_pct": 1.1883,
+        "capital_start": 1236672.11,
+        "capital_end": 1251367.51
+      },
+      {
+        "entry_date": "2025-11-24",
+        "exit_date": "2025-12-01",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 270.9,
+            "exit_price": 278.01,
+            "exit_price_col": "open",
+            "return_pct": 2.6246,
+            "contribution_pct": 0.4374
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 222.56,
+            "exit_price": 233.22,
+            "exit_price_col": "open",
+            "return_pct": 4.7897,
+            "contribution_pct": 0.7983
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 501.9,
+            "exit_price": 513.65,
+            "exit_price_col": "open",
+            "return_pct": 2.3411,
+            "contribution_pct": 0.3902
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 311.13,
+            "exit_price": 317.7,
+            "exit_price_col": "open",
+            "return_pct": 2.1117,
+            "contribution_pct": 0.3519
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1056.77,
+            "exit_price": 1074.38,
+            "exit_price_col": "open",
+            "return_pct": 1.6664,
+            "contribution_pct": 0.2777
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 117.2,
+            "exit_price": 116.1,
+            "exit_price_col": "open",
+            "return_pct": -0.9386,
+            "contribution_pct": -0.1564
+          }
+        },
+        "portfolio_return_pct": 2.0992,
+        "capital_start": 1251367.51,
+        "capital_end": 1277635.62
+      },
+      {
+        "entry_date": "2025-12-01",
+        "exit_date": "2025-12-08",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 278.01,
+            "exit_price": 278.13,
+            "exit_price_col": "open",
+            "return_pct": 0.0432,
+            "contribution_pct": 0.0072
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 233.22,
+            "exit_price": 229.59,
+            "exit_price_col": "open",
+            "return_pct": -1.5565,
+            "contribution_pct": -0.2594
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 513.65,
+            "exit_price": 502.1,
+            "exit_price_col": "open",
+            "return_pct": -2.2486,
+            "contribution_pct": -0.3748
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 317.7,
+            "exit_price": 320.05,
+            "exit_price_col": "open",
+            "return_pct": 0.7397,
+            "contribution_pct": 0.1233
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1074.38,
+            "exit_price": 1010.74,
+            "exit_price_col": "open",
+            "return_pct": -5.9234,
+            "contribution_pct": -0.9872
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 116.1,
+            "exit_price": 115.83,
+            "exit_price_col": "open",
+            "return_pct": -0.2326,
+            "contribution_pct": -0.0388
+          }
+        },
+        "portfolio_return_pct": -1.5297,
+        "capital_start": 1277635.62,
+        "capital_end": 1258091.59
+      },
+      {
+        "entry_date": "2025-12-08",
+        "exit_date": "2025-12-15",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 278.13,
+            "exit_price": 280.15,
+            "exit_price_col": "open",
+            "return_pct": 0.7263,
+            "contribution_pct": 0.121
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 229.59,
+            "exit_price": 227.93,
+            "exit_price_col": "open",
+            "return_pct": -0.723,
+            "contribution_pct": -0.1205
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 502.1,
+            "exit_price": 500.42,
+            "exit_price_col": "open",
+            "return_pct": -0.3346,
+            "contribution_pct": -0.0558
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 320.05,
+            "exit_price": 311.32,
+            "exit_price_col": "open",
+            "return_pct": -2.7277,
+            "contribution_pct": -0.4546
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1010.74,
+            "exit_price": 1032.55,
+            "exit_price_col": "open",
+            "return_pct": 2.1578,
+            "contribution_pct": 0.3596
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 115.83,
+            "exit_price": 119.01,
+            "exit_price_col": "open",
+            "return_pct": 2.7454,
+            "contribution_pct": 0.4576
+          }
+        },
+        "portfolio_return_pct": 0.3074,
+        "capital_start": 1258091.59,
+        "capital_end": 1261958.53
+      },
+      {
+        "entry_date": "2025-12-15",
+        "exit_date": "2025-12-22",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 280.15,
+            "exit_price": 272.86,
+            "exit_price_col": "open",
+            "return_pct": -2.6022,
+            "contribution_pct": -0.4337
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 227.93,
+            "exit_price": 228.61,
+            "exit_price_col": "open",
+            "return_pct": 0.2983,
+            "contribution_pct": 0.0497
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 500.42,
+            "exit_price": 496.34,
+            "exit_price_col": "open",
+            "return_pct": -0.8153,
+            "contribution_pct": -0.1359
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 311.32,
+            "exit_price": 309.88,
+            "exit_price_col": "open",
+            "return_pct": -0.4625,
+            "contribution_pct": -0.0771
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1032.55,
+            "exit_price": 1076.72,
+            "exit_price_col": "open",
+            "return_pct": 4.2778,
+            "contribution_pct": 0.713
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 119.01,
+            "exit_price": 117.34,
+            "exit_price_col": "open",
+            "return_pct": -1.4032,
+            "contribution_pct": -0.2339
+          }
+        },
+        "portfolio_return_pct": -0.1179,
+        "capital_start": 1261958.53,
+        "capital_end": 1260471.1
+      },
+      {
+        "entry_date": "2025-12-22",
+        "exit_date": "2025-12-29",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 272.86,
+            "exit_price": 272.69,
+            "exit_price_col": "open",
+            "return_pct": -0.0623,
+            "contribution_pct": -0.0104
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 228.61,
+            "exit_price": 231.94,
+            "exit_price_col": "open",
+            "return_pct": 1.4566,
+            "contribution_pct": 0.2428
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 496.34,
+            "exit_price": 499.2,
+            "exit_price_col": "open",
+            "return_pct": 0.5762,
+            "contribution_pct": 0.096
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 309.88,
+            "exit_price": 311.37,
+            "exit_price_col": "open",
+            "return_pct": 0.4808,
+            "contribution_pct": 0.0801
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1076.72,
+            "exit_price": 1077.95,
+            "exit_price_col": "open",
+            "return_pct": 0.1142,
+            "contribution_pct": 0.019
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 117.34,
+            "exit_price": 120.15,
+            "exit_price_col": "open",
+            "return_pct": 2.3948,
+            "contribution_pct": 0.3991
+          }
+        },
+        "portfolio_return_pct": 0.8267,
+        "capital_start": 1260471.1,
+        "capital_end": 1270891.77
+      },
+      {
+        "entry_date": "2025-12-29",
+        "exit_date": "2026-01-05",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 272.69,
+            "exit_price": 270.64,
+            "exit_price_col": "open",
+            "return_pct": -0.7518,
+            "contribution_pct": -0.1253
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 231.94,
+            "exit_price": 228.84,
+            "exit_price_col": "open",
+            "return_pct": -1.3366,
+            "contribution_pct": -0.2228
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 499.2,
+            "exit_price": 494.94,
+            "exit_price_col": "open",
+            "return_pct": -0.8534,
+            "contribution_pct": -0.1422
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 311.37,
+            "exit_price": 317.66,
+            "exit_price_col": "open",
+            "return_pct": 2.0201,
+            "contribution_pct": 0.3367
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1077.95,
+            "exit_price": 1069.23,
+            "exit_price_col": "open",
+            "return_pct": -0.8089,
+            "contribution_pct": -0.1348
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 120.15,
+            "exit_price": 125.21,
+            "exit_price_col": "open",
+            "return_pct": 4.2114,
+            "contribution_pct": 0.7019
+          }
+        },
+        "portfolio_return_pct": 0.4135,
+        "capital_start": 1270891.77,
+        "capital_end": 1276146.65
+      },
+      {
+        "entry_date": "2026-01-05",
+        "exit_date": "2026-01-12",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 270.64,
+            "exit_price": 259.16,
+            "exit_price_col": "open",
+            "return_pct": -4.2418,
+            "contribution_pct": -0.707
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 228.84,
+            "exit_price": 246.73,
+            "exit_price_col": "open",
+            "return_pct": 7.8177,
+            "contribution_pct": 1.3029
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 494.94,
+            "exit_price": 497.4,
+            "exit_price_col": "open",
+            "return_pct": 0.497,
+            "contribution_pct": 0.0828
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 317.66,
+            "exit_price": 325.8,
+            "exit_price_col": "open",
+            "return_pct": 2.5625,
+            "contribution_pct": 0.4271
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1069.23,
+            "exit_price": 1058.0,
+            "exit_price_col": "open",
+            "return_pct": -1.0503,
+            "contribution_pct": -0.175
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 125.21,
+            "exit_price": 124.46,
+            "exit_price_col": "open",
+            "return_pct": -0.599,
+            "contribution_pct": -0.0998
+          }
+        },
+        "portfolio_return_pct": 0.831,
+        "capital_start": 1276146.65,
+        "capital_end": 1286751.68
+      },
+      {
+        "entry_date": "2026-01-12",
+        "exit_date": "2026-01-20",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 259.16,
+            "exit_price": 252.73,
+            "exit_price_col": "open",
+            "return_pct": -2.4811,
+            "contribution_pct": -0.4135
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 246.73,
+            "exit_price": 233.76,
+            "exit_price_col": "open",
+            "return_pct": -5.2568,
+            "contribution_pct": -0.8761
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 497.4,
+            "exit_price": 490.8,
+            "exit_price_col": "open",
+            "return_pct": -1.3269,
+            "contribution_pct": -0.2212
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 325.8,
+            "exit_price": 320.87,
+            "exit_price_col": "open",
+            "return_pct": -1.5132,
+            "contribution_pct": -0.2522
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1058.0,
+            "exit_price": 1028.15,
+            "exit_price_col": "open",
+            "return_pct": -2.8214,
+            "contribution_pct": -0.4702
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 124.46,
+            "exit_price": 131.51,
+            "exit_price_col": "open",
+            "return_pct": 5.6645,
+            "contribution_pct": 0.9441
+          }
+        },
+        "portfolio_return_pct": -1.2891,
+        "capital_start": 1286751.68,
+        "capital_end": 1270163.64
+      },
+      {
+        "entry_date": "2026-01-20",
+        "exit_date": "2026-01-26",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 252.73,
+            "exit_price": 251.48,
+            "exit_price_col": "open",
+            "return_pct": -0.4946,
+            "contribution_pct": -0.0824
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 233.76,
+            "exit_price": 239.98,
+            "exit_price_col": "open",
+            "return_pct": 2.6608,
+            "contribution_pct": 0.4435
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 490.8,
+            "exit_price": 478.47,
+            "exit_price_col": "open",
+            "return_pct": -2.5122,
+            "contribution_pct": -0.4187
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 320.87,
+            "exit_price": 327.81,
+            "exit_price_col": "open",
+            "return_pct": 2.1629,
+            "contribution_pct": 0.3605
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1028.15,
+            "exit_price": 1062.21,
+            "exit_price_col": "open",
+            "return_pct": 3.3127,
+            "contribution_pct": 0.5521
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 131.51,
+            "exit_price": 136.93,
+            "exit_price_col": "open",
+            "return_pct": 4.1214,
+            "contribution_pct": 0.6869
+          }
+        },
+        "portfolio_return_pct": 1.5418,
+        "capital_start": 1270163.64,
+        "capital_end": 1289747.44
+      },
+      {
+        "entry_date": "2026-01-26",
+        "exit_date": "2026-02-02",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 251.48,
+            "exit_price": 260.03,
+            "exit_price_col": "open",
+            "return_pct": 3.3999,
+            "contribution_pct": 0.5666
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 239.98,
+            "exit_price": 238.31,
+            "exit_price_col": "open",
+            "return_pct": -0.6959,
+            "contribution_pct": -0.116
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 478.47,
+            "exit_price": 481.3,
+            "exit_price_col": "open",
+            "return_pct": 0.5915,
+            "contribution_pct": 0.0986
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 327.81,
+            "exit_price": 336.22,
+            "exit_price_col": "open",
+            "return_pct": 2.5655,
+            "contribution_pct": 0.4276
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1062.21,
+            "exit_price": 1037.5699,
+            "exit_price_col": "open",
+            "return_pct": -2.3197,
+            "contribution_pct": -0.3866
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 136.93,
+            "exit_price": 139.83,
+            "exit_price_col": "open",
+            "return_pct": 2.1179,
+            "contribution_pct": 0.353
+          }
+        },
+        "portfolio_return_pct": 0.9432,
+        "capital_start": 1289747.44,
+        "capital_end": 1301912.22
+      },
+      {
+        "entry_date": "2026-02-02",
+        "exit_date": "2026-02-09",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 260.03,
+            "exit_price": 277.91,
+            "exit_price_col": "open",
+            "return_pct": 6.8761,
+            "contribution_pct": 1.146
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 238.31,
+            "exit_price": 208.97,
+            "exit_price_col": "open",
+            "return_pct": -12.3117,
+            "contribution_pct": -2.0519
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 481.3,
+            "exit_price": 507.32,
+            "exit_price_col": "open",
+            "return_pct": 5.4062,
+            "contribution_pct": 0.901
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 336.22,
+            "exit_price": 320.93,
+            "exit_price_col": "open",
+            "return_pct": -4.5476,
+            "contribution_pct": -0.7579
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1037.5699,
+            "exit_price": 1077.09,
+            "exit_price_col": "open",
+            "return_pct": 3.8089,
+            "contribution_pct": 0.6348
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 139.83,
+            "exit_price": 149.26,
+            "exit_price_col": "open",
+            "return_pct": 6.7439,
+            "contribution_pct": 1.124
+          }
+        },
+        "portfolio_return_pct": 0.996,
+        "capital_start": 1301912.22,
+        "capital_end": 1314878.86
+      },
+      {
+        "entry_date": "2026-02-09",
+        "exit_date": "2026-02-17",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 277.91,
+            "exit_price": 258.05,
+            "exit_price_col": "open",
+            "return_pct": -7.1462,
+            "contribution_pct": -1.191
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 208.97,
+            "exit_price": 198.13,
+            "exit_price_col": "open",
+            "return_pct": -5.1873,
+            "contribution_pct": -0.8646
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 507.32,
+            "exit_price": 500.02,
+            "exit_price_col": "open",
+            "return_pct": -1.4389,
+            "contribution_pct": -0.2398
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 320.93,
+            "exit_price": 300.04,
+            "exit_price_col": "open",
+            "return_pct": -6.5092,
+            "contribution_pct": -1.0849
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1077.09,
+            "exit_price": 1045.61,
+            "exit_price_col": "open",
+            "return_pct": -2.9227,
+            "contribution_pct": -0.4871
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 149.26,
+            "exit_price": 148.2,
+            "exit_price_col": "open",
+            "return_pct": -0.7102,
+            "contribution_pct": -0.1184
+          }
+        },
+        "portfolio_return_pct": -3.9858,
+        "capital_start": 1314878.86,
+        "capital_end": 1262470.97
+      },
+      {
+        "entry_date": "2026-02-17",
+        "exit_date": "2026-02-23",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 258.05,
+            "exit_price": 263.49,
+            "exit_price_col": "open",
+            "return_pct": 2.1081,
+            "contribution_pct": 0.3514
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 198.13,
+            "exit_price": 208.1,
+            "exit_price_col": "open",
+            "return_pct": 5.0321,
+            "contribution_pct": 0.8387
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 500.02,
+            "exit_price": 496.5,
+            "exit_price_col": "open",
+            "return_pct": -0.704,
+            "contribution_pct": -0.1173
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 300.04,
+            "exit_price": 319.05,
+            "exit_price_col": "open",
+            "return_pct": 6.3358,
+            "contribution_pct": 1.056
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1045.61,
+            "exit_price": 1047.02,
+            "exit_price_col": "open",
+            "return_pct": 0.1349,
+            "contribution_pct": 0.0225
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 148.2,
+            "exit_price": 148.15,
+            "exit_price_col": "open",
+            "return_pct": -0.0337,
+            "contribution_pct": -0.0056
+          }
+        },
+        "portfolio_return_pct": 2.1455,
+        "capital_start": 1262470.97,
+        "capital_end": 1289557.55
+      },
+      {
+        "entry_date": "2026-02-23",
+        "exit_date": "2026-03-02",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 263.49,
+            "exit_price": 262.41,
+            "exit_price_col": "open",
+            "return_pct": -0.4099,
+            "contribution_pct": -0.0683
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 208.1,
+            "exit_price": 204.55,
+            "exit_price_col": "open",
+            "return_pct": -1.7059,
+            "contribution_pct": -0.2843
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 496.5,
+            "exit_price": 495.23,
+            "exit_price_col": "open",
+            "return_pct": -0.2558,
+            "contribution_pct": -0.0426
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 319.05,
+            "exit_price": 303.23,
+            "exit_price_col": "open",
+            "return_pct": -4.9585,
+            "contribution_pct": -0.8264
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1047.02,
+            "exit_price": 1044.62,
+            "exit_price_col": "open",
+            "return_pct": -0.2292,
+            "contribution_pct": -0.0382
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 148.15,
+            "exit_price": 159.35,
+            "exit_price_col": "open",
+            "return_pct": 7.5599,
+            "contribution_pct": 1.26
+          }
+        },
+        "portfolio_return_pct": 0.0001,
+        "capital_start": 1289557.55,
+        "capital_end": 1289558.94
+      },
+      {
+        "entry_date": "2026-03-02",
+        "exit_date": "2026-03-09",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 262.41,
+            "exit_price": 255.69,
+            "exit_price_col": "open",
+            "return_pct": -2.5609,
+            "contribution_pct": -0.4268
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 204.55,
+            "exit_price": 210.45,
+            "exit_price_col": "open",
+            "return_pct": 2.8844,
+            "contribution_pct": 0.4807
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 495.23,
+            "exit_price": 494.9,
+            "exit_price_col": "open",
+            "return_pct": -0.0666,
+            "contribution_pct": -0.0111
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 303.23,
+            "exit_price": 294.36,
+            "exit_price_col": "open",
+            "return_pct": -2.9252,
+            "contribution_pct": -0.4875
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 1044.62,
+            "exit_price": 986.89,
+            "exit_price_col": "open",
+            "return_pct": -5.5264,
+            "contribution_pct": -0.9211
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 159.35,
+            "exit_price": 152.02,
+            "exit_price_col": "open",
+            "return_pct": -4.5999,
+            "contribution_pct": -0.7667
+          }
+        },
+        "portfolio_return_pct": -2.1324,
+        "capital_start": 1289558.94,
+        "capital_end": 1262059.81
+      },
+      {
+        "entry_date": "2026-03-09",
+        "exit_date": "2026-03-16",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 255.69,
+            "exit_price": 252.11,
+            "exit_price_col": "open",
+            "return_pct": -1.4001,
+            "contribution_pct": -0.2334
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 210.45,
+            "exit_price": 208.35,
+            "exit_price_col": "open",
+            "return_pct": -0.9979,
+            "contribution_pct": -0.1663
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 494.9,
+            "exit_price": 492.77,
+            "exit_price_col": "open",
+            "return_pct": -0.4304,
+            "contribution_pct": -0.0717
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 294.36,
+            "exit_price": 304.35,
+            "exit_price_col": "open",
+            "return_pct": 3.3938,
+            "contribution_pct": 0.5656
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 986.89,
+            "exit_price": 991.98,
+            "exit_price_col": "open",
+            "return_pct": 0.5158,
+            "contribution_pct": 0.086
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 152.02,
+            "exit_price": 156.0,
+            "exit_price_col": "open",
+            "return_pct": 2.6181,
+            "contribution_pct": 0.4363
+          }
+        },
+        "portfolio_return_pct": 0.6165,
+        "capital_start": 1262059.81,
+        "capital_end": 1269840.96
+      },
+      {
+        "entry_date": "2026-03-16",
+        "exit_date": "2026-03-23",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 252.11,
+            "exit_price": 253.97,
+            "exit_price_col": "open",
+            "return_pct": 0.7378,
+            "contribution_pct": 0.123
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 208.35,
+            "exit_price": 209.79,
+            "exit_price_col": "open",
+            "return_pct": 0.6911,
+            "contribution_pct": 0.1152
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 492.77,
+            "exit_price": 483.5,
+            "exit_price_col": "open",
+            "return_pct": -1.8812,
+            "contribution_pct": -0.3135
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 304.35,
+            "exit_price": 302.11,
+            "exit_price_col": "open",
+            "return_pct": -0.736,
+            "contribution_pct": -0.1227
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 991.98,
+            "exit_price": 913.49,
+            "exit_price_col": "open",
+            "return_pct": -7.9125,
+            "contribution_pct": -1.3187
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 156.0,
+            "exit_price": 156.12,
+            "exit_price_col": "open",
+            "return_pct": 0.0769,
+            "contribution_pct": 0.0128
+          }
+        },
+        "portfolio_return_pct": -1.504,
+        "capital_start": 1269840.96,
+        "capital_end": 1250742.92
+      },
+      {
+        "entry_date": "2026-03-23",
+        "exit_date": "2026-03-30",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 253.97,
+            "exit_price": 250.07,
+            "exit_price_col": "open",
+            "return_pct": -1.5356,
+            "contribution_pct": -0.2559
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 209.79,
+            "exit_price": 201.48,
+            "exit_price_col": "open",
+            "return_pct": -3.9611,
+            "contribution_pct": -0.6602
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 483.5,
+            "exit_price": 470.68,
+            "exit_price_col": "open",
+            "return_pct": -2.6515,
+            "contribution_pct": -0.4419
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 302.11,
+            "exit_price": 276.42,
+            "exit_price_col": "open",
+            "return_pct": -8.5035,
+            "contribution_pct": -1.4173
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 913.49,
+            "exit_price": 888.48,
+            "exit_price_col": "open",
+            "return_pct": -2.7379,
+            "contribution_pct": -0.4563
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 156.12,
+            "exit_price": 172.51,
+            "exit_price_col": "open",
+            "return_pct": 10.4983,
+            "contribution_pct": 1.7497
+          }
+        },
+        "portfolio_return_pct": -1.4819,
+        "capital_start": 1250742.92,
+        "capital_end": 1232208.47
+      },
+      {
+        "entry_date": "2026-03-30",
+        "exit_date": "2026-04-06",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 250.07,
+            "exit_price": 256.51,
+            "exit_price_col": "open",
+            "return_pct": 2.5753,
+            "contribution_pct": 0.4292
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 201.48,
+            "exit_price": 209.8,
+            "exit_price_col": "open",
+            "return_pct": 4.1294,
+            "contribution_pct": 0.6882
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 470.68,
+            "exit_price": 475.66,
+            "exit_price_col": "open",
+            "return_pct": 1.058,
+            "contribution_pct": 0.1763
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 276.42,
+            "exit_price": 295.87,
+            "exit_price_col": "open",
+            "return_pct": 7.0364,
+            "contribution_pct": 1.1727
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 888.48,
+            "exit_price": 932.04,
+            "exit_price_col": "open",
+            "return_pct": 4.9028,
+            "contribution_pct": 0.8171
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 172.51,
+            "exit_price": 160.57,
+            "exit_price_col": "open",
+            "return_pct": -6.9213,
+            "contribution_pct": -1.1536
+          }
+        },
+        "portfolio_return_pct": 2.1301,
+        "capital_start": 1232208.47,
+        "capital_end": 1258455.71
+      },
+      {
+        "entry_date": "2026-04-06",
+        "exit_date": "2026-04-09",
+        "holdings": {
+          "AAPL": {
+            "weight_pct": 16.67,
+            "entry_price": 256.51,
+            "exit_price": 259.0,
+            "exit_price_col": "open",
+            "return_pct": 0.9707,
+            "contribution_pct": 0.1618
+          },
+          "AMZN": {
+            "weight_pct": 16.67,
+            "entry_price": 209.8,
+            "exit_price": 225.23,
+            "exit_price_col": "open",
+            "return_pct": 7.3546,
+            "contribution_pct": 1.2258
+          },
+          "BRK.B": {
+            "weight_pct": 16.67,
+            "entry_price": 475.66,
+            "exit_price": 478.21,
+            "exit_price_col": "open",
+            "return_pct": 0.5361,
+            "contribution_pct": 0.0893
+          },
+          "GOOGL": {
+            "weight_pct": 16.67,
+            "entry_price": 295.87,
+            "exit_price": 315.91,
+            "exit_price_col": "open",
+            "return_pct": 6.7732,
+            "contribution_pct": 1.1289
+          },
+          "LLY": {
+            "weight_pct": 16.67,
+            "entry_price": 932.04,
+            "exit_price": 948.47,
+            "exit_price_col": "open",
+            "return_pct": 1.7628,
+            "contribution_pct": 0.2938
+          },
+          "XOM": {
+            "weight_pct": 16.67,
+            "entry_price": 160.57,
+            "exit_price": 156.86,
+            "exit_price_col": "open",
+            "return_pct": -2.3105,
+            "contribution_pct": -0.3851
+          }
+        },
+        "portfolio_return_pct": 2.5145,
+        "capital_start": 1258455.71,
+        "capital_end": 1290099.49
+      }
+    ],
+    "metrics": {
+      "num_periods": 36,
+      "total_return_pct": 29.0099,
+      "annualised_return_pct": 44.4738,
+      "sharpe_ratio": 3.067,
+      "max_drawdown_pct": 6.2873,
+      "win_rate_pct": 72.22,
+      "avg_weekly_return_pct": 0.7241,
+      "weekly_return_std_pct": 1.7026
+    }
+  },
+  "benchmark_spy": {
+    "periods": [
+      {
+        "entry_date": "2025-08-04",
+        "exit_date": "2025-08-11",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 625.67,
+            "exit_price": 637.46,
+            "exit_price_col": "open",
+            "return_pct": 1.8844,
+            "contribution_pct": 1.8844
+          }
+        },
+        "portfolio_return_pct": 1.8844,
+        "capital_start": 1000000.0,
+        "capital_end": 1018843.86
+      },
+      {
+        "entry_date": "2025-08-11",
+        "exit_date": "2025-08-18",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 637.46,
+            "exit_price": 642.86,
+            "exit_price_col": "open",
+            "return_pct": 0.8471,
+            "contribution_pct": 0.8471
+          }
+        },
+        "portfolio_return_pct": 0.8471,
+        "capital_start": 1018843.86,
+        "capital_end": 1027474.55
+      },
+      {
+        "entry_date": "2025-08-18",
+        "exit_date": "2025-08-25",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 642.86,
+            "exit_price": 644.04,
+            "exit_price_col": "open",
+            "return_pct": 0.1836,
+            "contribution_pct": 0.1836
+          }
+        },
+        "portfolio_return_pct": 0.1836,
+        "capital_start": 1027474.55,
+        "capital_end": 1029360.52
+      },
+      {
+        "entry_date": "2025-08-25",
+        "exit_date": "2025-09-02",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 644.04,
+            "exit_price": 637.5,
+            "exit_price_col": "open",
+            "return_pct": -1.0155,
+            "contribution_pct": -1.0155
+          }
+        },
+        "portfolio_return_pct": -1.0155,
+        "capital_start": 1029360.52,
+        "capital_end": 1018907.76
+      },
+      {
+        "entry_date": "2025-09-02",
+        "exit_date": "2025-09-08",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 637.5,
+            "exit_price": 648.62,
+            "exit_price_col": "open",
+            "return_pct": 1.7443,
+            "contribution_pct": 1.7443
+          }
+        },
+        "portfolio_return_pct": 1.7443,
+        "capital_start": 1018907.76,
+        "capital_end": 1036680.7
+      },
+      {
+        "entry_date": "2025-09-08",
+        "exit_date": "2025-09-15",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 648.62,
+            "exit_price": 659.64,
+            "exit_price_col": "open",
+            "return_pct": 1.699,
+            "contribution_pct": 1.699
+          }
+        },
+        "portfolio_return_pct": 1.699,
+        "capital_start": 1036680.7,
+        "capital_end": 1054293.85
+      },
+      {
+        "entry_date": "2025-09-15",
+        "exit_date": "2025-09-22",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 659.64,
+            "exit_price": 662.2,
+            "exit_price_col": "open",
+            "return_pct": 0.3881,
+            "contribution_pct": 0.3881
+          }
+        },
+        "portfolio_return_pct": 0.3881,
+        "capital_start": 1054293.85,
+        "capital_end": 1058385.46
+      },
+      {
+        "entry_date": "2025-09-22",
+        "exit_date": "2025-09-29",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 662.2,
+            "exit_price": 664.36,
+            "exit_price_col": "open",
+            "return_pct": 0.3262,
+            "contribution_pct": 0.3262
+          }
+        },
+        "portfolio_return_pct": 0.3262,
+        "capital_start": 1058385.46,
+        "capital_end": 1061837.72
+      },
+      {
+        "entry_date": "2025-09-29",
+        "exit_date": "2025-10-06",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 664.36,
+            "exit_price": 671.62,
+            "exit_price_col": "open",
+            "return_pct": 1.0928,
+            "contribution_pct": 1.0928
+          }
+        },
+        "portfolio_return_pct": 1.0928,
+        "capital_start": 1061837.72,
+        "capital_end": 1073441.3
+      },
+      {
+        "entry_date": "2025-10-06",
+        "exit_date": "2025-10-13",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 671.62,
+            "exit_price": 660.65,
+            "exit_price_col": "open",
+            "return_pct": -1.6334,
+            "contribution_pct": -1.6334
+          }
+        },
+        "portfolio_return_pct": -1.6334,
+        "capital_start": 1073441.3,
+        "capital_end": 1055908.14
+      },
+      {
+        "entry_date": "2025-10-13",
+        "exit_date": "2025-10-20",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 660.65,
+            "exit_price": 667.32,
+            "exit_price_col": "open",
+            "return_pct": 1.0096,
+            "contribution_pct": 1.0096
+          }
+        },
+        "portfolio_return_pct": 1.0096,
+        "capital_start": 1055908.14,
+        "capital_end": 1066568.68
+      },
+      {
+        "entry_date": "2025-10-20",
+        "exit_date": "2025-10-27",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 667.32,
+            "exit_price": 682.73,
+            "exit_price_col": "open",
+            "return_pct": 2.3092,
+            "contribution_pct": 2.3092
+          }
+        },
+        "portfolio_return_pct": 2.3092,
+        "capital_start": 1066568.68,
+        "capital_end": 1091198.23
+      },
+      {
+        "entry_date": "2025-10-27",
+        "exit_date": "2025-11-03",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 682.73,
+            "exit_price": 685.67,
+            "exit_price_col": "open",
+            "return_pct": 0.4306,
+            "contribution_pct": 0.4306
+          }
+        },
+        "portfolio_return_pct": 0.4306,
+        "capital_start": 1091198.23,
+        "capital_end": 1095897.2
+      },
+      {
+        "entry_date": "2025-11-03",
+        "exit_date": "2025-11-10",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 685.67,
+            "exit_price": 677.24,
+            "exit_price_col": "open",
+            "return_pct": -1.2295,
+            "contribution_pct": -1.2295
+          }
+        },
+        "portfolio_return_pct": -1.2295,
+        "capital_start": 1095897.2,
+        "capital_end": 1082423.66
+      },
+      {
+        "entry_date": "2025-11-10",
+        "exit_date": "2025-11-17",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 677.24,
+            "exit_price": 669.7,
+            "exit_price_col": "open",
+            "return_pct": -1.1133,
+            "contribution_pct": -1.1133
+          }
+        },
+        "portfolio_return_pct": -1.1133,
+        "capital_start": 1082423.66,
+        "capital_end": 1070372.61
+      },
+      {
+        "entry_date": "2025-11-17",
+        "exit_date": "2025-11-24",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 669.7,
+            "exit_price": 662.69,
+            "exit_price_col": "open",
+            "return_pct": -1.0467,
+            "contribution_pct": -1.0467
+          }
+        },
+        "portfolio_return_pct": -1.0467,
+        "capital_start": 1070372.61,
+        "capital_end": 1059168.6
+      },
+      {
+        "entry_date": "2025-11-24",
+        "exit_date": "2025-12-01",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 662.69,
+            "exit_price": 678.81,
+            "exit_price_col": "open",
+            "return_pct": 2.4325,
+            "contribution_pct": 2.4325
+          }
+        },
+        "portfolio_return_pct": 2.4325,
+        "capital_start": 1059168.6,
+        "capital_end": 1084932.97
+      },
+      {
+        "entry_date": "2025-12-01",
+        "exit_date": "2025-12-08",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 678.81,
+            "exit_price": 686.59,
+            "exit_price_col": "open",
+            "return_pct": 1.1461,
+            "contribution_pct": 1.1461
+          }
+        },
+        "portfolio_return_pct": 1.1461,
+        "capital_start": 1084932.97,
+        "capital_end": 1097367.69
+      },
+      {
+        "entry_date": "2025-12-08",
+        "exit_date": "2025-12-15",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 686.59,
+            "exit_price": 685.74,
+            "exit_price_col": "open",
+            "return_pct": -0.1238,
+            "contribution_pct": -0.1238
+          }
+        },
+        "portfolio_return_pct": -0.1238,
+        "capital_start": 1097367.69,
+        "capital_end": 1096009.09
+      },
+      {
+        "entry_date": "2025-12-15",
+        "exit_date": "2025-12-22",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 685.74,
+            "exit_price": 683.94,
+            "exit_price_col": "open",
+            "return_pct": -0.2625,
+            "contribution_pct": -0.2625
+          }
+        },
+        "portfolio_return_pct": -0.2625,
+        "capital_start": 1096009.09,
+        "capital_end": 1093132.19
+      },
+      {
+        "entry_date": "2025-12-22",
+        "exit_date": "2025-12-29",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 683.94,
+            "exit_price": 687.54,
+            "exit_price_col": "open",
+            "return_pct": 0.5264,
+            "contribution_pct": 0.5264
+          }
+        },
+        "portfolio_return_pct": 0.5264,
+        "capital_start": 1093132.19,
+        "capital_end": 1098885.98
+      },
+      {
+        "entry_date": "2025-12-29",
+        "exit_date": "2026-01-05",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 687.54,
+            "exit_price": 686.54,
+            "exit_price_col": "open",
+            "return_pct": -0.1454,
+            "contribution_pct": -0.1454
+          }
+        },
+        "portfolio_return_pct": -0.1454,
+        "capital_start": 1098885.98,
+        "capital_end": 1097287.69
+      },
+      {
+        "entry_date": "2026-01-05",
+        "exit_date": "2026-01-12",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 686.54,
+            "exit_price": 690.68,
+            "exit_price_col": "open",
+            "return_pct": 0.603,
+            "contribution_pct": 0.603
+          }
+        },
+        "portfolio_return_pct": 0.603,
+        "capital_start": 1097287.69,
+        "capital_end": 1103904.62
+      },
+      {
+        "entry_date": "2026-01-12",
+        "exit_date": "2026-01-20",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 690.68,
+            "exit_price": 681.49,
+            "exit_price_col": "open",
+            "return_pct": -1.3306,
+            "contribution_pct": -1.3306
+          }
+        },
+        "portfolio_return_pct": -1.3306,
+        "capital_start": 1103904.62,
+        "capital_end": 1089216.36
+      },
+      {
+        "entry_date": "2026-01-20",
+        "exit_date": "2026-01-26",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 681.49,
+            "exit_price": 690.49,
+            "exit_price_col": "open",
+            "return_pct": 1.3206,
+            "contribution_pct": 1.3206
+          }
+        },
+        "portfolio_return_pct": 1.3206,
+        "capital_start": 1089216.36,
+        "capital_end": 1103600.94
+      },
+      {
+        "entry_date": "2026-01-26",
+        "exit_date": "2026-02-02",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 690.49,
+            "exit_price": 689.58,
+            "exit_price_col": "open",
+            "return_pct": -0.1318,
+            "contribution_pct": -0.1318
+          }
+        },
+        "portfolio_return_pct": -0.1318,
+        "capital_start": 1103600.94,
+        "capital_end": 1102146.54
+      },
+      {
+        "entry_date": "2026-02-02",
+        "exit_date": "2026-02-09",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 689.58,
+            "exit_price": 689.42,
+            "exit_price_col": "open",
+            "return_pct": -0.0232,
+            "contribution_pct": -0.0232
+          }
+        },
+        "portfolio_return_pct": -0.0232,
+        "capital_start": 1102146.54,
+        "capital_end": 1101890.76
+      },
+      {
+        "entry_date": "2026-02-09",
+        "exit_date": "2026-02-17",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 689.42,
+            "exit_price": 680.14,
+            "exit_price_col": "open",
+            "return_pct": -1.3461,
+            "contribution_pct": -1.3461
+          }
+        },
+        "portfolio_return_pct": -1.3461,
+        "capital_start": 1101890.76,
+        "capital_end": 1087058.71
+      },
+      {
+        "entry_date": "2026-02-17",
+        "exit_date": "2026-02-23",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 680.14,
+            "exit_price": 687.83,
+            "exit_price_col": "open",
+            "return_pct": 1.1306,
+            "contribution_pct": 1.1306
+          }
+        },
+        "portfolio_return_pct": 1.1306,
+        "capital_start": 1087058.71,
+        "capital_end": 1099349.54
+      },
+      {
+        "entry_date": "2026-02-23",
+        "exit_date": "2026-03-02",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 687.83,
+            "exit_price": 678.7,
+            "exit_price_col": "open",
+            "return_pct": -1.3274,
+            "contribution_pct": -1.3274
+          }
+        },
+        "portfolio_return_pct": -1.3274,
+        "capital_start": 1099349.54,
+        "capital_end": 1084757.17
+      },
+      {
+        "entry_date": "2026-03-02",
+        "exit_date": "2026-03-09",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 678.7,
+            "exit_price": 666.39,
+            "exit_price_col": "open",
+            "return_pct": -1.8138,
+            "contribution_pct": -1.8138
+          }
+        },
+        "portfolio_return_pct": -1.8138,
+        "capital_start": 1084757.17,
+        "capital_end": 1065082.27
+      },
+      {
+        "entry_date": "2026-03-09",
+        "exit_date": "2026-03-16",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 666.39,
+            "exit_price": 668.38,
+            "exit_price_col": "open",
+            "return_pct": 0.2986,
+            "contribution_pct": 0.2986
+          }
+        },
+        "portfolio_return_pct": 0.2986,
+        "capital_start": 1065082.27,
+        "capital_end": 1068262.84
+      },
+      {
+        "entry_date": "2026-03-16",
+        "exit_date": "2026-03-23",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 668.38,
+            "exit_price": 658.07,
+            "exit_price_col": "open",
+            "return_pct": -1.5425,
+            "contribution_pct": -1.5425
+          }
+        },
+        "portfolio_return_pct": -1.5425,
+        "capital_start": 1068262.84,
+        "capital_end": 1051784.51
+      },
+      {
+        "entry_date": "2026-03-23",
+        "exit_date": "2026-03-30",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 658.07,
+            "exit_price": 640.11,
+            "exit_price_col": "open",
+            "return_pct": -2.7292,
+            "contribution_pct": -2.7292
+          }
+        },
+        "portfolio_return_pct": -2.7292,
+        "capital_start": 1051784.51,
+        "capital_end": 1023079.25
+      },
+      {
+        "entry_date": "2026-03-30",
+        "exit_date": "2026-04-06",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 640.11,
+            "exit_price": 655.86,
+            "exit_price_col": "open",
+            "return_pct": 2.4605,
+            "contribution_pct": 2.4605
+          }
+        },
+        "portfolio_return_pct": 2.4605,
+        "capital_start": 1023079.25,
+        "capital_end": 1048252.26
+      },
+      {
+        "entry_date": "2026-04-06",
+        "exit_date": "2026-04-09",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 100.0,
+            "entry_price": 655.86,
+            "exit_price": 674.84,
+            "exit_price_col": "open",
+            "return_pct": 2.8939,
+            "contribution_pct": 2.8939
+          }
+        },
+        "portfolio_return_pct": 2.8939,
+        "capital_start": 1048252.26,
+        "capital_end": 1078587.81
+      }
+    ],
+    "metrics": {
+      "num_periods": 36,
+      "total_return_pct": 7.8588,
+      "annualised_return_pct": 11.547,
+      "sharpe_ratio": 1.1369,
+      "max_drawdown_pct": 7.3218,
+      "win_rate_pct": 55.56,
+      "avg_weekly_return_pct": 0.2198,
+      "weekly_return_std_pct": 1.3941
+    }
+  },
+  "benchmark_60_40": {
+    "periods": [
+      {
+        "entry_date": "2025-08-04",
+        "exit_date": "2025-08-11",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 625.67,
+            "exit_price": 637.46,
+            "exit_price_col": "open",
+            "return_pct": 1.8844,
+            "contribution_pct": 1.1306
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.16,
+            "exit_price": 99.01,
+            "exit_price_col": "open",
+            "return_pct": -0.1513,
+            "contribution_pct": -0.0605
+          }
+        },
+        "portfolio_return_pct": 1.0701,
+        "capital_start": 1000000.0,
+        "capital_end": 1010701.23
+      },
+      {
+        "entry_date": "2025-08-11",
+        "exit_date": "2025-08-18",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 637.46,
+            "exit_price": 642.86,
+            "exit_price_col": "open",
+            "return_pct": 0.8471,
+            "contribution_pct": 0.5083
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.01,
+            "exit_price": 98.99,
+            "exit_price_col": "open",
+            "return_pct": -0.0202,
+            "contribution_pct": -0.0081
+          }
+        },
+        "portfolio_return_pct": 0.5002,
+        "capital_start": 1010701.23,
+        "capital_end": 1015756.58
+      },
+      {
+        "entry_date": "2025-08-18",
+        "exit_date": "2025-08-25",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 642.86,
+            "exit_price": 644.04,
+            "exit_price_col": "open",
+            "return_pct": 0.1836,
+            "contribution_pct": 0.1101
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 98.99,
+            "exit_price": 99.21,
+            "exit_price_col": "open",
+            "return_pct": 0.2222,
+            "contribution_pct": 0.0889
+          }
+        },
+        "portfolio_return_pct": 0.199,
+        "capital_start": 1015756.58,
+        "capital_end": 1017778.25
+      },
+      {
+        "entry_date": "2025-08-25",
+        "exit_date": "2025-09-02",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 644.04,
+            "exit_price": 637.5,
+            "exit_price_col": "open",
+            "return_pct": -1.0155,
+            "contribution_pct": -0.6093
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.21,
+            "exit_price": 98.82,
+            "exit_price_col": "open",
+            "return_pct": -0.3931,
+            "contribution_pct": -0.1572
+          }
+        },
+        "portfolio_return_pct": -0.7665,
+        "capital_start": 1017778.25,
+        "capital_end": 1009976.79
+      },
+      {
+        "entry_date": "2025-09-02",
+        "exit_date": "2025-09-08",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 637.5,
+            "exit_price": 648.62,
+            "exit_price_col": "open",
+            "return_pct": 1.7443,
+            "contribution_pct": 1.0466
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 98.82,
+            "exit_price": 100.33,
+            "exit_price_col": "open",
+            "return_pct": 1.528,
+            "contribution_pct": 0.6112
+          }
+        },
+        "portfolio_return_pct": 1.6578,
+        "capital_start": 1009976.79,
+        "capital_end": 1026720.19
+      },
+      {
+        "entry_date": "2025-09-08",
+        "exit_date": "2025-09-15",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 648.62,
+            "exit_price": 659.64,
+            "exit_price_col": "open",
+            "return_pct": 1.699,
+            "contribution_pct": 1.0194
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.33,
+            "exit_price": 100.67,
+            "exit_price_col": "open",
+            "return_pct": 0.3389,
+            "contribution_pct": 0.1356
+          }
+        },
+        "portfolio_return_pct": 1.1549,
+        "capital_start": 1026720.19,
+        "capital_end": 1038578.27
+      },
+      {
+        "entry_date": "2025-09-15",
+        "exit_date": "2025-09-22",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 659.64,
+            "exit_price": 662.2,
+            "exit_price_col": "open",
+            "return_pct": 0.3881,
+            "contribution_pct": 0.2329
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.67,
+            "exit_price": 100.26,
+            "exit_price_col": "open",
+            "return_pct": -0.4073,
+            "contribution_pct": -0.1629
+          }
+        },
+        "portfolio_return_pct": 0.0699,
+        "capital_start": 1038578.27,
+        "capital_end": 1039304.73
+      },
+      {
+        "entry_date": "2025-09-22",
+        "exit_date": "2025-09-29",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 662.2,
+            "exit_price": 664.36,
+            "exit_price_col": "open",
+            "return_pct": 0.3262,
+            "contribution_pct": 0.1957
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.26,
+            "exit_price": 100.18,
+            "exit_price_col": "open",
+            "return_pct": -0.0798,
+            "contribution_pct": -0.0319
+          }
+        },
+        "portfolio_return_pct": 0.1638,
+        "capital_start": 1039304.73,
+        "capital_end": 1041007.02
+      },
+      {
+        "entry_date": "2025-09-29",
+        "exit_date": "2025-10-06",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 664.36,
+            "exit_price": 671.62,
+            "exit_price_col": "open",
+            "return_pct": 1.0928,
+            "contribution_pct": 0.6557
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.18,
+            "exit_price": 100.0,
+            "exit_price_col": "open",
+            "return_pct": -0.1797,
+            "contribution_pct": -0.0719
+          }
+        },
+        "portfolio_return_pct": 0.5838,
+        "capital_start": 1041007.02,
+        "capital_end": 1047084.41
+      },
+      {
+        "entry_date": "2025-10-06",
+        "exit_date": "2025-10-13",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 671.62,
+            "exit_price": 660.65,
+            "exit_price_col": "open",
+            "return_pct": -1.6334,
+            "contribution_pct": -0.98
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.0,
+            "exit_price": 100.46,
+            "exit_price_col": "open",
+            "return_pct": 0.46,
+            "contribution_pct": 0.184
+          }
+        },
+        "portfolio_return_pct": -0.796,
+        "capital_start": 1047084.41,
+        "capital_end": 1038749.45
+      },
+      {
+        "entry_date": "2025-10-13",
+        "exit_date": "2025-10-20",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 660.65,
+            "exit_price": 667.32,
+            "exit_price_col": "open",
+            "return_pct": 1.0096,
+            "contribution_pct": 0.6058
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.46,
+            "exit_price": 101.07,
+            "exit_price_col": "open",
+            "return_pct": 0.6072,
+            "contribution_pct": 0.2429
+          }
+        },
+        "portfolio_return_pct": 0.8486,
+        "capital_start": 1038749.45,
+        "capital_end": 1047564.78
+      },
+      {
+        "entry_date": "2025-10-20",
+        "exit_date": "2025-10-27",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 667.32,
+            "exit_price": 682.73,
+            "exit_price_col": "open",
+            "return_pct": 2.3092,
+            "contribution_pct": 1.3855
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 101.07,
+            "exit_price": 101.08,
+            "exit_price_col": "open",
+            "return_pct": 0.0099,
+            "contribution_pct": 0.004
+          }
+        },
+        "portfolio_return_pct": 1.3895,
+        "capital_start": 1047564.78,
+        "capital_end": 1062120.67
+      },
+      {
+        "entry_date": "2025-10-27",
+        "exit_date": "2025-11-03",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 682.73,
+            "exit_price": 685.67,
+            "exit_price_col": "open",
+            "return_pct": 0.4306,
+            "contribution_pct": 0.2584
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 101.08,
+            "exit_price": 100.07,
+            "exit_price_col": "open",
+            "return_pct": -0.9992,
+            "contribution_pct": -0.3997
+          }
+        },
+        "portfolio_return_pct": -0.1413,
+        "capital_start": 1062120.67,
+        "capital_end": 1060619.79
+      },
+      {
+        "entry_date": "2025-11-03",
+        "exit_date": "2025-11-10",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 685.67,
+            "exit_price": 677.24,
+            "exit_price_col": "open",
+            "return_pct": -1.2295,
+            "contribution_pct": -0.7377
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.07,
+            "exit_price": 100.2,
+            "exit_price_col": "open",
+            "return_pct": 0.1299,
+            "contribution_pct": 0.052
+          }
+        },
+        "portfolio_return_pct": -0.6857,
+        "capital_start": 1060619.79,
+        "capital_end": 1053347.02
+      },
+      {
+        "entry_date": "2025-11-10",
+        "exit_date": "2025-11-17",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 677.24,
+            "exit_price": 669.7,
+            "exit_price_col": "open",
+            "return_pct": -1.1133,
+            "contribution_pct": -0.668
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.2,
+            "exit_price": 100.05,
+            "exit_price_col": "open",
+            "return_pct": -0.1497,
+            "contribution_pct": -0.0599
+          }
+        },
+        "portfolio_return_pct": -0.7279,
+        "capital_start": 1053347.02,
+        "capital_end": 1045679.9
+      },
+      {
+        "entry_date": "2025-11-17",
+        "exit_date": "2025-11-24",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 669.7,
+            "exit_price": 662.69,
+            "exit_price_col": "open",
+            "return_pct": -1.0467,
+            "contribution_pct": -0.628
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.05,
+            "exit_price": 100.51,
+            "exit_price_col": "open",
+            "return_pct": 0.4598,
+            "contribution_pct": 0.1839
+          }
+        },
+        "portfolio_return_pct": -0.4441,
+        "capital_start": 1045679.9,
+        "capital_end": 1041035.66
+      },
+      {
+        "entry_date": "2025-11-24",
+        "exit_date": "2025-12-01",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 662.69,
+            "exit_price": 678.81,
+            "exit_price_col": "open",
+            "return_pct": 2.4325,
+            "contribution_pct": 1.4595
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.51,
+            "exit_price": 100.07,
+            "exit_price_col": "open",
+            "return_pct": -0.4378,
+            "contribution_pct": -0.1751
+          }
+        },
+        "portfolio_return_pct": 1.2844,
+        "capital_start": 1041035.66,
+        "capital_end": 1054406.7
+      },
+      {
+        "entry_date": "2025-12-01",
+        "exit_date": "2025-12-08",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 678.81,
+            "exit_price": 686.59,
+            "exit_price_col": "open",
+            "return_pct": 1.1461,
+            "contribution_pct": 0.6877
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.07,
+            "exit_price": 100.02,
+            "exit_price_col": "open",
+            "return_pct": -0.05,
+            "contribution_pct": -0.02
+          }
+        },
+        "portfolio_return_pct": 0.6677,
+        "capital_start": 1054406.7,
+        "capital_end": 1061446.86
+      },
+      {
+        "entry_date": "2025-12-08",
+        "exit_date": "2025-12-15",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 686.59,
+            "exit_price": 685.74,
+            "exit_price_col": "open",
+            "return_pct": -0.1238,
+            "contribution_pct": -0.0743
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.02,
+            "exit_price": 100.01,
+            "exit_price_col": "open",
+            "return_pct": -0.01,
+            "contribution_pct": -0.004
+          }
+        },
+        "portfolio_return_pct": -0.0783,
+        "capital_start": 1061446.86,
+        "capital_end": 1060615.96
+      },
+      {
+        "entry_date": "2025-12-15",
+        "exit_date": "2025-12-22",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 685.74,
+            "exit_price": 683.94,
+            "exit_price_col": "open",
+            "return_pct": -0.2625,
+            "contribution_pct": -0.1575
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.01,
+            "exit_price": 99.82,
+            "exit_price_col": "open",
+            "return_pct": -0.19,
+            "contribution_pct": -0.076
+          }
+        },
+        "portfolio_return_pct": -0.2335,
+        "capital_start": 1060615.96,
+        "capital_end": 1058139.57
+      },
+      {
+        "entry_date": "2025-12-22",
+        "exit_date": "2025-12-29",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 683.94,
+            "exit_price": 687.54,
+            "exit_price_col": "open",
+            "return_pct": 0.5264,
+            "contribution_pct": 0.3158
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.82,
+            "exit_price": 100.12,
+            "exit_price_col": "open",
+            "return_pct": 0.3005,
+            "contribution_pct": 0.1202
+          }
+        },
+        "portfolio_return_pct": 0.436,
+        "capital_start": 1058139.57,
+        "capital_end": 1062753.4
+      },
+      {
+        "entry_date": "2025-12-29",
+        "exit_date": "2026-01-05",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 687.54,
+            "exit_price": 686.54,
+            "exit_price_col": "open",
+            "return_pct": -0.1454,
+            "contribution_pct": -0.0873
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.12,
+            "exit_price": 99.93,
+            "exit_price_col": "open",
+            "return_pct": -0.1898,
+            "contribution_pct": -0.0759
+          }
+        },
+        "portfolio_return_pct": -0.1632,
+        "capital_start": 1062753.4,
+        "capital_end": 1061019.23
+      },
+      {
+        "entry_date": "2026-01-05",
+        "exit_date": "2026-01-12",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 686.54,
+            "exit_price": 690.68,
+            "exit_price_col": "open",
+            "return_pct": 0.603,
+            "contribution_pct": 0.3618
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.93,
+            "exit_price": 100.06,
+            "exit_price_col": "open",
+            "return_pct": 0.1301,
+            "contribution_pct": 0.052
+          }
+        },
+        "portfolio_return_pct": 0.4139,
+        "capital_start": 1061019.23,
+        "capital_end": 1065410.27
+      },
+      {
+        "entry_date": "2026-01-12",
+        "exit_date": "2026-01-20",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 690.68,
+            "exit_price": 681.49,
+            "exit_price_col": "open",
+            "return_pct": -1.3306,
+            "contribution_pct": -0.7983
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.06,
+            "exit_price": 99.71,
+            "exit_price_col": "open",
+            "return_pct": -0.3498,
+            "contribution_pct": -0.1399
+          }
+        },
+        "portfolio_return_pct": -0.9383,
+        "capital_start": 1065410.27,
+        "capital_end": 1055413.96
+      },
+      {
+        "entry_date": "2026-01-20",
+        "exit_date": "2026-01-26",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 681.49,
+            "exit_price": 690.49,
+            "exit_price_col": "open",
+            "return_pct": 1.3206,
+            "contribution_pct": 0.7924
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.71,
+            "exit_price": 100.26,
+            "exit_price_col": "open",
+            "return_pct": 0.5516,
+            "contribution_pct": 0.2206
+          }
+        },
+        "portfolio_return_pct": 1.013,
+        "capital_start": 1055413.96,
+        "capital_end": 1066105.54
+      },
+      {
+        "entry_date": "2026-01-26",
+        "exit_date": "2026-02-02",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 690.49,
+            "exit_price": 689.58,
+            "exit_price_col": "open",
+            "return_pct": -0.1318,
+            "contribution_pct": -0.0791
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.26,
+            "exit_price": 99.84,
+            "exit_price_col": "open",
+            "return_pct": -0.4189,
+            "contribution_pct": -0.1676
+          }
+        },
+        "portfolio_return_pct": -0.2466,
+        "capital_start": 1066105.54,
+        "capital_end": 1063476.11
+      },
+      {
+        "entry_date": "2026-02-02",
+        "exit_date": "2026-02-09",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 689.58,
+            "exit_price": 689.42,
+            "exit_price_col": "open",
+            "return_pct": -0.0232,
+            "contribution_pct": -0.0139
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.84,
+            "exit_price": 100.04,
+            "exit_price_col": "open",
+            "return_pct": 0.2003,
+            "contribution_pct": 0.0801
+          }
+        },
+        "portfolio_return_pct": 0.0662,
+        "capital_start": 1063476.11,
+        "capital_end": 1064180.19
+      },
+      {
+        "entry_date": "2026-02-09",
+        "exit_date": "2026-02-17",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 689.42,
+            "exit_price": 680.14,
+            "exit_price_col": "open",
+            "return_pct": -1.3461,
+            "contribution_pct": -0.8076
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.04,
+            "exit_price": 101.0,
+            "exit_price_col": "open",
+            "return_pct": 0.9596,
+            "contribution_pct": 0.3838
+          }
+        },
+        "portfolio_return_pct": -0.4238,
+        "capital_start": 1064180.19,
+        "capital_end": 1059670.34
+      },
+      {
+        "entry_date": "2026-02-17",
+        "exit_date": "2026-02-23",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 680.14,
+            "exit_price": 687.83,
+            "exit_price_col": "open",
+            "return_pct": 1.1306,
+            "contribution_pct": 0.6784
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 101.0,
+            "exit_price": 100.96,
+            "exit_price_col": "open",
+            "return_pct": -0.0396,
+            "contribution_pct": -0.0158
+          }
+        },
+        "portfolio_return_pct": 0.6625,
+        "capital_start": 1059670.34,
+        "capital_end": 1066691.16
+      },
+      {
+        "entry_date": "2026-02-23",
+        "exit_date": "2026-03-02",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 687.83,
+            "exit_price": 678.7,
+            "exit_price_col": "open",
+            "return_pct": -1.3274,
+            "contribution_pct": -0.7964
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.96,
+            "exit_price": 100.78,
+            "exit_price_col": "open",
+            "return_pct": -0.1783,
+            "contribution_pct": -0.0713
+          }
+        },
+        "portfolio_return_pct": -0.8677,
+        "capital_start": 1066691.16,
+        "capital_end": 1057435.12
+      },
+      {
+        "entry_date": "2026-03-02",
+        "exit_date": "2026-03-09",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 678.7,
+            "exit_price": 666.39,
+            "exit_price_col": "open",
+            "return_pct": -1.8138,
+            "contribution_pct": -1.0883
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.78,
+            "exit_price": 100.08,
+            "exit_price_col": "open",
+            "return_pct": -0.6946,
+            "contribution_pct": -0.2778
+          }
+        },
+        "portfolio_return_pct": -1.3661,
+        "capital_start": 1057435.12,
+        "capital_end": 1042989.62
+      },
+      {
+        "entry_date": "2026-03-09",
+        "exit_date": "2026-03-16",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 666.39,
+            "exit_price": 668.38,
+            "exit_price_col": "open",
+            "return_pct": 0.2986,
+            "contribution_pct": 0.1792
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 100.08,
+            "exit_price": 99.59,
+            "exit_price_col": "open",
+            "return_pct": -0.4896,
+            "contribution_pct": -0.1958
+          }
+        },
+        "portfolio_return_pct": -0.0167,
+        "capital_start": 1042989.62,
+        "capital_end": 1042815.73
+      },
+      {
+        "entry_date": "2026-03-16",
+        "exit_date": "2026-03-23",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 668.38,
+            "exit_price": 658.07,
+            "exit_price_col": "open",
+            "return_pct": -1.5425,
+            "contribution_pct": -0.9255
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.59,
+            "exit_price": 98.86,
+            "exit_price_col": "open",
+            "return_pct": -0.733,
+            "contribution_pct": -0.2932
+          }
+        },
+        "portfolio_return_pct": -1.2187,
+        "capital_start": 1042815.73,
+        "capital_end": 1030106.71
+      },
+      {
+        "entry_date": "2026-03-23",
+        "exit_date": "2026-03-30",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 658.07,
+            "exit_price": 640.11,
+            "exit_price_col": "open",
+            "return_pct": -2.7292,
+            "contribution_pct": -1.6375
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 98.86,
+            "exit_price": 99.03,
+            "exit_price_col": "open",
+            "return_pct": 0.172,
+            "contribution_pct": 0.0688
+          }
+        },
+        "portfolio_return_pct": -1.5687,
+        "capital_start": 1030106.71,
+        "capital_end": 1013947.07
+      },
+      {
+        "entry_date": "2026-03-30",
+        "exit_date": "2026-04-06",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 640.11,
+            "exit_price": 655.86,
+            "exit_price_col": "open",
+            "return_pct": 2.4605,
+            "contribution_pct": 1.4763
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.03,
+            "exit_price": 99.0,
+            "exit_price_col": "open",
+            "return_pct": -0.0303,
+            "contribution_pct": -0.0121
+          }
+        },
+        "portfolio_return_pct": 1.4642,
+        "capital_start": 1013947.07,
+        "capital_end": 1028793.2
+      },
+      {
+        "entry_date": "2026-04-06",
+        "exit_date": "2026-04-09",
+        "holdings": {
+          "SPY": {
+            "weight_pct": 60.0,
+            "entry_price": 655.86,
+            "exit_price": 674.84,
+            "exit_price_col": "open",
+            "return_pct": 2.8939,
+            "contribution_pct": 1.7364
+          },
+          "AGG": {
+            "weight_pct": 40.0,
+            "entry_price": 99.0,
+            "exit_price": 99.34,
+            "exit_price_col": "open",
+            "return_pct": 0.3434,
+            "contribution_pct": 0.1374
+          }
+        },
+        "portfolio_return_pct": 1.8737,
+        "capital_start": 1028793.2,
+        "capital_end": 1048069.93
+      }
+    ],
+    "metrics": {
+      "num_periods": 36,
+      "total_return_pct": 4.807,
+      "annualised_return_pct": 7.017,
+      "sharpe_ratio": 1.0892,
+      "max_drawdown_pct": 4.9446,
+      "win_rate_pct": 52.78,
+      "avg_weekly_return_pct": 0.1343,
+      "weekly_return_std_pct": 0.8894
+    }
+  }
+}

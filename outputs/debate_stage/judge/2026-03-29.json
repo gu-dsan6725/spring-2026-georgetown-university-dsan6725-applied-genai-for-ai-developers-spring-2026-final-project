@@ -1,0 +1,224 @@
+{
+  "agent_name": "JudgeAgent",
+  "week_end_date": "2026-03-29",
+  "input_data_date": "2026-03-29",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_summary": "For the week ending 2026-03-29, the judge prefers a concentrated long book in AAPL, AMZN, GOOGL, LLY while avoiding or underweighting BRK.B, XOM.",
+  "allocation_method": "Use each bullish stock's raw judge conviction as its target weight. If combined bullish weights exceed 100%, scale them down proportionally; otherwise leave the remainder as cash. Bearish and neutral names receive 0%.",
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2026-03-29",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 25.0,
+      "summary": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+      "rationale": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "The yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+        "The 10Y-3M term spread is positive, which supports a healthier growth backdrop."
+      ],
+      "dissenting_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "MACD is below its signal line, indicating weakening momentum."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Oversold volatility risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-01-30",
+        "technical": "2026-03-29",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-29"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2026-03-29",
+      "signal": "bullish",
+      "confidence": 0.65,
+      "suggested_position_pct": 25.0,
+      "summary": "The Bull case presented a stronger argument due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators, outweighing the Bear case's concerns about high valuation, quick liquidity risk, and negative technical indicators.",
+      "rationale": [
+        "The FundamentalAnalyst report highlights AMZN's strong fundamental metrics, including positive revenue growth, high gross and net margins, and solid return on equity and assets.",
+        "The MacroAnalyst report shows supportive macro conditions, including a positive yield-curve proxy, a positive 10Y-3M term spread, and positive GDP and industrial production growth.",
+        "The BullAgent's thesis relies on positive fundamental metrics and supportive macro conditions, which outweigh the Bear case's concerns about high valuation and quick liquidity risk."
+      ],
+      "dissenting_points": [
+        "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+        "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+      ],
+      "risk_flags": [
+        "Oversold volatility risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-06",
+        "technical": "2026-03-29",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-29"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.7,
+        "llm_conviction": 0.6
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2026-03-29",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 25.0,
+      "summary": "The Bull case presented by BullAgent is more convincing than the Bear case presented by BearAgent, with stronger supporting evidence and more effective rebuttal points.",
+      "rationale": [
+        "BullAgent's thesis highlights the importance of strong fundamentals, positive macro conditions, and supportive news trends, which outweigh the bearish technical indicators and risk flags.",
+        "BullAgent's supporting evidence, such as return on equity, return on assets, and positive free and operating cash flow, is more comprehensive and convincing than BearAgent's supporting evidence.",
+        "BullAgent's rebuttal points effectively address the bearish technical indicators and risk flags, highlighting the risk of oversold volatility and the importance of considering the overall bullish factors."
+      ],
+      "dissenting_points": [
+        "BearAgent's thesis highlights the importance of bearish technical indicators and risk flags, which should not be ignored.",
+        "BearAgent's supporting evidence, such as the stock having negative 20-day return momentum, is a valid concern."
+      ],
+      "risk_flags": [
+        "Debt levels are a concern, but the current ratio suggests adequate short-term liquidity.",
+        "Litigious language appears in recent news",
+        "Oversold volatility risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-05",
+        "technical": "2026-03-29",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-29"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2026-03-29",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 25.0,
+      "summary": "Eli Lilly & Co. exhibits strong fundamental performance with positive revenue growth, solid profitability, and healthy liquidity, outweighing the lack of bearish factors and risk flags.",
+      "rationale": [
+        "The Bull case presented strong fundamental performance with positive revenue growth, solid profitability, and healthy liquidity.",
+        "The TechnicalAnalyst's report noted that RSI is below 30, suggesting oversold conditions and rebound potential.",
+        "The MacroAnalyst's report noted that the yield-curve proxy is positive, which is less recessionary than an inverted curve.",
+        "The MacroAnalyst's report noted that GDP growth is positive in the latest macro snapshot."
+      ],
+      "dissenting_points": [
+        "The Bear case pointed out that MACD is below its signal line, indicating weakening momentum, and the stock has negative 20-day return momentum.",
+        "The TechnicalAnalyst's report noted that the stock has mixed signals with bearish factors like weakening momentum and negative 20-day return momentum."
+      ],
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Negative 20-day return momentum",
+        "Weak consumer sentiment"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-12",
+        "technical": "2026-03-29",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-29"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2026-03-29",
+      "signal": "bearish",
+      "confidence": 0.7,
+      "suggested_position_pct": 0.0,
+      "summary": "The bearish case presented by BearAgent outweighs the bullish case presented by BullAgent, with a stronger thesis and more convincing evidence.",
+      "rationale": [
+        "The bearish thesis presented by BearAgent is more convincing, as it highlights the weakening momentum, negative return momentum, and bearish technical factors that outweigh the company's strong operating profitability and positive macro conditions.",
+        "The supporting evidence presented by BearAgent, including the multiple bearish factors and negative news trends, is more compelling than the supporting evidence presented by BullAgent."
+      ],
+      "dissenting_points": [
+        "Although operating margin is thin, the company's solid return on equity and assets outweigh this concern.",
+        "While revenue growth is negative year-over-year, the company's strong operating profitability and positive free cash flow indicate a positive fundamental view."
+      ],
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "MACD is below its signal line, indicating weakening momentum",
+        "Price is below the 20-day moving average"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-03-02",
+        "technical": "2026-03-29",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-29"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2026-03-29",
+      "signal": "bearish",
+      "confidence": 0.8,
+      "suggested_position_pct": 0.0,
+      "summary": "The Bear case presented a more convincing argument, highlighting the exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions, which could negatively impact ExxonMobil's stock price.",
+      "rationale": [
+        "The Bear case presented a more convincing argument, highlighting the exposure to quick liquidity risk, low relative trading volume, and weak macroeconomic conditions, which could negatively impact ExxonMobil's stock price.",
+        "The Bull case relied heavily on the company's solid financial position, positive momentum indicators, and favorable macro conditions, but failed to address the significant risks highlighted by the Bear case."
+      ],
+      "dissenting_points": [
+        "The Bull case highlighted the company's solid financial position, positive momentum indicators, and favorable macro conditions, which could support long-term growth.",
+        "The recent company news flow is majority negative, and is a significant risk that could lead to a decline in the stock price."
+      ],
+      "risk_flags": [
+        "Low relative trading volume",
+        "Quick liquidity risk",
+        "Weak macroeconomic conditions"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-18",
+        "technical": "2026-03-29",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-29"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.7,
+        "llm_conviction": 0.9
+      }
+    }
+  ],
+  "bullish_tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "LLY"
+  ],
+  "bearish_tickers": [
+    "BRK.B",
+    "XOM"
+  ],
+  "neutral_tickers": [],
+  "total_allocated_pct": 100.0,
+  "cash_pct": 0.0
+}

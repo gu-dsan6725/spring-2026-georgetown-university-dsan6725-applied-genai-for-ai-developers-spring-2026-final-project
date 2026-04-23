@@ -1,0 +1,40 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2022-10-28",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "AAPL has strong fundamental metrics, including revenue growth, gross margin, and return on equity, but is at risk due to weaker short-term liquidity.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0997000959692898,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.4224345758200521,
+    "operating_margin": 0.2601040678077036,
+    "net_margin": 0.2009250471795878,
+    "debt_to_equity": null,
+    "current_ratio": 0.8793560286267226,
+    "quick_ratio": 0.8472353911496149,
+    "roe": 1.4539785285759397,
+    "roa": 0.2088588397046108,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

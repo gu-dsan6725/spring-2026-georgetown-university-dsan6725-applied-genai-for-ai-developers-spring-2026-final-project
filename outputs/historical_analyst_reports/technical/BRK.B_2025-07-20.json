@@ -1,0 +1,30 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-07-20",
+  "signal": "bearish",
+  "confidence": 0.8,
+  "summary": "The stock has bearish momentum indicators and weak technical metrics, suggesting a bearish view.",
+  "bullish_factors": [],
+  "bearish_factors": [
+    "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 473.7999877929688,
+    "sma_20": null,
+    "sma_50": null,
+    "ema_12": 476.87415255235857,
+    "ema_26": 481.2471352070799,
+    "rsi_14": null,
+    "macd": -4.372982654721341,
+    "macd_signal": -3.433320558142773,
+    "return_5d": -0.0043289993317504605,
+    "return_20d": null,
+    "volatility_20d": null,
+    "volume_ratio_20d": null,
+    "source_market_date": "2025-07-18"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2023-08-04",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "AMZN has strong earnings and revenue growth, solid margins, and a high return on equity, but faces liquidity risks.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.1883887513264945,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0571575273658126,
+    "net_margin": 0.0502295677280608,
+    "debt_to_equity": null,
+    "current_ratio": 0.9476787328485272,
+    "quick_ratio": 0.7008661746650656,
+    "roe": 0.1601404491049928,
+    "roa": 0.0565318347511657,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

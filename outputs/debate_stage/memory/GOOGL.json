@@ -1,0 +1,161 @@
+{
+  "ticker": "GOOGL",
+  "updated_at": "2026-03-15",
+  "recent_weeks": [
+    {
+      "week_end_date": "2026-04-05",
+      "bull_thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+      "bear_thesis": "GOOGL's bearish technical indicators and risk flags outweigh its strong fundamentals, leading to a bearish outlook.",
+      "bull_top_points": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity."
+      ],
+      "bear_top_points": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Debt levels are a concern, as the current ratio does not guarantee long-term sustainability.",
+        "Litigious language appears in recent news",
+        "Oversold volatility risk"
+      ],
+      "dissenting_points": [
+        "BearAgent's thesis highlights the importance of bearish technical indicators and risk flags, which should not be ignored.",
+        "BearAgent's supporting evidence, such as the stock having negative 20-day return momentum, is a valid concern."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-29",
+      "bull_thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+      "bear_thesis": "GOOGL's bearish technical indicators and risk flags outweigh its strong fundamentals, leading to a bearish outlook.",
+      "bull_top_points": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity."
+      ],
+      "bear_top_points": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Debt levels are a concern, as the current ratio does not guarantee long-term sustainability.",
+        "Debt levels are a concern, but the current ratio suggests adequate short-term liquidity.",
+        "Litigious language appears in recent news",
+        "Oversold volatility risk"
+      ],
+      "dissenting_points": [
+        "BearAgent's thesis highlights the importance of bearish technical indicators and risk flags, which should not be ignored.",
+        "BearAgent's supporting evidence, such as the stock having negative 20-day return momentum, is a valid concern."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-22",
+      "bull_thesis": "GOOGL is poised for continued growth due to strong fundamentals, positive macro conditions, and supportive news trends.",
+      "bear_thesis": "GOOGL's bearish technical indicators and risk flags outweigh its strong fundamentals, leading to a bearish outlook.",
+      "bull_top_points": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity."
+      ],
+      "bear_top_points": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Debt levels are a concern, as the current ratio does not guarantee long-term sustainability.",
+        "Debt levels are a concern, but the current ratio suggests adequate short-term liquidity.",
+        "Litigious language appears in recent news",
+        "Oversold volatility risk"
+      ],
+      "dissenting_points": [
+        "BearAgent's thesis highlights the importance of bearish technical indicators and risk flags, which should not be ignored.",
+        "BearAgent's supporting evidence, such as the stock having negative 20-day return momentum, is a valid concern."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-15",
+      "bull_thesis": "GOOGL's strong fundamentals and supportive technical indicators outweigh its mixed macro conditions and bearish technical indicators.",
+      "bear_thesis": "GOOGL's mixed macro conditions and bearish technical indicators outweigh its strong fundamentals.",
+      "bull_top_points": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity."
+      ],
+      "bear_top_points": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Debt levels are a concern, but are outweighed by the company's strong cash flow and liquidity.",
+        "Litigious language appears in recent news"
+      ],
+      "dissenting_points": [
+        "The BearAgent's thesis is concerning, with multiple bearish technical indicators and mixed macro conditions.",
+        "The MacroAnalyst's report provides evidence supporting the BearAgent's thesis, with multiple bearish macro indicators."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-08",
+      "bull_thesis": "GOOGL's strong fundamentals and supportive technical indicators outweigh its mixed macro conditions and bearish technical indicators.",
+      "bear_thesis": "GOOGL's mixed macro conditions and bearish technical indicators outweigh its strong fundamentals.",
+      "bull_top_points": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity."
+      ],
+      "bear_top_points": [
+        "Payroll employment is contracting.",
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.7,
+      "risk_flags": [
+        "Debt levels are a concern, but are outweighed by the company's strong cash flow and liquidity.",
+        "Litigious language appears in recent news"
+      ],
+      "dissenting_points": [
+        "The BearAgent's thesis is concerning, with multiple bearish technical indicators and mixed macro conditions.",
+        "The MacroAnalyst's report provides evidence supporting the BearAgent's thesis, with multiple bearish macro indicators."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-01",
+      "bull_thesis": "GOOGL is poised for continued growth due to its strong fundamentals and supportive news trends.",
+      "bear_thesis": "GOOGL's technical indicators and mixed macro conditions outweigh its strong fundamentals and supportive news trends.",
+      "bull_top_points": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity."
+      ],
+      "bear_top_points": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.7,
+      "risk_flags": [
+        "Debt levels are a concern, but are outweighed by the company's strong cash flow and liquidity.",
+        "Litigious language appears in recent news"
+      ],
+      "dissenting_points": [
+        "The BearAgent's thesis is concerning, with multiple bearish technical indicators and mixed macro conditions.",
+        "The TechnicalAnalyst's report provides additional evidence supporting the BearAgent's thesis, with multiple bearish technical indicators."
+      ]
+    }
+  ]
+}

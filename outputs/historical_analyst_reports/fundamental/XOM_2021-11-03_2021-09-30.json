@@ -1,0 +1,38 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2021-11-03",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "XOM has a mix of positive and negative factors, with solid operating profitability and healthy margins offset by weaker short-term liquidity and liquidity risks.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.2114694551458448,
+    "net_margin": 0.1485965877820583,
+    "debt_to_equity": null,
+    "current_ratio": 0.8981343766166581,
+    "quick_ratio": 0.8981343766166581,
+    "roe": 0.1681310675077371,
+    "roa": 0.0801929382692581,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

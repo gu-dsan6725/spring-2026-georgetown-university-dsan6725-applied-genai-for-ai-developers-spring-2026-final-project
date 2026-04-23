@@ -1,0 +1,34 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-10-12",
+  "signal": "bullish",
+  "confidence": 0.6,
+  "summary": "Recent news trends are broadly supportive, with more bullish than bearish evidence.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "article_count": 43,
+    "raw_article_count": 43,
+    "relevant_article_count": 13,
+    "relevance_ratio": 0.3023255813953488,
+    "positive_articles": 17,
+    "negative_articles": 11,
+    "avg_sentiment_score": -0.11627906976744186,
+    "uncertainty_articles": 10,
+    "litigious_articles": 0,
+    "avg_uncertainty_hits": 0.32558139534883723,
+    "has_trends_data": true,
+    "current_week_avg": 20.0,
+    "previous_week_avg": 22.0,
+    "wow_change": -0.09090909090909091,
+    "latest_search_interest": 20.0,
+    "current_week_peak": 20.0,
+    "news_score_diff": 1,
+    "trend_score": 0,
+    "combined_score": 0.4
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "agent_name": "JudgeAgent",
+  "week_end_date": "2026-03-15",
+  "input_data_date": "2026-03-15",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_summary": "For the week ending 2026-03-15, the judge prefers a concentrated long book in AAPL, AMZN, GOOGL, XOM while avoiding or underweighting BRK.B, LLY.",
+  "allocation_method": "Use each bullish stock's raw judge conviction as its target weight. If combined bullish weights exceed 100%, scale them down proportionally; otherwise leave the remainder as cash. Bearish and neutral names receive 0%.",
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2026-03-15",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 25.76,
+      "summary": "Bull case presents stronger arguments, outweighing bear case concerns.",
+      "rationale": [
+        "Bull case thesis is more comprehensive, covering strong fundamental performance, positive momentum, and supportive macro conditions.",
+        "Bull case supporting evidence is more robust, including revenue growth, gross margin, operating margin, and oversold conditions.",
+        "Bear case thesis is more focused on liquidity risk and negative momentum, which are valid concerns but may not be enough to outweigh the company's strong fundamental performance and positive momentum."
+      ],
+      "dissenting_points": [
+        "Bear case thesis is more focused on liquidity risk and negative momentum, which are valid concerns but may not be enough to outweigh the company's strong fundamental performance and positive momentum.",
+        "Bear case rebuttal points are less effective in addressing the Bull case's concerns, and may be seen as overly pessimistic."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Oversold volatility risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-01-30",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.85,
+        "llm_conviction": 0.85
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2026-03-15",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 25.76,
+      "summary": "The Bull case presented by BullAgent is more convincing due to its strong fundamental metrics, supportive technical indicators, and favorable macro conditions.",
+      "rationale": [
+        "The Bull case's focus on positive fundamental metrics, such as revenue growth, gross margin, net margin, return on equity, and return on assets, is more convincing than the Bear case's focus on weak technical indicators.",
+        "The Bull case's rebuttal points effectively address the Bear case's concerns about liquidity issues and macro conditions.",
+        "The Bull case's thesis is more comprehensive and well-supported than the Bear case's thesis."
+      ],
+      "dissenting_points": [
+        "The Bear case presented by BearAgent highlights weak technical indicators, including price below the 20-day moving average, weak momentum, and negative return momentum.",
+        "The Bear case also highlights potential liquidity issues, including quick liquidity risk."
+      ],
+      "risk_flags": [
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-06",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2026-03-15",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 24.24,
+      "summary": "The BullAgent's thesis is more convincing, with strong fundamentals and supportive technical indicators outweighing mixed macro conditions and bearish technical indicators.",
+      "rationale": [
+        "The FundamentalAnalyst's report highlights GOOGL's strong return on equity and solid return on assets, with adequate short-term liquidity and positive free and operating cash flow.",
+        "The TechnicalAnalyst's report emphasizes bearish technical indicators, but the BullAgent's rebuttal points highlight the company's strong fundamentals, which outweigh these concerns.",
+        "The MacroAnalyst's report provides mixed macro conditions, but the NewsTrendsAnalyst's report shows supportive news trends, which counterbalance the bearish macro indicators."
+      ],
+      "dissenting_points": [
+        "The BearAgent's thesis is concerning, with multiple bearish technical indicators and mixed macro conditions.",
+        "The MacroAnalyst's report provides evidence supporting the BearAgent's thesis, with multiple bearish macro indicators."
+      ],
+      "risk_flags": [
+        "Debt levels are a concern, but are outweighed by the company's strong cash flow and liquidity.",
+        "Litigious language appears in recent news"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-05",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.9,
+        "llm_conviction": 0.8
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2026-03-15",
+      "signal": "bullish",
+      "confidence": 0.85,
+      "suggested_position_pct": 24.24,
+      "summary": "XOM is poised for continued growth due to its strong financials, positive momentum, and supportive macro conditions.",
+      "rationale": [
+        "XOM has positive free cash flow and operating cash flow.",
+        "The stock is above the 20-day moving average and the 20-day moving average is above the 50-day moving average.",
+        "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+        "The company's debt-to-equity ratio and profitability metrics are relatively stable."
+      ],
+      "dissenting_points": [
+        "MACD is below its signal line, indicating weakening momentum.",
+        "Payroll employment is contracting.",
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity."
+      ],
+      "risk_flags": [
+        "Quick liquidity risk",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-18",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.8,
+        "llm_conviction": 0.9
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2026-03-15",
+      "signal": "bearish",
+      "confidence": 0.7,
+      "suggested_position_pct": 0.0,
+      "summary": "The bearish case presented by BearAgent and TechnicalAnalyst outweighed the bullish case presented by BullAgent.",
+      "rationale": [
+        "BearAgent presented a strong bearish thesis with multiple supporting evidence, including negative revenue growth, thin operating margin, and weakening momentum.",
+        "TechnicalAnalyst's analysis of the stock's technical indicators, such as price below the 20-day moving average and weak momentum, further supported the bearish case.",
+        "While BullAgent presented some strong fundamental indicators, such as positive free cash flow and operating cash flow, they were outweighed by the bearish evidence presented by BearAgent and TechnicalAnalyst."
+      ],
+      "dissenting_points": [
+        "BullAgent's rebuttal points, such as the positive yield-curve proxy and term spread, may have been relevant if the bearish case had not presented such strong evidence.",
+        "FundamentalAnalyst's neutral report highlighted the importance of considering both bullish and bearish factors, which may have been relevant if the bearish case had not presented such strong evidence."
+      ],
+      "risk_flags": [
+        "Consumer sentiment is weak",
+        "Housing permits are weakening, pointing to softer forward activity",
+        "Payroll employment is contracting",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-03-02",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.2,
+        "llm_conviction": 0.5
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2026-03-15",
+      "signal": "bearish",
+      "confidence": 0.85,
+      "suggested_position_pct": 0.0,
+      "summary": "The bearish case presented by BearAgent is more convincing than the bullish case presented by BullAgent, due to stronger supporting evidence and more effective rebuttal points.",
+      "rationale": [
+        "BearAgent's thesis is more comprehensive, covering weak momentum, negative news trends, and a mixed macro environment.",
+        "BearAgent's supporting evidence is stronger, including multiple indicators of weak momentum and negative news trends.",
+        "BearAgent's rebuttal points are more effective, highlighting the limitations of BullAgent's arguments and the potential risks to the company's stock price."
+      ],
+      "dissenting_points": [
+        "While the Fundamental Analyst's report highlights strong fundamentals, it does not outweigh the weak momentum and negative news trends.",
+        "The Macro Analyst's report indicates a mixed macro environment, which could negatively impact the company's stock price despite its strong fundamentals."
+      ],
+      "risk_flags": [
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity.",
+        "Payroll employment is contracting."
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-12",
+        "technical": "2026-03-15",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-15"
+      },
+      "score_breakdown": {
+        "llm_margin": 0.2,
+        "llm_conviction": 0.6
+      }
+    }
+  ],
+  "bullish_tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "XOM"
+  ],
+  "bearish_tickers": [
+    "BRK.B",
+    "LLY"
+  ],
+  "neutral_tickers": [],
+  "total_allocated_pct": 100.0,
+  "cash_pct": 0.0
+}

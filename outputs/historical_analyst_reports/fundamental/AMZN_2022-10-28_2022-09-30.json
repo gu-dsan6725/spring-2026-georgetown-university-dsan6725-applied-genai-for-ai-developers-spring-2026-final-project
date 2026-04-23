@@ -1,0 +1,34 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2022-10-28",
+  "signal": "bearish",
+  "confidence": 0.8,
+  "summary": "AMZN is bearish due to thin operating margin, weak short-term liquidity, and liquidity risks, outweighing neutral revenue growth.",
+  "bullish_factors": [],
+  "bearish_factors": [
+    "Operating margin is thin.",
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0437858715662563,
+    "net_margin": 0.0284806699635418,
+    "debt_to_equity": null,
+    "current_ratio": 0.9365929767816304,
+    "quick_ratio": 0.675505653199205,
+    "roe": 0.0918182545512732,
+    "roa": 0.029470401202721,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

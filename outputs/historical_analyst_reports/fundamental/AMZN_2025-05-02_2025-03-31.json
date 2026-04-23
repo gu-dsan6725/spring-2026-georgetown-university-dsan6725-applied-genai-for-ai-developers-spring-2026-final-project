@@ -1,0 +1,39 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2025-05-02",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "AMZN has strong fundamental metrics, including positive revenue growth, healthy margins, and solid return on equity, but is also facing quick liquidity risk and negative free cash flow.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [
+    "Free cash flow is negative."
+  ],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0862029264616608,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.5055085535148747,
+    "operating_margin": 0.1182331515350074,
+    "net_margin": 0.1100233190078822,
+    "debt_to_equity": 0.435630519147211,
+    "current_ratio": 1.0481009927854188,
+    "quick_ratio": 0.8445260570695517,
+    "roe": 0.2239797035966613,
+    "roa": 0.1065019214744985,
+    "free_cash_flow": -8004000000.0,
+    "operating_cash_flow": 17015000000.0,
+    "dividend_yield": null
+  }
+}

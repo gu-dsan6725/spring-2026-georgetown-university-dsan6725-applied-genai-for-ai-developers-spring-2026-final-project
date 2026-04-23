@@ -1,0 +1,40 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2023-02-03",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "AAPL has both bullish and bearish factors, with strong profitability metrics but negative revenue growth and liquidity concerns.",
+  "bullish_factors": [
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Revenue growth is negative year-over-year.",
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": -0.0547904312396627,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.4296225480990832,
+    "operating_margin": 0.3074244157263089,
+    "net_margin": 0.2560561312460522,
+    "debt_to_equity": null,
+    "current_ratio": 0.9380199000626428,
+    "quick_ratio": 0.888342584094518,
+    "roe": 2.1152537592328167,
+    "roa": 0.3460505786639827,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

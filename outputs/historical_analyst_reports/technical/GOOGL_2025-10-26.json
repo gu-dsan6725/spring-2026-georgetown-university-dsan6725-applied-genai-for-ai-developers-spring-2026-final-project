@@ -1,0 +1,33 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-10-26",
+  "signal": "bullish",
+  "confidence": 0.9,
+  "summary": "GOOGL is showing strong bullish technical indicators, including positive momentum and a strong MACD signal, with no bearish factors present.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 259.5674133300781,
+    "sma_20": 247.61810836791992,
+    "sma_50": 236.16069946289062,
+    "ema_12": 251.1279558711831,
+    "ema_26": 246.23306960162637,
+    "rsi_14": 59.6072554658536,
+    "macd": 4.894886269556736,
+    "macd_signal": 4.719584670851132,
+    "return_5d": 0.02613515418378909,
+    "return_20d": 0.05427129605384451,
+    "volatility_20d": 0.01547962784167204,
+    "volume_ratio_20d": 0.9982477164575306,
+    "source_market_date": "2025-10-24"
+  }
+}

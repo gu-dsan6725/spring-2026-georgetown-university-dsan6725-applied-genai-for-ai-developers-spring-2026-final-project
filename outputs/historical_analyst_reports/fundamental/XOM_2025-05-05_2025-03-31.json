@@ -1,0 +1,35 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-05-05",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "XOM has a solid financial position with positive free cash flow and adequate short-term liquidity, but faces quick liquidity risk.",
+  "bullish_factors": [
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "debt_to_equity": 0.1429316382460414,
+    "current_ratio": 1.235733925693156,
+    "quick_ratio": 0.9041839927399802,
+    "roe": 0.1174330085261875,
+    "roa": 0.0682705329403329,
+    "free_cash_flow": 7055000000.0,
+    "operating_cash_flow": 12953000000.0,
+    "dividend_yield": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-07-06",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "The presence of bullish momentum indicators and the positive relationship between the 12-day and 26-day EMAs support a bullish view, despite the lack of key metrics such as SMA and RSI.",
+  "bullish_factors": [
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 179.126220703125,
+    "sma_20": null,
+    "sma_50": null,
+    "ema_12": 176.37461175862148,
+    "ema_26": 175.9088495618195,
+    "rsi_14": null,
+    "macd": 0.4657621968019896,
+    "macd_signal": 0.12880993579914163,
+    "return_5d": null,
+    "return_20d": null,
+    "volatility_20d": null,
+    "volume_ratio_20d": null,
+    "source_market_date": "2025-07-03"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2025-12-21",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has both bullish and bearish factors, resulting in a neutral technical view.",
+  "bullish_factors": [
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum.",
+    "Recent trading volume is meaningfully above its 20-day average."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "The 20-day moving average is below the 50-day moving average.",
+    "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+    "MACD is below its signal line, indicating weakening momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 227.3500061035156,
+    "sma_20": 228.09400024414063,
+    "sma_50": 229.2668002319336,
+    "ema_12": 226.73297335406787,
+    "ema_26": 228.38487022470548,
+    "rsi_14": 39.27045620932068,
+    "macd": -1.6518968706376143,
+    "macd_signal": -1.2917186917424452,
+    "return_5d": 0.0051284479843880515,
+    "return_20d": 0.047020386582693696,
+    "volatility_20d": 0.013263349047630917,
+    "volume_ratio_20d": 2.003522495725695,
+    "source_market_date": "2025-12-19"
+  }
+}

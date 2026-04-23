@@ -1,0 +1,34 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2024-11-01",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "AMZN has strong profitability and revenue growth, but is at risk due to quick liquidity issues.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.2500059008190337,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.1095879202150091,
+    "net_margin": 0.0964771489894698,
+    "debt_to_equity": null,
+    "current_ratio": 1.088650396031633,
+    "quick_ratio": 0.8650705673253776,
+    "roe": 0.2365879352192351,
+    "roa": 0.1048738851847163,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-08-07",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "Lilly's strong revenue growth, solid profitability, and healthy margins outweigh the elevated debt-to-equity ratio, but leverage and liquidity risks remain.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [
+    "Debt-to-equity appears elevated relative to a moderate leverage threshold."
+  ],
+  "risk_flags": [
+    "Leverage risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.3598007723679936,
+    "earnings_growth_yoy": null,
+    "gross_margin": 1.1598807375163676,
+    "operating_margin": 0.3111795307357469,
+    "net_margin": 0.2625013271047882,
+    "debt_to_equity": 2.1837694071548577,
+    "current_ratio": 1.2776557602659155,
+    "quick_ratio": 0.99539465759779,
+    "roe": 0.6494863978897711,
+    "roa": 0.1175950679035221,
+    "free_cash_flow": 1283000000.0,
+    "operating_cash_flow": 3086900000.0,
+    "dividend_yield": null
+  }
+}

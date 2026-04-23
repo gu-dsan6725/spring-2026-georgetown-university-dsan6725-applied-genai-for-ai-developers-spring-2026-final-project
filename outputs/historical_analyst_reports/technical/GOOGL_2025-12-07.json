@@ -1,0 +1,38 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2025-12-07",
+  "signal": "neutral",
+  "confidence": 0.6,
+  "summary": "The stock has both bullish and bearish factors, with a slight lean towards a neutral view due to overbought conditions and low trading volume.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Low relative trading volume",
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 320.8341064453125,
+    "sma_20": 300.8173263549805,
+    "sma_50": 274.31633544921874,
+    "ema_12": 311.24127543178724,
+    "ema_26": 297.53552552364545,
+    "rsi_14": 80.05094000731224,
+    "macd": 13.705749908141797,
+    "macd_signal": 13.220849647816271,
+    "return_5d": 0.0034042718897315805,
+    "return_20d": 0.1282526456772517,
+    "volatility_20d": 0.023609526994601695,
+    "volume_ratio_20d": 0.6367632878708928,
+    "source_market_date": "2025-12-05"
+  }
+}

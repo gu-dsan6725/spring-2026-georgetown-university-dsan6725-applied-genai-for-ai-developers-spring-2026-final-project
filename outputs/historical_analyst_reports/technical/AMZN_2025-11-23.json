@@ -1,0 +1,37 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2025-11-23",
+  "signal": "bullish",
+  "confidence": 0.6,
+  "summary": "AMZN has a mix of bullish and bearish factors, but the bullish factors are more prominent, suggesting a potential rebound. However, the risk of oversold volatility cannot be ignored.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average.",
+    "RSI is below 30, suggesting oversold conditions and rebound potential."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum.",
+    "The stock has negative 20-day return momentum."
+  ],
+  "risk_flags": [
+    "Oversold volatility risk"
+  ],
+  "key_metrics_used": {
+    "close": 220.69000244140625,
+    "sma_20": 236.2240005493164,
+    "sma_50": 227.76740020751953,
+    "ema_12": 230.01072956985323,
+    "ema_26": 231.1941809541243,
+    "rsi_14": 19.479573861253215,
+    "macd": -1.1834513842710805,
+    "macd_signal": 2.193445795668193,
+    "return_5d": -0.059653158866429745,
+    "return_20d": -0.015699585955381123,
+    "volatility_20d": 0.030577124532985337,
+    "volume_ratio_20d": 1.1851804553420031,
+    "source_market_date": "2025-11-21"
+  }
+}

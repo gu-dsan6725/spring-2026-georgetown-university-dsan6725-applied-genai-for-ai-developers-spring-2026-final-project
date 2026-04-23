@@ -1,0 +1,41 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-05-02",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "AAPL has strong profitability and cash flow generation, but weaker short-term liquidity and liquidity risks are concerns.",
+  "bullish_factors": [
+    "Gross margin is strong.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Free cash flow is positive.",
+    "Operating cash flow is positive."
+  ],
+  "bearish_factors": [
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0055147834155805,
+    "earnings_growth_yoy": null,
+    "gross_margin": 0.4705061923887624,
+    "operating_margin": 0.3102905861009448,
+    "net_margin": 0.2598601075934101,
+    "debt_to_equity": 1.46993831965986,
+    "current_ratio": 0.8208700223419635,
+    "quick_ratio": 0.7775072455748386,
+    "roe": 1.4839211928858016,
+    "roa": 0.2992455461865212,
+    "free_cash_flow": 20881000000.0,
+    "operating_cash_flow": 23952000000.0,
+    "dividend_yield": null
+  }
+}

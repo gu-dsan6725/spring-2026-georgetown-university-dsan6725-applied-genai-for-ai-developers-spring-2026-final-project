@@ -1,0 +1,48 @@
+{
+  "week_end_date": "2025-09-14",
+  "agent_name": "PortfolioJudge",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "portfolio_rationale": "LLY earns the largest allocation due to its consistent three-week bullish signal history, exceptional 36% revenue growth, strong margins, and positive technical momentum — the clearest bull case in the universe. GOOGL receives a meaningful allocation given strong fundamentals and broad technical strength, though the RSI at 90 warrants caution. AMZN and XOM receive smaller allocations as secondary bullish ideas with more mixed technical or fundamental profiles, while AAPL is excluded on a neutral judge signal.",
+  "ranking": [
+    "LLY",
+    "GOOGL",
+    "AMZN",
+    "XOM",
+    "BRK.B",
+    "AAPL"
+  ],
+  "holdings": {
+    "LLY": {
+      "weight_pct": 38.0,
+      "reason": "Strongest conviction: consistent 3-week bullish history, 36% revenue growth, strong margins, and positive technical momentum across all key indicators."
+    },
+    "GOOGL": {
+      "weight_pct": 25.0,
+      "reason": "Solid fundamentals (ROE 26%, low debt) and strong technical momentum, but RSI at 90 signals near-term overbought risk warranting a smaller position than LLY."
+    },
+    "AMZN": {
+      "weight_pct": 15.0,
+      "reason": "Strong fundamental metrics (10% revenue growth, 59% gross margin) support the bull case, but bearish technical signals (price below 20-day MA, negative momentum) limit conviction."
+    },
+    "XOM": {
+      "weight_pct": 12.0,
+      "reason": "Positive price momentum and solid FCF support the bull case, but thinner fundamental data and inconsistent prior signal history (bullish/neutral/neutral) reduce conviction."
+    },
+    "BRK.B": {
+      "weight_pct": 10.0,
+      "reason": "Solid profitability and healthy margins are compelling, but negative revenue growth and mixed signal history (bullish/bearish/bullish) limit allocation."
+    },
+    "AAPL": {
+      "weight_pct": 0.0,
+      "reason": "Judge signal is neutral with three consecutive neutral weeks; no basis for a bullish position."
+    }
+  },
+  "total_allocated_pct": 100.0
+}

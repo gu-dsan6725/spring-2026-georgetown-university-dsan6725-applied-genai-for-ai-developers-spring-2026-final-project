@@ -1,0 +1,37 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-09-28",
+  "signal": "neutral",
+  "confidence": 0.6,
+  "summary": "XOM is neutral due to a mix of bullish and bearish factors, with positive momentum and overbought conditions.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 115.4342041015625,
+    "sma_20": 111.38829307556152,
+    "sma_50": 108.61920318603515,
+    "ema_12": 112.34118509891559,
+    "ema_26": 110.95747928265455,
+    "rsi_14": 75.18795280381576,
+    "macd": 1.3837058162610418,
+    "macd_signal": 1.118389170418907,
+    "return_5d": 0.039000193719917586,
+    "return_20d": 0.034142043109301135,
+    "volatility_20d": 0.012870030482583726,
+    "volume_ratio_20d": 1.127720209220585,
+    "source_market_date": "2025-09-26"
+  }
+}

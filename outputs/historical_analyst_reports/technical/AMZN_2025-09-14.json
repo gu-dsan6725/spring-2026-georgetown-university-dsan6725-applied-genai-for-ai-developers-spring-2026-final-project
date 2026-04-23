@@ -1,0 +1,34 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2025-09-14",
+  "signal": "bearish",
+  "confidence": 0.7,
+  "summary": "AMZN is bearish due to multiple bearish factors including price below the 20-day moving average, weakening momentum, and negative return momentum, outweighing the bullish factors.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum.",
+    "The stock has negative 20-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 228.1499938964844,
+    "sma_20": 229.66749954223633,
+    "sma_50": 226.7613998413086,
+    "ema_12": 230.60542573446662,
+    "ema_26": 228.976831667726,
+    "rsi_14": 49.1483556219829,
+    "macd": 1.628594066740618,
+    "macd_signal": 1.7576292150479378,
+    "return_5d": -0.017991683818820325,
+    "return_20d": -0.012252151196646799,
+    "volatility_20d": 0.017279886427566078,
+    "volume_ratio_20d": 1.1113661250459386,
+    "source_market_date": "2025-09-12"
+  }
+}

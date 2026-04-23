@@ -1,0 +1,36 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2021-08-03",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "LLY has a strong fundamental profile with positive revenue growth, solid operating and net margins, and high return on equity, but is at risk of quick liquidity issues.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.225606429792341,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.2364801709173454,
+    "net_margin": 0.2062580673877242,
+    "debt_to_equity": null,
+    "current_ratio": 1.1459133914610553,
+    "quick_ratio": 0.8924946333448175,
+    "roe": 0.8628887095773075,
+    "roa": 0.116312828128595,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

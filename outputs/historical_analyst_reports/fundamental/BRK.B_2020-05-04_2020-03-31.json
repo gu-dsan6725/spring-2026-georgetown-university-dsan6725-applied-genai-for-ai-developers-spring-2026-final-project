@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2020-05-04",
+  "signal": "bearish",
+  "confidence": 0.9,
+  "summary": "The presence of multiple bearish factors, including thin operating margin, negative net margin, return on equity, and return on assets, outweighs the lack of bullish factors, resulting in a bearish fundamental view.",
+  "bullish_factors": [],
+  "bearish_factors": [
+    "Operating margin is thin.",
+    "Net margin is negative.",
+    "Return on equity is negative.",
+    "Return on assets is negative."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": -1.5210122551384735,
+    "net_margin": -1.2000868474380006,
+    "debt_to_equity": null,
+    "current_ratio": null,
+    "quick_ratio": null,
+    "roe": -0.5355294497597998,
+    "roa": -0.2616668069348594,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

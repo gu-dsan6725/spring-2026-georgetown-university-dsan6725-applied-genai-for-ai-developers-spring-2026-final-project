@@ -1,0 +1,164 @@
+{
+  "ticker": "AAPL",
+  "updated_at": "2026-03-15",
+  "recent_weeks": [
+    {
+      "week_end_date": "2026-04-05",
+      "bull_thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+      "bear_thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "Recent company news flow is majority negative."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Liquidity risk",
+        "Oversold volatility risk"
+      ],
+      "dissenting_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "Recent company news flow is majority negative.",
+        "Average LM news sentiment is modestly negative."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-29",
+      "bull_thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+      "bear_thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Liquidity risk",
+        "Oversold volatility risk"
+      ],
+      "dissenting_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "MACD is below its signal line, indicating weakening momentum."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-22",
+      "bull_thesis": "AAPL's strong fundamental metrics, positive macro conditions, and supportive technical indicators outweigh its liquidity concerns and bearish factors, making it a solid long-term investment opportunity.",
+      "bear_thesis": "AAPL's liquidity concerns and technical bearish factors outweigh its strong fundamental metrics and positive macro conditions, making it a high-risk investment opportunity.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Liquidity risk",
+        "Oversold volatility risk"
+      ],
+      "dissenting_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "MACD is below its signal line, indicating weakening momentum."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-15",
+      "bull_thesis": "AAPL is poised for continued growth due to strong fundamental performance, positive momentum, and supportive macro conditions.",
+      "bear_thesis": "AAPL's strong fundamental performance is overshadowed by liquidity risk, negative momentum, and mixed macro conditions.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Liquidity risk",
+        "Negative momentum",
+        "Oversold volatility risk"
+      ],
+      "dissenting_points": [
+        "Bear case thesis is more focused on liquidity risk and negative momentum, which are valid concerns but may not be enough to outweigh the company's strong fundamental performance and positive momentum.",
+        "Bear case rebuttal points are less effective in addressing the Bull case's concerns, and may be seen as overly pessimistic."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-08",
+      "bull_thesis": "AAPL is poised for continued growth due to strong fundamental performance, positive momentum, and supportive macro conditions.",
+      "bear_thesis": "AAPL's strong fundamental performance is overshadowed by liquidity risk, negative momentum, and mixed macro conditions.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "neutral",
+      "judge_confidence": 0.5,
+      "risk_flags": [
+        "Liquidity risk",
+        "Negative momentum",
+        "Quick liquidity risk"
+      ],
+      "dissenting_points": [
+        "BearAgent's thesis is more focused on the company's liquidity risk and negative momentum, which are valid concerns, but may not be enough to outweigh the company's strong fundamental performance and positive momentum.",
+        "BearAgent's rebuttal points are less effective in addressing the Bull case's concerns, and may be seen as overly pessimistic."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-01",
+      "bull_thesis": "AAPL is poised for continued growth due to strong fundamental performance, positive momentum, and supportive macro conditions.",
+      "bear_thesis": "AAPL's strong fundamental performance is overshadowed by liquidity risk, negative momentum, and mixed macro conditions.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability."
+      ],
+      "bear_top_points": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The stock has negative 5-day return momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Liquidity risk",
+        "Litigious language appears in recent news"
+      ],
+      "dissenting_points": [
+        "BearAgent's thesis is more focused on the company's liquidity risk and negative momentum, which are valid concerns, but may not be enough to outweigh the company's strong fundamental performance and positive momentum.",
+        "BearAgent's rebuttal points are less effective in addressing the Bull case's concerns, and may be seen as overly pessimistic."
+      ]
+    }
+  ]
+}

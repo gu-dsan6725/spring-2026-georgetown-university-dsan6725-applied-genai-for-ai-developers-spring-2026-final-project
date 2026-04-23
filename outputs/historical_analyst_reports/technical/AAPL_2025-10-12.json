@@ -1,0 +1,34 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-10-12",
+  "signal": "bearish",
+  "confidence": 0.7,
+  "summary": "The stock has a bearish signal due to its price being below the 20-day moving average and weakening momentum, but is supported by positive 20-day return momentum.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 244.80340576171875,
+    "sma_20": 250.6507537841797,
+    "sma_50": 236.53912780761718,
+    "ema_12": 252.33925620772982,
+    "ema_26": 247.25818653093256,
+    "rsi_14": 32.14405663841248,
+    "macd": 5.081069676797256,
+    "macd_signal": 6.4469147401533,
+    "return_5d": -0.049414750942530894,
+    "return_20d": 0.04784894403823592,
+    "volatility_20d": 0.016237571010994035,
+    "volume_ratio_20d": 1.1254517529074743,
+    "source_market_date": "2025-10-10"
+  }
+}

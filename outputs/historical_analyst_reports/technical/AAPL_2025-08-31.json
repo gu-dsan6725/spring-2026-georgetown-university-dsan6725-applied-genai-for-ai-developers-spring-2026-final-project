@@ -1,0 +1,33 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-08-31",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "AAPL has strong bullish technical indicators, including positive momentum and a price above the 20-day moving average, but MACD is weakening, which slightly reduces confidence.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "MACD is below its signal line, indicating weakening momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 231.6983795166016,
+    "sma_20": 225.2705421447754,
+    "sma_50": null,
+    "ema_12": 228.17660244148078,
+    "ema_26": 223.5657690645566,
+    "rsi_14": 60.39397277020762,
+    "macd": 4.610833376924177,
+    "macd_signal": 4.615261053502551,
+    "return_5d": 0.019230796338025602,
+    "return_20d": 0.14835191304322204,
+    "volatility_20d": 0.017306924743958913,
+    "volume_ratio_20d": 0.7079170500175729,
+    "source_market_date": "2025-08-29"
+  }
+}

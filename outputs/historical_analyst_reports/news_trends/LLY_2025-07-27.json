@@ -1,0 +1,39 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-07-27",
+  "signal": "bullish",
+  "confidence": 0.75,
+  "summary": "Recent news trends are broadly supportive, with more bullish than bearish evidence.",
+  "bullish_factors": [
+    "Recent company news flow is majority positive.",
+    "Average LM news sentiment is modestly positive.",
+    "Google Trends search interest is up 51% week-over-week."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Litigious language appears in recent news",
+    "Retail attention spike may indicate crowded positioning"
+  ],
+  "key_metrics_used": {
+    "article_count": 70,
+    "raw_article_count": 70,
+    "relevant_article_count": 39,
+    "relevance_ratio": 0.5571428571428572,
+    "positive_articles": 33,
+    "negative_articles": 17,
+    "avg_sentiment_score": 0.4714285714285714,
+    "uncertainty_articles": 23,
+    "litigious_articles": 16,
+    "avg_uncertainty_hits": 0.45714285714285713,
+    "has_trends_data": true,
+    "current_week_avg": 80.0,
+    "previous_week_avg": 53.0,
+    "wow_change": 0.5094339622641509,
+    "latest_search_interest": 80.0,
+    "current_week_peak": 80.0,
+    "news_score_diff": 2,
+    "trend_score": 1,
+    "combined_score": 1.0
+  }
+}

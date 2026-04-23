@@ -1,0 +1,36 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-08-31",
+  "signal": "bullish",
+  "confidence": 0.7,
+  "summary": "XOM has strong bullish technical indicators, including positive momentum and a strong MACD, but is at risk of being overbought.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 112.54883575439452,
+    "sma_20": 106.61275901794434,
+    "sma_50": null,
+    "ema_12": 109.12218929781702,
+    "ema_26": 107.92762000886815,
+    "rsi_14": 95.4879388790662,
+    "macd": 1.1945692889488697,
+    "macd_signal": 0.3440354710384892,
+    "return_5d": 0.027048867318759884,
+    "return_20d": 0.05211154036193988,
+    "volatility_20d": 0.008937958499123754,
+    "volume_ratio_20d": 0.947670051720366,
+    "source_market_date": "2025-08-29"
+  }
+}

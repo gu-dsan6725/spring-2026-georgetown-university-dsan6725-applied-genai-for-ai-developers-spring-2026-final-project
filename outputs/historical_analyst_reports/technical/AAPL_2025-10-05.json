@@ -1,0 +1,37 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "AAPL",
+  "analysis_date": "2025-10-05",
+  "signal": "bearish",
+  "confidence": 0.6,
+  "summary": "The stock is overbought and showing signs of negative momentum, but still has some positive indicators, resulting in a bearish view with moderate confidence.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "RSI is above 70, suggesting overbought conditions."
+  ],
+  "risk_flags": [
+    "Overbought risk"
+  ],
+  "key_metrics_used": {
+    "close": 257.5291442871094,
+    "sma_20": 245.28997039794922,
+    "sma_50": 232.2290054321289,
+    "ema_12": 251.83146637908965,
+    "ema_26": 244.4583986387821,
+    "rsi_14": 79.64407637138157,
+    "macd": 7.373067740307533,
+    "macd_signal": 6.917130142977238,
+    "return_5d": 0.01002113886811462,
+    "return_20d": 0.07647380734307752,
+    "volatility_20d": 0.016495589658004628,
+    "volume_ratio_20d": 0.8239890793235074,
+    "source_market_date": "2025-10-03"
+  }
+}

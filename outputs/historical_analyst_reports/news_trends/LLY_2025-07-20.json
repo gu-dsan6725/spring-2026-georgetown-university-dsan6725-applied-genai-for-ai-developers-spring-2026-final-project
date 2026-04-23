@@ -1,0 +1,34 @@
+{
+  "agent_name": "NewsTrendsAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-07-20",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "Recent news trends are mixed, without a strong directional edge.",
+  "bullish_factors": [],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Litigious language appears in recent news"
+  ],
+  "key_metrics_used": {
+    "article_count": 53,
+    "raw_article_count": 53,
+    "relevant_article_count": 20,
+    "relevance_ratio": 0.37735849056603776,
+    "positive_articles": 18,
+    "negative_articles": 18,
+    "avg_sentiment_score": -0.018867924528301886,
+    "uncertainty_articles": 12,
+    "litigious_articles": 9,
+    "avg_uncertainty_hits": 0.3584905660377358,
+    "has_trends_data": true,
+    "current_week_avg": 53.0,
+    "previous_week_avg": 55.0,
+    "wow_change": -0.03636363636363636,
+    "latest_search_interest": 53.0,
+    "current_week_peak": 53.0,
+    "news_score_diff": 0,
+    "trend_score": 0,
+    "combined_score": 0.0
+  }
+}

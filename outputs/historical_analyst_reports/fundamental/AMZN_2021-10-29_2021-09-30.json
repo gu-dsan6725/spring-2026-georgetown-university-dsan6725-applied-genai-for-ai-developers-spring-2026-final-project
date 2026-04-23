@@ -1,0 +1,34 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2021-10-29",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has a mix of positive and negative factors, with revenue growth being a notable positive, but thin operating margin and quick liquidity risk being concerns.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold."
+  ],
+  "bearish_factors": [
+    "Operating margin is thin."
+  ],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.1525508346767902,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0437858715662563,
+    "net_margin": 0.0284806699635418,
+    "debt_to_equity": null,
+    "current_ratio": 1.117239543848896,
+    "quick_ratio": 0.8677677952158975,
+    "roe": 0.1047078729969145,
+    "roa": 0.0330120343300052,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

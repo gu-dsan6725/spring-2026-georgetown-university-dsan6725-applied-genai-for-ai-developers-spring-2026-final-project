@@ -1,0 +1,36 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-11-30",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "The stock has mixed technical signals, with both bullish and bearish factors present, and a neutral confidence level due to low trading volume and mixed momentum indicators.",
+  "bullish_factors": [
+    "The 20-day moving average is above the 50-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum."
+  ],
+  "risk_flags": [
+    "Low relative trading volume"
+  ],
+  "key_metrics_used": {
+    "close": 115.1524658203125,
+    "sma_20": 115.28705139160157,
+    "sma_50": 113.24450653076173,
+    "ema_12": 115.38362873813405,
+    "ema_26": 114.76653124063091,
+    "rsi_14": 49.078426577091435,
+    "macd": 0.6170974975031385,
+    "macd_signal": 1.0073263042730627,
+    "return_5d": -0.00940006647201097,
+    "return_20d": 0.019564928390546354,
+    "volatility_20d": 0.010695855651795531,
+    "volume_ratio_20d": 0.4833154446277814,
+    "source_market_date": "2025-11-28"
+  }
+}

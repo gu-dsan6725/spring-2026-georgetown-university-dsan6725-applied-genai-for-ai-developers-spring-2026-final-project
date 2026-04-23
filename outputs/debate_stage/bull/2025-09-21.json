@@ -1,0 +1,221 @@
+{
+  "agent_name": "BullAgent",
+  "week_end_date": "2025-09-21",
+  "input_data_date": "2025-09-21",
+  "stance": "bullish",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "company_views": [
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2025-09-21",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "Strong profitability, cash flow, and a solid long-term outlook for AAPL justify a bullish stance.",
+      "reasons": [
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "Net margin is healthy.",
+        "Return on equity is strong.",
+        "Return on assets is solid."
+      ],
+      "counterpoints": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-01",
+        "technical": "2025-09-21",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-21"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.7
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2025-09-21",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "AMZN is poised for continued growth driven by strong fundamental metrics, positive momentum, and supportive macro conditions.",
+      "reasons": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Return on equity is strong.",
+        "Recent trading volume is meaningfully above its 20-day average.",
+        "Google Trends search interest is up 26% week-over-week."
+      ],
+      "counterpoints": [
+        "MACD is below its signal line, indicating weakening momentum.",
+        "Price is below the 20-day moving average."
+      ],
+      "risk_flags": [
+        "Quick liquidity risk",
+        "Weakening momentum"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-01",
+        "technical": "2025-09-21",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-21"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.7
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2025-09-21",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "We believe that BRK.B is a strong buy opportunity due to its solid operating profitability, healthy net margin, strong return on equity, positive free cash flow, and operating cash flow, outweighing the negative revenue growth and weak technical indicators.",
+      "reasons": [
+        "Operating margin indicates solid operating profitability.",
+        "Net margin is healthy.",
+        "Return on equity is strong.",
+        "Free cash flow is positive.",
+        "Operating cash flow is positive."
+      ],
+      "counterpoints": [
+        "Revenue growth is negative year-over-year.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum."
+      ],
+      "risk_flags": [
+        "Front-end inversion risk",
+        "Litigious language appears in recent news",
+        "Overbought risk",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-04",
+        "technical": "2025-09-21",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-21"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.9
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2025-09-21",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "GOOGL is a strong buy due to its solid fundamentals and positive technical indicators.",
+      "reasons": [
+        "Strong return on equity, solid return on assets, and adequate short-term liquidity suggest a positive fundamental view for GOOGL.",
+        "Price is above the 20-day moving average.",
+        "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+        "MACD is above its signal line, indicating positive momentum.",
+        "The stock has positive 5-day return momentum."
+      ],
+      "counterpoints": [
+        "RSI is above 70, suggesting overbought conditions.",
+        "The 10Y-3M term spread is inverted, which is historically a recession warning."
+      ],
+      "risk_flags": [
+        "Front-end inversion risk",
+        "Overbought risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-07-24",
+        "technical": "2025-09-21",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-21"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.9,
+        "evidence_balance": 0.8
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2025-09-21",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "Eli Lilly and Company (LLY) is poised for long-term growth due to its strong profitability, liquidity, and revenue growth, despite elevated leverage and negative free cash flow.",
+      "reasons": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "Price is above the 20-day moving average.",
+        "The 20-day moving average is above the 50-day moving average."
+      ],
+      "counterpoints": [
+        "Debt-to-equity appears elevated relative to a moderate leverage threshold.",
+        "Industrial production growth is negative in the latest macro snapshot.",
+        "Retail sales are contracting, suggesting weaker consumer demand.",
+        "Payroll employment is contracting."
+      ],
+      "risk_flags": [
+        "Leverage risk",
+        "Litigious language appears in recent news",
+        "Low relative trading volume",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-07",
+        "technical": "2025-09-21",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-21"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.9,
+        "evidence_balance": 0.8
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2025-09-21",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "ExxonMobil (XOM) is a solid investment opportunity due to its strong financial position, positive free cash flow, and adequate short-term liquidity, as well as its positive momentum indicators and strong position above its moving averages.",
+      "reasons": [
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity.",
+        "Free cash flow is positive.",
+        "Price is above the 20-day moving average.",
+        "The 20-day moving average is above the 50-day moving average."
+      ],
+      "counterpoints": [
+        "[FundamentalAnalyst] Risk flag: Quick liquidity risk",
+        "[TechnicalAnalyst] The stock has negative 5-day return momentum.",
+        "[MacroAnalyst] Industrial production growth is negative in the latest macro snapshot.",
+        "[MacroAnalyst] Retail sales are contracting, suggesting weaker consumer demand."
+      ],
+      "risk_flags": [
+        "Front-end inversion risk",
+        "Litigious language appears in recent news",
+        "Negative return momentum",
+        "Overbought risk",
+        "Quick liquidity risk",
+        "Weakening momentum"
+      ],
+      "source_report_dates": {
+        "fundamental": "2025-08-04",
+        "technical": "2025-09-21",
+        "macro": "2025-08-31",
+        "news_trends": "2025-09-21"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.7
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2022-04-29",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "Eli Lilly has a strong fundamental profile with solid profitability and liquidity, but quick liquidity risk is a concern.",
+  "bullish_factors": [
+    "Revenue growth is positive and above a modest growth threshold.",
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.1475843423063359,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.2629449423815621,
+    "net_margin": 0.2436491677336748,
+    "debt_to_equity": null,
+    "current_ratio": 1.267346481398476,
+    "quick_ratio": 0.9765202450321232,
+    "roe": 0.8157499892828053,
+    "roa": 0.1622274842122538,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

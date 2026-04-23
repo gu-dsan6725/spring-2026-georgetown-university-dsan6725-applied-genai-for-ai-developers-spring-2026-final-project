@@ -1,0 +1,34 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "BRK.B",
+  "analysis_date": "2025-11-16",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "The stock has strong bullish factors, including positive momentum and a price above the 20-day moving average, but a bearish factor of a negative 20-day/50-day moving average crossover. However, the overall bullish factors outweigh the bearish factor, resulting in a bullish signal.",
+  "bullish_factors": [
+    "Price is above the 20-day moving average.",
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum.",
+    "The stock has positive 5-day return momentum.",
+    "The stock has positive 20-day return momentum."
+  ],
+  "bearish_factors": [
+    "The 20-day moving average is below the 50-day moving average."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 508.9400024414063,
+    "sma_20": 491.1794998168945,
+    "sma_50": 493.5465991210938,
+    "ema_12": 497.76409622781154,
+    "ema_26": 494.1759261379059,
+    "rsi_14": 66.38921055860612,
+    "macd": 3.5881700899056455,
+    "macd_signal": 0.5231129187009582,
+    "return_5d": 0.019797228652157273,
+    "return_20d": 0.0335485735006511,
+    "volatility_20d": 0.010191684041184692,
+    "volume_ratio_20d": 1.0463346681083898,
+    "source_market_date": "2025-11-14"
+  }
+}

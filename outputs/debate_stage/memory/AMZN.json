@@ -1,0 +1,160 @@
+{
+  "ticker": "AMZN",
+  "updated_at": "2026-03-15",
+  "recent_weeks": [
+    {
+      "week_end_date": "2026-04-05",
+      "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+      "bear_thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy."
+      ],
+      "bear_top_points": [
+        "Quick liquidity risk",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Oversold volatility risk",
+        "Quick liquidity risk"
+      ],
+      "dissenting_points": [
+        "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+        "The Bear case also pointed out the contracting payroll employment, which may indicate weaker consumer demand."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-29",
+      "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+      "bear_thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy."
+      ],
+      "bear_top_points": [
+        "Quick liquidity risk",
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.65,
+      "risk_flags": [
+        "Oversold volatility risk",
+        "Quick liquidity risk"
+      ],
+      "dissenting_points": [
+        "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+        "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-22",
+      "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive macro conditions, and positive technical indicators.",
+      "bear_thesis": "AMZN is a sell due to its high valuation, quick liquidity risk, and negative technical indicators.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy."
+      ],
+      "bear_top_points": [
+        "Quick liquidity risk",
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "Oversold volatility risk",
+        "Quick liquidity risk"
+      ],
+      "dissenting_points": [
+        "The Bear case highlighted the risk of quick liquidity and negative return momentum, which may be a concern for investors.",
+        "The Bear case also pointed out the contracting retail sales and payroll employment, which may indicate weaker consumer demand."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-15",
+      "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive technical indicators, and favorable macro conditions.",
+      "bear_thesis": "AMZN is at risk of a sharp decline due to its weak technical indicators, mixed macro conditions, and potential liquidity issues.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy."
+      ],
+      "bear_top_points": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "High debt-to-equity ratio",
+        "Litigious language appears in recent news",
+        "Quick liquidity risk",
+        "Weak current ratio"
+      ],
+      "dissenting_points": [
+        "The Bear case presented by BearAgent highlights weak technical indicators, including price below the 20-day moving average, weak momentum, and negative return momentum.",
+        "The Bear case also highlights potential liquidity issues, including quick liquidity risk."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-08",
+      "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive technical indicators, and favorable macro conditions.",
+      "bear_thesis": "AMZN is at risk of a sharp decline due to its weak technical indicators, mixed macro conditions, and potential liquidity issues.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy."
+      ],
+      "bear_top_points": [
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "The stock has negative 20-day return momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.85,
+      "risk_flags": [
+        "High debt-to-equity ratio",
+        "Litigious language appears in recent news",
+        "Quick liquidity risk",
+        "Weak current ratio"
+      ],
+      "dissenting_points": [
+        "The Bear case presented by BearAgent highlights weak technical indicators, including price below the 20-day moving average, weak momentum, and negative return momentum.",
+        "The Bear case also highlights potential liquidity issues, including quick liquidity risk."
+      ]
+    },
+    {
+      "week_end_date": "2026-03-01",
+      "bull_thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive technical indicators, and favorable macro conditions.",
+      "bear_thesis": "AMZN is at risk of a sharp decline due to its weak technical indicators, mixed macro conditions, and potential liquidity issues.",
+      "bull_top_points": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy."
+      ],
+      "bear_top_points": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum."
+      ],
+      "judge_signal": "bullish",
+      "judge_confidence": 0.7,
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Quick liquidity risk"
+      ],
+      "dissenting_points": [
+        "The Bear case presented by BearAgent highlights weak technical indicators, including price below the 20-day moving average, weak momentum, and negative return momentum.",
+        "The Bear case also highlights potential liquidity issues, including quick liquidity risk."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "XOM",
+  "analysis_date": "2025-07-06",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "XOM is showing positive momentum with the 12-day EMA above the 26-day EMA and MACD above its signal line, but lacks short-term moving averages and volatility metrics.",
+  "bullish_factors": [
+    "The 12-day EMA is above the 26-day EMA, supporting positive momentum.",
+    "MACD is above its signal line, indicating positive momentum."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 109.47200012207033,
+    "sma_20": null,
+    "sma_50": null,
+    "ema_12": 107.25817491881241,
+    "ema_26": 106.91902208786117,
+    "rsi_14": null,
+    "macd": 0.3391528309512495,
+    "macd_signal": 0.0903709502491887,
+    "return_5d": null,
+    "return_20d": null,
+    "volatility_20d": null,
+    "volume_ratio_20d": null,
+    "source_market_date": "2025-07-03"
+  }
+}

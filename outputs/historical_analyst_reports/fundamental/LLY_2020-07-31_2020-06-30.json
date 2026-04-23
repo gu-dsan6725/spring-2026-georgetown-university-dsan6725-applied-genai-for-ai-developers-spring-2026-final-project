@@ -1,0 +1,36 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2020-07-31",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "Eli Lilly's solid operating profitability, healthy net margin, and strong return on equity outweigh quick liquidity risk, indicating a bullish view.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on equity is strong.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.2988871513255992,
+    "net_margin": 0.256755282394443,
+    "debt_to_equity": null,
+    "current_ratio": 1.2163239771447638,
+    "quick_ratio": 0.9399007382074488,
+    "roe": 1.3799506462410516,
+    "roa": 0.1345819334238806,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

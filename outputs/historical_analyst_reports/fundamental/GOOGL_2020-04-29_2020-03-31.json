@@ -1,0 +1,33 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "GOOGL",
+  "analysis_date": "2020-04-29",
+  "signal": "bullish",
+  "confidence": 0.8,
+  "summary": "GOOGL has a solid operating profitability and healthy margins, with no bearish factors or risk flags present.",
+  "bullish_factors": [
+    "Operating margin indicates solid operating profitability.",
+    "Net margin is healthy.",
+    "Return on assets is solid.",
+    "Current ratio suggests adequate short-term liquidity."
+  ],
+  "bearish_factors": [],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": null,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.1938093734055735,
+    "net_margin": 0.1660876114580043,
+    "debt_to_equity": null,
+    "current_ratio": 3.658165169573764,
+    "quick_ratio": 3.6360446888452063,
+    "roe": 0.1342636465857143,
+    "roa": 0.1000135331360665,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}

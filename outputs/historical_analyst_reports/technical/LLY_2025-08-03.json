@@ -1,0 +1,32 @@
+{
+  "agent_name": "TechnicalAnalyst",
+  "ticker": "LLY",
+  "analysis_date": "2025-08-03",
+  "signal": "bearish",
+  "confidence": 0.8,
+  "summary": "The stock has multiple bearish technical indicators, including being below its 20-day moving average, weak momentum, and negative return momentum over both 5 and 20 days.",
+  "bullish_factors": [],
+  "bearish_factors": [
+    "Price is below the 20-day moving average.",
+    "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+    "MACD is below its signal line, indicating weakening momentum.",
+    "The stock has negative 5-day return momentum.",
+    "The stock has negative 20-day return momentum."
+  ],
+  "risk_flags": [],
+  "key_metrics_used": {
+    "close": 758.2782592773438,
+    "sma_20": 776.0721435546875,
+    "sma_50": null,
+    "ema_12": 769.992915484272,
+    "ema_26": 773.3635423125505,
+    "rsi_14": 42.25959002644949,
+    "macd": -3.370626828278546,
+    "macd_signal": 0.5281395121347122,
+    "return_5d": -0.06196705552196469,
+    "return_20d": -0.023492524866349118,
+    "volatility_20d": 0.022726072482914233,
+    "volume_ratio_20d": 1.3774288184356354,
+    "source_market_date": "2025-08-01"
+  }
+}

@@ -1,0 +1,15 @@
+# DebateTrader — Python dependencies
+# Preferred: use uv for reproducible installs (see README)
+#   uv sync
+# Fallback: pip install -r requirements.txt
+
+yfinance>=0.2.40
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+pyarrow>=14.0.0
+python-dotenv>=1.0.0
+pytrends>=4.9.2
+finnhub-python>=2.4.0
+fredapi>=0.5.0
+groq>=0.11.0

@@ -1,0 +1,220 @@
+{
+  "agent_name": "BullAgent",
+  "week_end_date": "2026-03-08",
+  "input_data_date": "2026-03-08",
+  "stance": "bullish",
+  "tickers": [
+    "AAPL",
+    "AMZN",
+    "BRK.B",
+    "GOOGL",
+    "LLY",
+    "XOM"
+  ],
+  "company_views": [
+    {
+      "ticker": "AAPL",
+      "input_data_date": "2026-03-08",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "AAPL is poised for continued growth due to strong fundamental performance, positive momentum, and supportive macro conditions.",
+      "reasons": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "The 20-day moving average is above the 50-day moving average.",
+        "The yield-curve proxy is positive, which is less recessionary than an inverted curve."
+      ],
+      "counterpoints": [
+        "Current ratio is below 1.0, suggesting weaker short-term liquidity.",
+        "Price is below the 20-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum."
+      ],
+      "risk_flags": [
+        "Liquidity risk",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-01-30",
+        "technical": "2026-03-08",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-08"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.9,
+        "evidence_balance": 0.8
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "input_data_date": "2026-03-08",
+      "supports_stance": true,
+      "confidence": 0.85,
+      "thesis": "AMZN is a strong buy due to its positive fundamental metrics, supportive technical indicators, and favorable macro conditions.",
+      "reasons": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Net margin is healthy.",
+        "Price is above the 20-day moving average.",
+        "MACD is above its signal line, indicating positive momentum."
+      ],
+      "counterpoints": [
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "The stock has negative 20-day return momentum.",
+        "Payroll employment is contracting."
+      ],
+      "risk_flags": [
+        "Litigious language appears in recent news",
+        "Quick liquidity risk"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-06",
+        "technical": "2026-03-08",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-08"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.9,
+        "evidence_balance": 0.8
+      }
+    },
+    {
+      "ticker": "BRK.B",
+      "input_data_date": "2026-03-08",
+      "supports_stance": true,
+      "confidence": 0.6,
+      "thesis": "The stock price of BRK.B is expected to increase due to its strong fundamental and technical indicators.",
+      "reasons": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "Price is above the 20-day moving average.",
+        "The 20-day moving average is above the 50-day moving average.",
+        "The yield-curve proxy is positive, which is less recessionary than an inverted curve."
+      ],
+      "counterpoints": [
+        "Revenue growth is negative year-over-year.",
+        "Operating margin is thin.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum."
+      ],
+      "risk_flags": [
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-03-02",
+        "technical": "2026-03-08",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-08"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.7,
+        "evidence_balance": 0.5
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "input_data_date": "2026-03-08",
+      "supports_stance": true,
+      "confidence": 0.7,
+      "thesis": "GOOGL's strong fundamentals and supportive technical indicators outweigh its mixed macro conditions and bearish technical indicators.",
+      "reasons": [
+        "Return on equity is strong.",
+        "Return on assets is solid.",
+        "Current ratio suggests adequate short-term liquidity.",
+        "Free cash flow is positive.",
+        "Operating cash flow is positive."
+      ],
+      "counterpoints": [
+        "Price is below the 20-day moving average.",
+        "The 20-day moving average is below the 50-day moving average.",
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum."
+      ],
+      "risk_flags": [
+        "Debt levels are a concern, but are outweighed by the company's strong cash flow and liquidity.",
+        "Litigious language appears in recent news"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-05",
+        "technical": "2026-03-08",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-08"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.6
+      }
+    },
+    {
+      "ticker": "LLY",
+      "input_data_date": "2026-03-08",
+      "supports_stance": true,
+      "confidence": 0.6,
+      "thesis": "Eli Lilly & Co. is poised for continued growth driven by strong fundamentals, positive momentum, and a favorable macro environment.",
+      "reasons": [
+        "Revenue growth is positive and above a modest growth threshold.",
+        "Gross margin is strong.",
+        "Operating margin indicates solid operating profitability.",
+        "Net margin is healthy.",
+        "Return on equity is strong."
+      ],
+      "counterpoints": [
+        "The 12-day EMA is below the 26-day EMA, suggesting weak momentum.",
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum.",
+        "The stock has negative 20-day return momentum."
+      ],
+      "risk_flags": [
+        "Consumer sentiment is weak.",
+        "Housing permits are weakening, pointing to softer forward activity.",
+        "Payroll employment is contracting."
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-12",
+        "technical": "2026-03-08",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-08"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.7,
+        "evidence_balance": 0.5
+      }
+    },
+    {
+      "ticker": "XOM",
+      "input_data_date": "2026-03-08",
+      "supports_stance": true,
+      "confidence": 0.7,
+      "thesis": "XOM is poised for continued growth due to its strong financials, positive momentum, and supportive macro conditions.",
+      "reasons": [
+        "Free cash flow is positive.",
+        "Operating cash flow is positive.",
+        "Price is above the 20-day moving average.",
+        "The 20-day moving average is above the 50-day moving average.",
+        "The 12-day EMA is above the 26-day EMA, supporting positive momentum."
+      ],
+      "counterpoints": [
+        "MACD is below its signal line, indicating weakening momentum.",
+        "The stock has negative 5-day return momentum.",
+        "Payroll employment is contracting.",
+        "Consumer sentiment is weak."
+      ],
+      "risk_flags": [
+        "Quick liquidity risk",
+        "Retail attention spike may indicate crowded positioning"
+      ],
+      "source_report_dates": {
+        "fundamental": "2026-02-18",
+        "technical": "2026-03-08",
+        "macro": "2026-02-28",
+        "news_trends": "2026-03-08"
+      },
+      "score_breakdown": {
+        "llm_case_strength": 0.8,
+        "evidence_balance": 0.6
+      }
+    }
+  ]
+}

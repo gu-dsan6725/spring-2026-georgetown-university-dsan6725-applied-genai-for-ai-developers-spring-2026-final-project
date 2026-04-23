@@ -1,0 +1,36 @@
+{
+  "agent_name": "FundamentalAnalyst",
+  "ticker": "AMZN",
+  "analysis_date": "2022-07-29",
+  "signal": "neutral",
+  "confidence": 0.5,
+  "summary": "AMZN has both bullish and bearish factors, with strong return on equity and solid return on assets, but also weaker short-term liquidity and liquidity risks.",
+  "bullish_factors": [
+    "Return on equity is strong.",
+    "Return on assets is solid."
+  ],
+  "bearish_factors": [
+    "Current ratio is below 1.0, suggesting weaker short-term liquidity."
+  ],
+  "risk_flags": [
+    "Liquidity risk",
+    "Quick liquidity risk"
+  ],
+  "key_metrics_used": {
+    "pe_ratio_ttm": null,
+    "pe_ratio_forward": null,
+    "revenue_growth_yoy": 0.0,
+    "earnings_growth_yoy": null,
+    "gross_margin": null,
+    "operating_margin": 0.0681110718075698,
+    "net_margin": 0.0687831623629289,
+    "debt_to_equity": null,
+    "current_ratio": 0.952783856412742,
+    "quick_ratio": 0.6808277081209771,
+    "roe": 0.2367696077685271,
+    "roa": 0.0741241947165783,
+    "free_cash_flow": null,
+    "operating_cash_flow": null,
+    "dividend_yield": null
+  }
+}
