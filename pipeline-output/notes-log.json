@@ -1,0 +1,40 @@
+[
+  {
+    "claim_id": "C-005",
+    "claim_text": "Rural areas face challenges in accessing Section 8 vouchers, which may be influenced by various factors, including the availability of rental housing that meets HUD standards; however, empirical studies are needed to substantiate any causal links.",
+    "claim_type": "causal",
+    "derivation": "paraphrase",
+    "sources": [],
+    "reasoning": "I revised the claim to acknowledge the speculative nature of the relationship between rental housing availability and access to Section 8 vouchers, while also incorporating the evaluator's suggestion to emphasize the need for empirical studies to support any causal claims."
+  },
+  {
+    "claim_id": "C-006",
+    "claim_text": "Median household incomes in the U.S. fluctuated from approximately $72,790 in 2015 to $82,690 in 2023.",
+    "claim_type": "statistical",
+    "derivation": "direct_extraction",
+    "sources": [
+      {
+        "source_id": "S-002",
+        "source_title": "Federal Reserve Economic Data — Real Median Household Income",
+        "source_url": "https://fred.stlouisfed.org/series/MEHOINUSA672N",
+        "relevant_chunk": "Real Median Household Income in the United States (2024 C-CPI-U Dollars): $72,790 in 2015; $82,690 in 2023."
+      }
+    ],
+    "reasoning": "The data from the Federal Reserve provides quantitative insights into economic conditions affecting housing affordability."
+  },
+  {
+    "claim_id": "C-007",
+    "claim_text": "The USDA Rural Development Voucher Program indicates that many rural locations lack sufficient rental housing infrastructure.",
+    "claim_type": "causal",
+    "derivation": "agent_inference",
+    "sources": [
+      {
+        "source_id": "S-003",
+        "source_title": "USDA Rural Housing Programs | National Housing Law Project (NHLP)",
+        "source_url": "https://www.nhlp.org/resource-center/usda-rural-housing-programs/",
+        "relevant_chunk": "USDA operates its housing programs through the Rural Housing Service (RHS), an agency within the Rural Development (RD) division of the department. RHS staff establishes the rules and policies for operating the housing programs through regulations. RD loans and grants are made in rural areas that have a population of less than 20,000 persons that are rural in character."
+      }
+    ],
+    "reasoning": "The inference is made considering the extensive rules and operational guidelines by the USDA that aim at addressing rural housing shortages, hence pointing to existing infrastructure gaps."
+  }
+]

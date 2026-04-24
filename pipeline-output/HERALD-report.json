@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-04-21T17:14:49.383Z",
+  "total_claims": 3,
+  "valid_count": 1,
+  "invalid_count": 2,
+  "invalid_with_revision_count": 2,
+  "uncertain_count": 0,
+  "requires_human_intervention": [
+    "C-007"
+  ],
+  "results": [
+    {
+      "claim_id": "C-005",
+      "tier_reached": 3,
+      "verdict": "invalid",
+      "confidence": 0.85,
+      "feedback": "The Research Methodologist's argument is the most persuasive due to the emphasis on the lack of direct causal evidence. While the Domain Expert provides a plausible narrative based on general understanding and policy discussions, the claim requires more than just a widely acknowledged issue to establish causality. The Critical Skeptic also highlights the need for considering other factors, which aligns with the Methodologist's concern about the absence of specific evidence. The claim lacks empirical data or a study design that directly links the supply of HUD-standard rental housing to limitations in accessing Section 8 vouchers, making the causal inference unsupported. Therefore, the claim is invalid due to the absence of direct causal evidence.",
+      "suggested_revision": "Rural areas face challenges in accessing Section 8 vouchers, which may be influenced by a lower supply of rental housing that meets HUD standards, among other factors.",
+      "tier_details": {
+        "tier_1": {
+          "tier_id": 1,
+          "verdict": "uncertain",
+          "confidence": 0,
+          "reasoning": "Signal margin 0.0 points is below the 12-point requirement. NLI result inconclusive across 0 source(s): 0 support-leading, 0 neutral-leading, 0 contradiction-leading. Best entailment 0.0%, best contradiction 0.0%, best neutral 0.0%, threshold 85%. Escalating to Tier 2."
+        },
+        "tier_2": {
+          "tier_id": 2,
+          "verdict": "uncertain",
+          "confidence": 0.5,
+          "meaning_drift_label": null,
+          "reasoning": "[HIGH-PRIORITY ESCALATION: confidence 50.0% < 60% threshold] The claim suggests a causal relationship between the lower supply of rental housing that meets HUD standards and the limitations in accessing Section 8 vouchers in rural areas. However, without the cited source material, it is impossible to verify whether this causal link is explicitly supported by the evidence. The agent's reasoning mentions challenges in rural housing infrastructure and policies, but this does not provide direct evidence for the claim. The lack of source material makes it difficult to determine the validity of the causal inference made in the claim."
+        },
+        "tier_3": {
+          "tier_id": 3,
+          "verdict": "invalid",
+          "confidence": 0.85,
+          "reasoning": "The Research Methodologist's argument is the most persuasive due to the emphasis on the lack of direct causal evidence. While the Domain Expert provides a plausible narrative based on general understanding and policy discussions, the claim requires more than just a widely acknowledged issue to establish causality. The Critical Skeptic also highlights the need for considering other factors, which aligns with the Methodologist's concern about the absence of specific evidence. The claim lacks empirical data or a study design that directly links the supply of HUD-standard rental housing to limitations in accessing Section 8 vouchers, making the causal inference unsupported. Therefore, the claim is invalid due to the absence of direct causal evidence.",
+          "suggested_revision": "Rural areas face challenges in accessing Section 8 vouchers, which may be influenced by a lower supply of rental housing that meets HUD standards, among other factors."
+        },
+        "tier_4": null
+      }
+    },
+    {
+      "claim_id": "C-006",
+      "tier_reached": 1,
+      "verdict": "valid",
+      "confidence": 0.9983072280883789,
+      "feedback": "Strong support found in 1 of 1 source chunk(s); best entailment 99.8% with signal margin 99.7 points and no strong contradiction (max contradiction 0.0%, threshold 90%).",
+      "suggested_revision": null,
+      "tier_details": {
+        "tier_1": {
+          "tier_id": 1,
+          "verdict": "valid",
+          "confidence": 0.9983072280883789,
+          "reasoning": "Strong support found in 1 of 1 source chunk(s); best entailment 99.8% with signal margin 99.7 points and no strong contradiction (max contradiction 0.0%, threshold 90%)."
+        },
+        "tier_2": null,
+        "tier_3": null,
+        "tier_4": null
+      }
+    },
+    {
+      "claim_id": "C-007",
+      "tier_reached": 2,
+      "verdict": "invalid",
+      "confidence": 0.9,
+      "feedback": "The source material does not explicitly support the claim that the USDA Rural Development Voucher Program indicates a lack of sufficient rental housing infrastructure in rural locations. The source only describes the operational scope of the USDA's Rural Housing Service and its focus on rural areas with populations under 20,000. It does not provide evidence or statements about the sufficiency or insufficiency of rental housing infrastructure in these areas. The claim infers a causal relationship that is not directly supported by the source.",
+      "suggested_revision": "The USDA Rural Development Voucher Program operates in rural areas with populations under 20,000, which may suggest challenges in rental housing infrastructure.",
+      "tier_details": {
+        "tier_1": {
+          "tier_id": 1,
+          "verdict": "uncertain",
+          "confidence": 0.00010055255552288145,
+          "reasoning": "Signal margin -100.0 points is below the 12-point requirement. NLI result inconclusive across 1 source(s): 0 support-leading, 1 neutral-leading, 0 contradiction-leading. Best entailment 0.0%, best contradiction 0.0%, best neutral 100.0%, threshold 85%. Escalating to Tier 2."
+        },
+        "tier_2": {
+          "tier_id": 2,
+          "verdict": "invalid",
+          "confidence": 0.9,
+          "reasoning": "The source material does not explicitly support the claim that the USDA Rural Development Voucher Program indicates a lack of sufficient rental housing infrastructure in rural locations. The source only describes the operational scope of the USDA's Rural Housing Service and its focus on rural areas with populations under 20,000. It does not provide evidence or statements about the sufficiency or insufficiency of rental housing infrastructure in these areas. The claim infers a causal relationship that is not directly supported by the source.",
+          "suggested_revision": "The USDA Rural Development Voucher Program operates in rural areas with populations under 20,000, which may suggest challenges in rental housing infrastructure.",
+          "meaning_drift_label": "causal_strength_drift"
+        },
+        "tier_3": null,
+        "tier_4": null
+      }
+    }
+  ]
+}

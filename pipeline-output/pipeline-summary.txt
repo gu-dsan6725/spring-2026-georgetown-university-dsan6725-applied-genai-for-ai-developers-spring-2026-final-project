@@ -1,0 +1,14 @@
+HERALD Pipeline Summary
+Generated: 2026-04-21T17:14:49.390Z
+
+Total claims evaluated: 3
+  Valid:              1
+  Invalid:            2
+  Invalid w/revision: 2
+  Uncertain:          0
+  Human intervention: 1
+
+Claim Results:
+  [C-005] ✕ invalid        Tier 3 — The Research Methodologist's argument is the most persuasive
+  [C-006] ✓ valid          Tier 1 — Strong support found in 1 of 1 source chunk(s); best entailm
+  [C-007] ✕ invalid        Tier 2 — The source material does not explicitly support the claim th

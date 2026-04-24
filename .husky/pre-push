@@ -1,0 +1,3 @@
+echo "Running full local verification before push..."
+npm run verify
+echo "All checks passed."
